@@ -11,6 +11,10 @@ python -m scripts.check_data
 python -m scripts.compare_search --methods bm25
 python -m scripts.compare_search --methods bm25 e5 hybrid
 python -m scripts.compare_reranking
+python -m scripts.evaluate_answers --questions 10
+python -m scripts.evaluate_answers --search bm25
+python -m scripts.evaluate_answers
+python -m scripts.evaluate_answers --remove-correct-articles
 pytest
 ```
 

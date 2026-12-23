@@ -1,7 +1,11 @@
+anthropic
 bm25s
 datasets
 numpy
+openai
 pandas
+pydantic
 pytest
 PyStemmer
+python-dotenv
 sentence-transformers
