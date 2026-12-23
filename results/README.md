@@ -20,6 +20,20 @@ The WixQA paper used 5 documents, so these Context Recall numbers cannot be comp
 
 The sections below show how we got here, starting with the first version.
 
+## Can the judge be trusted?
+
+A person rated 30 answers from 1 to 5 against the reference answer, without seeing the judge's rating. The answers were
+picked to cover all five ratings, so they are not a random sample.
+
+| | All 30 | Without 2 bad reference answers |
+|---|---|---|
+| Same rating | 12 | 11 of 28 |
+| At most one apart | 24 | 22 of 28 |
+| Agree on whether the answer is good (4-5) | 24 | 22 of 28 |
+
+When they disagreed, Haiku was usually the stricter one (14 against 4), so there is no sign that it is lenient with its
+own answers. This says nothing about GPT-4o. The check of answers without the correct articles is not finished.
+
 ## Search
 
 | Method | Recall@5 | nDCG@10 | Median time |
@@ -120,4 +134,5 @@ The changes were chosen on these questions, so the final test may show a smaller
 - `search_development.csv` and `reranking_development.csv`: the search tables
 - `answers_development_*.jsonl`: every question, answer, source and score. Files with
   `5_sources` have changes 1 and 2 only, and the others are the current version
+- `human_ratings.json`: the ratings by hand, compared by `scripts/compare_judge.py`
 - `review_items.json`: 50 answers from the first version, picked for a check by hand
