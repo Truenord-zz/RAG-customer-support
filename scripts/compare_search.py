@@ -35,6 +35,11 @@ def evaluate(search_method, questions):
 def build_search_methods(method_names, articles):
     search_methods = {"bm25": KeywordSearch(articles)}
 
+    if "bm25_rm3" in method_names:
+        from support_rag.query_expansion import ExpandedKeywordSearch
+
+        search_methods["bm25_rm3"] = ExpandedKeywordSearch(articles)
+
     if "e5" in method_names or "hybrid" in method_names:
         from support_rag.hybrid_search import HybridSearch
         from support_rag.semantic_search import SemanticSearch
@@ -47,7 +52,7 @@ def build_search_methods(method_names, articles):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--methods", nargs="+", choices=["bm25", "e5", "hybrid"], default=["bm25"])
+    parser.add_argument("--methods", nargs="+", choices=["bm25", "bm25_rm3", "e5", "hybrid"], default=["bm25"])
     arguments = parser.parse_args()
 
     articles = load_articles()

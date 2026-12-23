@@ -4,6 +4,7 @@ from support_rag.chunking import CHUNK_SIZE_IN_TOKENS, OVERLAP_IN_TOKENS, split_
 from support_rag.evaluation import ndcg_at_k, paired_bootstrap_interval, recall_at_k
 from support_rag.hybrid_search import reciprocal_rank_fusion
 from support_rag.keyword_search import KeywordSearch
+from support_rag.query_expansion import ExpandedKeywordSearch
 from support_rag.reranking import RerankedSearch
 
 
@@ -78,3 +79,23 @@ def test_every_chunk_starts_with_the_title_once():
     assert len(chunks) == 2
     assert all(chunk["text"].startswith("Refunds\n") and chunk["text"].count("Refunds") == 1 for chunk in chunks)
     assert f"word{CHUNK_SIZE_IN_TOKENS - OVERLAP_IN_TOKENS}" in chunks[1]["text"]
+
+
+def test_expansion_finds_an_article_that_shares_no_word_with_the_question():
+    articles = [
+        {"id": "refund", "contents": "refund invoice billing"},
+        {"id": "billing", "contents": "billing invoice subscription"},
+        {"id": "gallery", "contents": "photo gallery layout"},
+        {"id": "domain", "contents": "domain name servers"},
+    ]
+    search = ExpandedKeywordSearch(articles)
+    question_weights = {"refund": 1.0}
+    expanded = search._expand(question_weights)
+    assert sum(expanded.values()) == pytest.approx(1.0)
+    assert expanded["refund"] > expanded["billing" if "billing" in expanded else "bill"] > 0
+    assert search.search("refund")[:2] == ["refund", "billing"]
+
+
+def test_expansion_handles_a_question_with_only_unknown_words():
+    articles = [{"id": "a", "contents": "refund invoice"}, {"id": "b", "contents": "domain name"}]
+    assert len(ExpandedKeywordSearch(articles).search("xyzzy")) == 2
