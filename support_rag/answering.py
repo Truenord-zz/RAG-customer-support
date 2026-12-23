@@ -3,7 +3,7 @@ from dataclasses import dataclass
 
 from pydantic import BaseModel
 
-NUMBER_OF_SOURCES = 5
+NUMBER_OF_SOURCES = 10
 
 INSTRUCTIONS = """You answer customer support questions about Wix using only the numbered help articles you are given.
 

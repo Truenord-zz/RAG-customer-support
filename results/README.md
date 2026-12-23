@@ -3,6 +3,23 @@
 All numbers are from the 200 **development** questions (`wixqa_simulated`), measured on 23 December 2026.
 The final test on `wixqa_expertwritten` has not been run.
 
+## Current version
+
+10 articles, titles in every chunk and clearer rules for when to decline. Claude Haiku 5.5 answers and judges.
+
+| | BM25 | Hybrid + re-ranker |
+|---|---|---|
+| Factuality, declined counts as 0 | 0.530 | **0.608** |
+| Context Recall | 0.615 | **0.729** |
+| Claims supported by the cited articles | 0.954 | 0.961 |
+| Declined | 17.0% | 11.0% |
+| Median / p95 | 1.9 / 6.0 s | 2.2 / 6.2 s |
+
+The gain over BM25 is 7.8 points in Factuality (95% interval 3.4 to 12.5) and 11.4 points in Context Recall (8.1 to 14.9).
+The WixQA paper used 5 documents, so these Context Recall numbers cannot be compared directly with the paper.
+
+The sections below show how we got here, starting with the first version.
+
 ## Search
 
 | Method | Recall@5 | nDCG@10 | Median time |
@@ -27,7 +44,7 @@ Large is `BAAI/bge-reranker-v2-m3` and small is `cross-encoder/ms-marco-MiniLM-L
 RTX 2060 SUPER. With 20 candidates the large model gains 7.0 points over hybrid search (95% interval 1.5 to 12.8).
 The differences between 20, 50 and 100 candidates are too small to be certain, so 20 was chosen for speed.
 
-## Answers
+## Answers, first version
 
 Claude Haiku 5.5 answers from five articles. Claude Haiku 5.5 is also the judge here, so it grades its own answers.
 Use these numbers to compare the two systems, not as absolute quality, and never against numbers judged by GPT-4o.
@@ -101,5 +118,6 @@ The changes were chosen on these questions, so the final test may show a smaller
 ## Files
 
 - `search_development.csv` and `reranking_development.csv`: the search tables
-- `answers_development_*.jsonl`: every question, answer, source and score. The BM25 file is from the first version
+- `answers_development_*.jsonl`: every question, answer, source and score. Files with
+  `5_sources` have changes 1 and 2 only, and the others are the current version
 - `review_items.json`: 50 answers from the first version, picked for a check by hand
