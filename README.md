@@ -1,0 +1,16 @@
+# Customer support RAG
+
+Answers customer support questions from a knowledge base of 6,221 help articles and cites its sources.
+Data: [WixQA](https://huggingface.co/datasets/Wix/WixQA) by Wix.com AI Research (MIT).
+
+## Run
+
+```
+pip install -r requirements.txt
+python -m scripts.check_data
+python -m scripts.compare_search --methods bm25
+python -m scripts.compare_search --methods bm25 e5 hybrid
+pytest
+```
+
+Methods are compared on `wixqa_simulated`. `wixqa_expertwritten` is held out for the final test.

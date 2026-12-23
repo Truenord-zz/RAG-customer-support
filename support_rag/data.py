@@ -1,0 +1,15 @@
+from datasets import load_dataset
+
+DATASET_NAME = "Wix/WixQA"
+
+
+def load_articles():
+    return load_dataset(DATASET_NAME, "wix_kb_corpus")["train"].to_list()
+
+
+def load_development_questions():
+    return load_dataset(DATASET_NAME, "wixqa_simulated")["train"].to_list()
+
+
+def load_final_test_questions():
+    return load_dataset(DATASET_NAME, "wixqa_expertwritten")["train"].to_list()

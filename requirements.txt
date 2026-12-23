@@ -1,0 +1,7 @@
+bm25s
+datasets
+numpy
+pandas
+pytest
+PyStemmer
+sentence-transformers
