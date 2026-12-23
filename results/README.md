@@ -66,8 +66,40 @@ means that the search did not find enough.
 | Declined, although the articles held at least half of the answer | 21 |
 | Poor answer, although the articles held at least half of the answer | 12 |
 
+## Changes after the error analysis
+
+The tables above are from the first version (commit 5e79b07). Three changes were then measured on the same questions:
+
+1. Every chunk starts with the article title, not only the first. E5 alone: Recall@5 0.557 to 0.592. After re-ranking:
+   0.648 to 0.654, which is too small to be certain (95% interval for the difference -0.027 to 0.038). nDCG@10: 0.525
+   to 0.554.
+2. The model is told that "this is not possible" is an answer, and to answer what the articles cover.
+3. The model gets 10 articles instead of 5.
+
+| | First version | Changes 1 and 2 | Changes 1, 2 and 3 |
+|---|---|---|---|
+| Factuality, declined counts as 0 | 0.533 | 0.578 | **0.608** |
+| Context Recall | 0.664 | 0.699 | 0.729 |
+| Claims supported by the cited articles | 0.950 | 0.952 | 0.961 |
+| Declined | 23.0% | 14.5% | 11.0% |
+| Median / p95 | 2.7 / 5.4 s | 2.1 / 6.1 s | 2.2 / 6.2 s |
+
+Factuality against the first version: +4.5 points (95% interval 1.1 to 8.1) with changes 1 and 2, and +7.5 points
+(4.0 to 11.1) with all three. Going from 5 to 10 articles gives +3.0 points on its own (-0.3 to 6.4), which is not certain.
+
+With the correct articles removed:
+
+| | First version | Changes 1 and 2 | Changes 1, 2 and 3 |
+|---|---|---|---|
+| Declined | 34.0% | 23.5% | 22.0% |
+| Good answer from other articles | 32.0% | 31.5% | 40.0% |
+| Partly right | 15.5% | 19.0% | 17.5% |
+| Poor answer | 18.5% | 26.0% | 20.5% |
+
+The changes were chosen on these questions, so the final test may show a smaller gain.
+
 ## Files
 
 - `search_development.csv` and `reranking_development.csv`: the search tables
-- `answers_development_*.jsonl`: every question, answer, source and score
-- `review_items.json`: 50 answers picked for a check by hand
+- `answers_development_*.jsonl`: every question, answer, source and score. The BM25 file is from the first version
+- `review_items.json`: 50 answers from the first version, picked for a check by hand

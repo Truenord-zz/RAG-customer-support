@@ -1,5 +1,6 @@
 import pytest
 
+from support_rag.chunking import CHUNK_SIZE_IN_TOKENS, OVERLAP_IN_TOKENS, split_into_chunks
 from support_rag.evaluation import ndcg_at_k, paired_bootstrap_interval, recall_at_k
 from support_rag.hybrid_search import reciprocal_rank_fusion
 from support_rag.keyword_search import KeywordSearch
@@ -60,3 +61,20 @@ def test_reranker_reorders_only_the_candidates():
 
     assert search_with(3) == ["c", "b", "a"]
     assert search_with(2) == ["b", "a"]
+
+
+def test_every_chunk_starts_with_the_title_once():
+    def tokenize_words(text, **_):
+        offsets, position = [], 0
+        for word in text.split():
+            start = text.index(word, position)
+            position = start + len(word)
+            offsets.append((start, position))
+        return {"offset_mapping": offsets}
+
+    words = " ".join(f"word{number}" for number in range(CHUNK_SIZE_IN_TOKENS + 100))
+    chunks = split_into_chunks([{"id": "a", "title": "Refunds", "contents": f"Refunds\n{words}"}], tokenize_words)
+
+    assert len(chunks) == 2
+    assert all(chunk["text"].startswith("Refunds\n") and chunk["text"].count("Refunds") == 1 for chunk in chunks)
+    assert f"word{CHUNK_SIZE_IN_TOKENS - OVERLAP_IN_TOKENS}" in chunks[1]["text"]

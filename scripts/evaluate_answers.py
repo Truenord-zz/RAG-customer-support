@@ -31,14 +31,14 @@ def build_search_method(name, articles):
     )
 
 
-def retrieve(search_method, question, article_by_id, remove_correct_articles):
+def retrieve(search_method, question, article_by_id, remove_correct_articles, number_of_sources):
     start_time = time.perf_counter()
     ranking = search_method.search(question["question"])
     search_seconds = time.perf_counter() - start_time
 
     if remove_correct_articles:
         ranking = [article_id for article_id in ranking if article_id not in question["article_ids"]]
-    return [article_by_id[article_id] for article_id in ranking[:NUMBER_OF_SOURCES]], search_seconds
+    return [article_by_id[article_id] for article_id in ranking[:number_of_sources]], search_seconds
 
 
 def answer_and_judge(question, articles, search_seconds, answer_llm, judge_llm):
@@ -101,10 +101,21 @@ def summarize(rows):
     return summary
 
 
-def run(questions, search_method, article_by_id, answer_llm, judge_llm, remove_correct_articles):
+def run(
+    questions,
+    search_method,
+    article_by_id,
+    answer_llm,
+    judge_llm,
+    remove_correct_articles,
+    number_of_sources=NUMBER_OF_SOURCES,
+):
     # Search one question at a time, so the GPU timings are not disturbed.
     search_method.search(questions[0]["question"])  # warm up before timing
-    retrieved = [retrieve(search_method, question, article_by_id, remove_correct_articles) for question in questions]
+    retrieved = [
+        retrieve(search_method, question, article_by_id, remove_correct_articles, number_of_sources)
+        for question in questions
+    ]
 
     def process(question_and_sources):
         question, (articles, search_seconds) = question_and_sources
@@ -120,6 +131,7 @@ if __name__ == "__main__":
     parser.add_argument("--split", choices=list(JUDGE_BY_SPLIT), default="development")
     parser.add_argument("--questions", type=int, help="use a fixed random sample instead of all questions")
     parser.add_argument("--remove-correct-articles", action="store_true")
+    parser.add_argument("--sources", type=int, default=NUMBER_OF_SOURCES, help="articles given to the model")
     arguments = parser.parse_args()
 
     articles = load_articles()
@@ -136,6 +148,7 @@ if __name__ == "__main__":
         answer_llm=CachedLLM(CLAUDE_MODEL),
         judge_llm=CachedLLM(judge_model),
         remove_correct_articles=arguments.remove_correct_articles,
+        number_of_sources=arguments.sources,
     )
 
     summary = summarize(rows)
@@ -145,6 +158,8 @@ if __name__ == "__main__":
     name_parts = ["answers", arguments.split, arguments.search]
     if arguments.remove_correct_articles:
         name_parts.append("without_correct_articles")
+    if arguments.sources != NUMBER_OF_SOURCES:
+        name_parts.append(f"{arguments.sources}_sources")
     if arguments.questions:
         name_parts.append(f"sample{arguments.questions}")
     results_path = Path("results") / ("_".join(name_parts) + ".jsonl")
