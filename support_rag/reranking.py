@@ -5,6 +5,8 @@ from support_rag.hybrid_search import reciprocal_rank_fusion
 
 LARGE_MODEL_NAME = "BAAI/bge-reranker-v2-m3"
 SMALL_MODEL_NAME = "cross-encoder/ms-marco-MiniLM-L6-v2"
+# Made by scripts/train_reranker.py.
+TUNED_MODEL_PATH = "cache/tuned_reranker"
 ARTICLES_PER_SEARCH = 100
 
 

@@ -6,7 +6,7 @@ import pandas as pd
 from support_rag.data import load_articles, load_development_questions
 from support_rag.evaluation import ndcg_at_k, paired_bootstrap_interval, recall_at_k
 from support_rag.keyword_search import KeywordSearch
-from support_rag.reranking import LARGE_MODEL_NAME, SMALL_MODEL_NAME, RerankedSearch, load_reranker
+from support_rag.reranking import LARGE_MODEL_NAME, SMALL_MODEL_NAME, TUNED_MODEL_PATH, RerankedSearch, load_reranker
 from support_rag.semantic_search import SemanticSearch
 
 CANDIDATE_COUNTS = [100, 50, 20]
@@ -44,7 +44,7 @@ def summarize(scores, hybrid_scores, reference_scores):
         "rerank median ms": scores["rerank_ms"].median(),
         "rerank p95 ms": scores["rerank_ms"].quantile(0.95),
     }
-    for name, other_scores in [("hybrid", hybrid_scores), ("large-100", reference_scores)]:
+    for name, other_scores in [("hybrid", hybrid_scores), ("large-20", reference_scores)]:
         low, high = paired_bootstrap_interval(scores["recall"], other_scores["recall"])
         summary[f"vs {name}"] = (scores["recall"] - other_scores["recall"]).mean()
         summary[f"vs {name} low"] = low
@@ -61,7 +61,7 @@ if __name__ == "__main__":
     hybrid = RerankedSearch(keyword_search, semantic_search, reranker=None, number_of_candidates=100)
     scores_by_variant = {"hybrid": evaluate(hybrid, questions, use_reranker=False)}
 
-    for model_label, model_name in [("large", LARGE_MODEL_NAME), ("small", SMALL_MODEL_NAME)]:
+    for model_label, model_name in [("large", LARGE_MODEL_NAME), ("small", SMALL_MODEL_NAME), ("tuned", TUNED_MODEL_PATH)]:
         reranker = load_reranker(model_name)
         print(f"{model_name} on {reranker.device}")
         for number_of_candidates in CANDIDATE_COUNTS:
@@ -72,7 +72,7 @@ if __name__ == "__main__":
         del reranker
 
     summaries = {
-        variant: summarize(scores, scores_by_variant["hybrid"], scores_by_variant["large-100"])
+        variant: summarize(scores, scores_by_variant["hybrid"], scores_by_variant["large-20"])
         for variant, scores in scores_by_variant.items()
     }
     results_table = pd.DataFrame(summaries).T.round(3)
