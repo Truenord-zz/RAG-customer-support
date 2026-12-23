@@ -35,20 +35,18 @@ class SemanticSearch:
         np.save(embeddings_path, embeddings)
         return embeddings
 
-    def search(self, question, number_of_articles=100):
+    def best_chunk_by_article(self, question):
+        """Map every article id to the text of its best chunk, with the best article first."""
         question_embedding = self.model.encode("query: " + question, normalize_embeddings=True)
         similarity_scores = self.chunk_embeddings @ question_embedding
         chunk_positions_best_first = np.argsort(-similarity_scores)
 
-        ranked_article_ids = []
-        seen_article_ids = set()
+        best_chunks = {}
         for chunk_position in chunk_positions_best_first:
-            article_id = self.chunks[chunk_position]["article_id"]
-            if article_id in seen_article_ids:
-                continue
-            seen_article_ids.add(article_id)
-            ranked_article_ids.append(article_id)
-            if len(ranked_article_ids) == number_of_articles:
-                break
+            chunk = self.chunks[chunk_position]
+            if chunk["article_id"] not in best_chunks:
+                best_chunks[chunk["article_id"]] = chunk["text"]
+        return best_chunks
 
-        return ranked_article_ids
+    def search(self, question, number_of_articles=100):
+        return list(self.best_chunk_by_article(question))[:number_of_articles]

@@ -10,6 +10,7 @@ pip install -r requirements.txt
 python -m scripts.check_data
 python -m scripts.compare_search --methods bm25
 python -m scripts.compare_search --methods bm25 e5 hybrid
+python -m scripts.compare_reranking
 pytest
 ```
 

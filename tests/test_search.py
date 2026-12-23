@@ -1,8 +1,9 @@
 import pytest
 
-from support_rag.evaluation import ndcg_at_k, recall_at_k
+from support_rag.evaluation import ndcg_at_k, paired_bootstrap_interval, recall_at_k
 from support_rag.hybrid_search import reciprocal_rank_fusion
 from support_rag.keyword_search import KeywordSearch
+from support_rag.reranking import RerankedSearch
 
 
 def test_recall_counts_only_articles_within_k():
@@ -30,3 +31,32 @@ def test_keyword_search_finds_matching_article():
     ]
     ranking = KeywordSearch(articles).search("How do I get refunds?", number_of_articles=2)
     assert ranking[0] == "refund"
+
+
+def test_bootstrap_interval_excludes_zero_only_for_a_clear_difference():
+    low, high = paired_bootstrap_interval([1.0] * 90 + [0.0] * 10, [0.0] * 100)
+    assert 0.8 < low < 0.9 < high < 1.0
+    low, high = paired_bootstrap_interval([1.0, 0.0] * 50, [0.0, 1.0] * 50)
+    assert low < 0 < high
+
+
+def test_reranker_reorders_only_the_candidates():
+    class FakeKeywordSearch:
+        def search(self, question, number_of_articles):
+            return ["a", "b", "empty"]
+
+    class FakeSemanticSearch:
+        def best_chunk_by_article(self, question):
+            return {"a": "short", "b": "a longer chunk", "c": "the longest chunk of all"}
+
+    class LongestTextReranker:
+        def predict(self, pairs, show_progress_bar):
+            return [len(text) for _, text in pairs]
+
+    def search_with(number_of_candidates):
+        return RerankedSearch(
+            FakeKeywordSearch(), FakeSemanticSearch(), LongestTextReranker(), number_of_candidates
+        ).search("question")
+
+    assert search_with(3) == ["c", "b", "a"]
+    assert search_with(2) == ["b", "a"]

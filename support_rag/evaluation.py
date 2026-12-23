@@ -1,5 +1,7 @@
 import math
 
+import numpy as np
+
 
 def recall_at_k(ranked_article_ids, relevant_article_ids, k):
     relevant_articles = set(relevant_article_ids)
@@ -22,3 +24,13 @@ def ndcg_at_k(ranked_article_ids, relevant_article_ids, k):
         ideal_discounted_gain += 1 / math.log2(position + 1)
 
     return discounted_gain / ideal_discounted_gain
+
+
+def paired_bootstrap_interval(scores, other_scores, number_of_samples=10_000, seed=0):
+    """95% interval for the mean difference between two methods on the same questions."""
+    differences = np.asarray(scores) - np.asarray(other_scores)
+    random_generator = np.random.default_rng(seed)
+    sampled_positions = random_generator.integers(len(differences), size=(number_of_samples, len(differences)))
+    mean_differences = differences[sampled_positions].mean(axis=1)
+    low, high = np.percentile(mean_differences, [2.5, 97.5])
+    return low, high
