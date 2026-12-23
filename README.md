@@ -20,6 +20,17 @@ pytest
 
 Methods are compared on `wixqa_simulated`. `wixqa_expertwritten` is held out for the final test.
 
+## Demo
+
+Copy `.env.example` to `.env`, fill in `ANTHROPIC_API_KEY` and start the server:
+
+```
+python -m uvicorn support_rag.api:app
+```
+
+Open http://127.0.0.1:8000. `POST /ask` takes `{"question": "..."}` and returns the answer, its sources and the time for
+each step. The first start computes the E5 embeddings, which took 7 minutes on an RTX 2060 SUPER.
+
 ## Results
 
 See [results/README.md](results/README.md). The numbers are from the development questions. The final test has not been run.

@@ -1,6 +1,8 @@
 anthropic
 bm25s
 datasets
+fastapi
+httpx
 numpy
 openai
 pandas
@@ -9,3 +11,4 @@ pytest
 PyStemmer
 python-dotenv
 sentence-transformers
+uvicorn

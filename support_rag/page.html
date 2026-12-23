@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Wix support assistant</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#04140d);--ink:light-dark(#10201a,#eef7f2);--main:light-dark(#00a86b,#0b6b48);--soft:light-dark(#ffe3ec,#3a1f2a);--line:light-dark(#c9d6d0,#274437)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,sans-serif}
+header{background:var(--main);color:#fff;padding:32px 16px 28px}
+header>*,main{max-width:860px;margin-inline:auto}
+h1{font-size:34px;line-height:1.1;margin-block:0 16px}
+form{display:flex;flex-wrap:wrap;gap:8px}
+textarea{flex:1 1 320px;font:inherit;padding:12px;min-height:76px;border:0;border-radius:4px;background:var(--bg);color:var(--ink);resize:vertical}
+button{font:inherit;font-weight:700;min-height:44px;padding:0 24px;border:0;border-radius:4px;background:light-dark(#10201a,#eef7f2);color:light-dark(#fff,#04140d);cursor:pointer}
+button:disabled{opacity:.6;cursor:wait}
+#examples{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:10px}
+#examples button{background:none;color:#fff;padding:0;font-weight:400;text-decoration:underline;text-align:start}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+main{padding:28px 16px 56px}
+#answer{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 24px;max-width:70ch}
+#answer.declined{background:var(--soft);padding:16px}
+a{color:inherit}h2{font-size:20px;margin:0 0 8px}
+ol{list-style:none;margin:0 0 28px;padding:0}
+li{display:flex;gap:12px;border-top:1px solid var(--line);padding:10px 0;scroll-margin-top:16px}
+li:target{background:var(--soft)}
+#times div{display:grid;grid-template-columns:7em 1fr 5em;gap:10px;align-items:center;margin:4px 0}
+#times i{display:block;height:14px;background:var(--main);min-width:2px}#times b{font-weight:400;text-align:end}
+</style>
+</head>
+<body>
+<header>
+<h1>Wix support assistant</h1>
+<form id="form"><textarea id="question" maxlength="1000" required aria-label="Your question" placeholder="Ask about domains, bookings, invoices …"></textarea><button id="send">Ask</button></form>
+<div id="examples"></div>
+</header>
+<main>
+<p id="status" role="status">The answer comes only from Wix help articles, and every source can be opened.</p>
+<div id="result" hidden>
+<p id="answer"></p>
+<section id="source-section"><h2>Sources</h2><ol id="sources"></ol></section>
+<section><h2>Time</h2><div id="times"></div><p id="cached" hidden>This answer was saved from an earlier question, so the answer step is faster than normal.</p></section>
+</div>
+</main>
+<script>
+const byId = id => document.getElementById(id);
+const create = (tag, text) => Object.assign(document.createElement(tag), { textContent: text ?? "" });
+
+for (const example of ["Can I migrate a site from the Wix Editor to the Studio Editor?", "How can I change the MX email server in my Wix account?", "What is the best pizza in Naples?"]) {
+  const button = create("button", example);
+  button.type = "button";
+  button.onclick = () => { byId("question").value = example; byId("form").requestSubmit(); };
+  byId("examples").append(button);
+}
+
+function showAnswer(result) {
+  const answer = byId("answer");
+  answer.replaceChildren();
+  answer.className = result.declined ? "declined" : "";
+  if (result.declined) {
+    answer.textContent = "I can't answer that from the help articles. " + (result.decline_reason ?? "");
+  } else {
+    const known = new Set(result.sources.map(source => source.number));
+    for (const part of result.answer.split(/(\[\d+\])/)) {
+      const number = Number(part.slice(1, -1));
+      if (/^\[\d+\]$/.test(part) && known.has(number)) {
+        const link = create("a", part);
+        link.href = "#source-" + number;
+        answer.append(link);
+      } else answer.append(part);
+    }
+  }
+
+  byId("source-section").hidden = !result.sources.length;
+  byId("sources").replaceChildren(...result.sources.map(source => {
+    const row = create("li");
+    row.id = "source-" + source.number;
+    const link = create("a", source.title);
+    if (source.url.startsWith("https://")) { link.href = source.url; link.target = "_blank"; link.rel = "noopener noreferrer"; }
+    row.append(create("span", "[" + source.number + "]"), link);
+    return row;
+  }));
+
+  const times = result.milliseconds;
+  byId("times").replaceChildren(...[["Search", times.search], ["Re-ranking", times.rerank], ["Answer", times.answer], ["Total", times.total]].map(([name, value]) => {
+    const row = create("div"), bar = create("i");
+    bar.style.width = 100 * value / Math.max(times.total, 1) + "%";
+    row.append(create("span", name), bar, create("b", value.toLocaleString("en") + " ms"));
+    return row;
+  }));
+  byId("cached").hidden = !result.answer_from_cache;
+  byId("result").hidden = false;
+}
+
+byId("form").onsubmit = async event => {
+  event.preventDefault();
+  byId("send").disabled = true;
+  byId("result").hidden = true;
+  byId("status").textContent = "Reading the help articles …";
+  try {
+    const response = await fetch("/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: byId("question").value }) });
+    const result = await response.json();
+    if (!response.ok) throw new Error(typeof result.detail === "string" ? result.detail : "Please write a question of 3 to 1,000 characters.");
+    showAnswer(result);
+    byId("status").textContent = "";
+  } catch (error) {
+    byId("status").textContent = error instanceof TypeError ? "The server did not respond. Is it running?" : error.message;
+  }
+  byId("send").disabled = false;
+};
+byId("question").onkeydown = event => { if (event.key === "Enter" && !event.shiftKey) { event.preventDefault(); byId("form").requestSubmit(); } };
+</script>
+</body>
+</html>
