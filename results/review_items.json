@@ -1,0 +1,352 @@
+[
+ {
+  "id": "a01",
+  "question": "I want to use a button that people can click and it will reveal info without linking to another page",
+  "reference_answer": "You can achieve this by using collapsible text in the Wix Editor. Add a collapsible text box to your site, and set it up so that parts of the text are hidden. Visitors can click a button to reveal the full text without navigating to another page. To do this, go to the Editor, click 'Add Elements,' then 'Text,' and select 'Collapsible Text.' Customize the layout and button settings as needed.",
+  "answer": "Add a button and link it to a lightbox, which shows your info in a popup without leaving the page [3]. First, add a button: click Add Elements, then Button, then choose a button type such as Text & Icon Buttons, and click or drag it onto the page [4]. Next, create or select the lightbox that holds your info by adding a lightbox and clicking it to edit it [5]. Finally, select the button, click the Link icon, choose Lightbox from the link type list, select your lightbox, and click Done [3][4].",
+  "judge_factuality": 0.5
+ },
+ {
+  "id": "a02",
+  "question": "What will I lose from moving from a Business plan to a Core plan?",
+  "reference_answer": "When moving from a Business Premium plan to a Core Premium plan, you may lose certain features such as e-commerce capabilities, higher storage and bandwidth limits, advanced marketing and SEO tools, and priority customer support. For specific details, check the Premium Plans page.",
+  "answer": "Moving from Business to Core, you would lose these Business features: File download [2]; Point of Sale (POS) [2]; automated sales tax for 100 transactions per month [2]; and the Standard developer platform, since Core includes only the Basic developer platform [2]. Core also has lower limits: 5 collaborators instead of 10 [2], 50GB storage instead of 100GB [2], 10 lead-capture forms instead of 25 [2], up to 50 fields, steps and conditions per form instead of 75 [2], and up to 7 submission email recipients instead of 20 [2].",
+  "judge_factuality": 0.25
+ },
+ {
+  "id": "a03",
+  "question": "can I get the invoice re-issued with the correct address",
+  "reference_answer": "Yes, you can get the invoice re-issued with the correct address by going to the Invoices section in your site's dashboard, clicking the More Actions icon next to the relevant invoice, selecting 'Edit,' updating the address, and then resending the invoice to your customer.",
+  "answer": "Yes, if the invoice is not Paid or Void, you can update the customer's email address and resend it. In your site's dashboard, click the More Actions icon next to the invoice, click Edit, update the email address, and then click Send Invoice [3]. When you update the email on a sent invoice, its status changes back to Draft and a new invoice link is created, so resend it by email or with the new link [3]. Updating the email on a paid invoice does not change that paid invoice; the change only appears in your Contact List [3]. The articles do not cover changing a postal address on an invoice [3].",
+  "judge_factuality": 0.25
+ },
+ {
+  "id": "a04",
+  "question": "Can you offer me any discounts for Wix hosting?",
+  "reference_answer": "While I can't provide specific discount details, you can often find promotions and special offers directly on the Wix website.",
+  "answer": "Yes, if your organization is a charity or non-profit that is a TechSoup member. Wix partners with TechSoup to offer 70% off a 2-year Wix Premium plan, which includes hosting one website [2]. The offer is available in listed countries [2]. It is not available to organizations that have already upgraded to a Premium plan [2]. To apply, go to the Wix/TechSoup offer and submit a request; if TechSoup approves it, you will receive an email with instructions for receiving your subscription [2]. Organizations can request one coupon code every 2 years [2].",
+  "judge_factuality": 0.25
+ },
+ {
+  "id": "a05",
+  "question": "how to remove a payment method",
+  "reference_answer": "credit card info can only be removed when there are no active subscriptions attached. If an active subscription is attached, you can update the card info.",
+  "answer": "To remove a payment method from your Wix account, go to Payment Methods in your Wix account, click Actions, click Remove, then click Remove to confirm. You can only remove a payment method that is not connected to an active subscription [2].",
+  "judge_factuality": 0.75
+ },
+ {
+  "id": "a06",
+  "question": "how do you scroll sections over other sections",
+  "reference_answer": "to make a section stick as visitors scroll, use the sticky position feature. Alternatively, for scroll effects, add a background scroll effect like Parallax or Zoom In.",
+  "answer": "Pin the section so it stays in place as visitors scroll, and it will overlap the section below it by default [1]. In the Editor, click the section, click Position in the Inspector, then select Pinned from the Position type drop-down [1]. The section must border at least one edge of the page (top, bottom, rightmost or leftmost) on all breakpoints [1].",
+  "judge_factuality": 0.75
+ },
+ {
+  "id": "a07",
+  "question": "how can I delete my shop and cancel my plan",
+  "reference_answer": "to delete your shop, go to Wix Editor, click Pages & Menu, then Actions next to Store Pages, and select Delete Store. To cancel your plan, go to Premium Subscriptions in your Wix account, click More Actions next to the relevant plan, and select Cancel Plan.",
+  "answer": "To delete your store: in your editor, click Pages & Menu on the left side, click the Actions icon next to Store Pages, select Delete Store, then click Delete to confirm [3]. Deleting the store does not cancel your Premium or Studio plan [3]. To cancel your plan: go to Premium Subscriptions in your Wix account, click the More Actions icon next to the plan, click Cancel Plan, then click Cancel Now to confirm [1]. The plan stays active until the end of the current subscription period and then will not renew [1].",
+  "judge_factuality": 1.0
+ },
+ {
+  "id": "a08",
+  "question": "how to stop email notifications for bookings even after turning them off",
+  "reference_answer": "ensure email and SMS notifications are deactivated in Booking Settings, check for active automations, and perform a test booking to verify changes.",
+  "answer": "If the booking emails are going to your staff members, delete their email address from the Email field on the Staff tab: go to Staff in your site's dashboard, hover over the staff member and click Edit, delete the address from the Email field, click Save, and repeat for all relevant staff members [2]. Their email notifications for new bookings, rescheduled sessions, and cancellations stop once the address is removed [2]. If you use a merchant account (e.g. PayPal, Stripe, Authorize.net), the booking email goes to the address associated with that account [2]. The articles do not explain how to stop booking emails that continue after the New booking emails toggle is turned off [2].",
+  "judge_factuality": 0.25
+ },
+ {
+  "id": "a09",
+  "question": "how to resend an email marketing campaign to a specific group",
+  "reference_answer": "Go to Email Marketing in your site's dashboard, click 'View all Campaigns' and select the 'Published' tab, find the campaign you want to resend and click 'Reuse,' edit the campaign as needed, click 'Next' and select 'Target group' under 'Who are you sending this email to,' click '+ Add Segment' and select the relevant segments, click 'Choose Segments' and then 'Send now' to resend your campaign.",
+  "answer": "Go to Email Marketing in your site's dashboard and find the campaign under Most recent email campaigns. Click the Resend icon, which appears 24 hours after the first send, to resend it to contacts who didn't open it [2]. Add a subject line, which you can keep or tweak [2]. You can select specific contacts to target before you click Send Now [2]. Resending counts toward your monthly balance [2].",
+  "judge_factuality": 0.25
+ },
+ {
+  "id": "a10",
+  "question": "how to cancel both site plan and domain after already paying",
+  "reference_answer": "to cancel both your site plan and domain, you need to do it separately by going to the Premium Subscriptions page, clicking the More Actions icon next to the relevant plan or domain, and selecting 'Cancel Plan' or 'Cancel domain.' Your plan and domain will remain active until the end of the subscription period.",
+  "answer": "To cancel your site plan, go to Premium Subscriptions in your Wix account, click the More Actions icon next to the plan, click Cancel Plan, then click Cancel Now to confirm. The plan stays active until the end of the subscription period and then will not renew [3]. To cancel your domain, go to Premium Subscriptions, click the More Actions icon next to the domain, click Cancel domain, select Cancel auto renew, and click Submit. You keep ownership until the end of the subscription period [2]. Canceling one does not cancel the other, so you must cancel both separately [1][2]. If you cancel during the first 14 days of a site plan, it ends immediately and you are fully refunded within 20 business days [1]. Wix domain purchases are non-refundable and have no 14-day trial [2].",
+  "judge_factuality": 1.0
+ },
+ {
+  "id": "a11",
+  "question": "how to take my site off live",
+  "reference_answer": "To take your Wix site offline, you can unpublish it by opening your site in the Wix Editor, selecting 'Site' in the top toolbar, clicking 'Unpublish Site' and confirming. Alternatively, you can unpublish from your sites dashboard by going to Settings > Website settings > Unpublish.",
+  "answer": "To take your site off live, unpublish it. From the Wix Editor: open your site, select Site in the top toolbar, click Unpublish Site, select Unpublish in the dashboard window, then click Unpublish in the pop-up to confirm [1]. From the dashboard: go to Settings, click Website settings, click Unpublish at the top of the page, then click Unpublish in the pop-up to confirm [1]. Unpublishing does not cancel your domain or Premium plan [1].",
+  "judge_factuality": 1.0
+ },
+ {
+  "id": "a12",
+  "question": "how can I update the payment method for my premium plan after being charged on the wrong credit card",
+  "reference_answer": "To update your payment method, go to Premium Subscriptions in your Wix account, find the subscription, click the More Actions icon next to the plan, select Update Payment Method, and enter your new card details",
+  "answer": "To change the card on your Premium plan, go to Premium Subscriptions in your Wix account, click the More Actions icon next to the relevant subscription, click Update Payment Method, click Use another payment method, enter your card details, and click Update [2]. You can also click Update Payment Method under the relevant subscription, update your card details, and click Submit [4]. The articles do not cover refunding a charge that was already made to the wrong card.",
+  "judge_factuality": 1.0
+ },
+ {
+  "id": "a13",
+  "question": "how to edit texts of each language on a Wix site",
+  "reference_answer": "use the Wix Multilingual feature, go to your editor, switch to the language you want to edit, select the text element, and click 'Edit Translation' or 'Auto-translate' to enter or edit the translation, then publish your changes once done",
+  "answer": "Using Wix Multilingual, go to the Translation Manager in your site's dashboard, choose the language at the top left, click an item from the list, add or edit the translation, and click Save [5]. Alternatively, in the editor, click the Switch languages drop-down menu, select the language, select the text element, and click Edit Translation or Auto-translate [5]. To publish, go to Multilingual in the dashboard, click the Status drop-down next to your language and select Visible, then click Publish at the top right of the editor [5]. Collapsible text can only be translated manually [5].",
+  "judge_factuality": 1.0
+ },
+ {
+  "id": "a14",
+  "question": "i want to transfer my google workspace account from wix to myself",
+  "reference_answer": "you can transfer your Google Workspace business email from Wix to Google by contacting Wix Customer Care for assistance. This is an irreversible action, and once transferred, you cannot repurchase the business email through Wix.",
+  "answer": "To transfer your Google Workspace business email from Wix to Google, contact Wix Customer Care for assistance [1][4]. This disconnects the business email from your Wix account [1][4]. This is an irreversible action, and once transferred to Google, you cannot repurchase the business email through Wix [1][4].",
+  "judge_factuality": 1.0
+ },
+ {
+  "id": "a15",
+  "question": "Can I migrate a site from the Studio Editor to the Wix Editor?",
+  "reference_answer": "It is not possible to move sites you have created in the Studio Editor to the classic Wix Editor. Likewise, classic Wix Editor sites in your account cannot be moved to the Studio Editor.",
+  "answer": "No, sites created in the Studio Editor cannot be moved to the classic Wix Editor, and classic Wix Editor sites cannot be moved to the Studio Editor [3]. If you started a site in the Studio Editor, switching it to the Wix Editor is not possible [4].",
+  "judge_factuality": 1.0
+ },
+ {
+  "id": "a16",
+  "question": "How can I redirect users to the website language based on their geographic location?",
+  "reference_answer": "Currently, Wix does not offer a built-in feature to automatically redirect users based on their geographic location. The language auto-switch feature only works based on the browser's language settings. However, you can manually set up different language versions of your site and provide a language menu for users to select their preferred language.",
+  "answer": "Location-based redirects are available only through the Routing feature for Wix Studio enterprise customers, and it must be requested [2]. Steps: 1) Go to Routing in your Enterprise dashboard and click + Create Route [2]. 2) Set the URL base and an optional URL path, choose a Wix site or external link as the destination, then click Create Route [2]. 3) Hover over the route, click Manage Sites, add alternative sites, and set their language and location targeting [2]. Visitors from outside your specified locations are sent to the default site you set [2].",
+  "judge_factuality": 0.0
+ },
+ {
+  "id": "a17",
+  "question": "I would like to delete my webpage and leave Wix.",
+  "reference_answer": "The 14-day trial period does not apply to renewal payments. However, if you have an extenuating circumstance, you can request a refund by having an Expert look into your situation. To do this, you would need to click on the request page link (which would be provided in the Wix interface) to submit your refund request for review. This allows Wix to consider your specific situation beyond the standard refund policy.",
+  "answer": "To delete a page, open Pages & Menu in the Editor, hover over the page, click the More Actions icon, click Delete, confirm, and publish your site [1]. If it is your home page, set another page as the home page first [1]. To leave Wix and close your account, first cancel all premium plans, domains, and other subscriptions in Premium Subscriptions and wait for them to expire, or transfer them [4]. Then remove any extra external domains [4], move your remaining sites to Trash from the site dashboard via Site Actions, then Move to Trash [4], and finally click Close Account [4]. Note that canceling a plan does not delete your site content, and a site can be deleted only after its plan is canceled or unassigned [2].",
+  "judge_factuality": 0.0
+ },
+ {
+  "id": "a18",
+  "question": "how to handle multiple bookings for same registrant",
+  "reference_answer": "To allow clients to book multiple participants for a single service in Wix Bookings, go to Booking Services in your site's dashboard, edit or create a service, adjust Booking Preferences for group bookings, and set a price per participant. Group bookings are available for classes and courses, not appointments.",
+  "answer": "To book several services for the same client in one appointment, go to Booking Calendar, click Add or select a time slot, choose Appointment, and enter the client name. Click Continue, select the first service, set the date, arrival time, and location, then click + Add Another Service to add more, up to five services [5]. You can change each service's start time to add a buffer or let them overlap, and edit the staff member or duration per service [5]. Then click Book, or Book & Collect Payment [5]. Multi-service appointments cannot be set to repeat, and clients can only cancel the whole booking, not one service [5]. For multiple class sessions, the cart is used instead [5].",
+  "judge_factuality": 0.0
+ },
+ {
+  "id": "a19",
+  "question": "I would like to do a refund on the website",
+  "reference_answer": "Wix domain purchases are non-refundable and not included in the trial period.",
+  "answer": "It depends on what you are refunding. To refund a customer's payment made through Wix Payments, go to Payments in your site's dashboard, click the payment, click Refund, enter the amount and an optional note, then click Refund. Refunds can take 3-5 business days to reach the customer [3]. To refund a Wix Premium or Studio site plan, cancel the plan within 14 days of purchase to receive a full refund, which can take up to 20 business days to appear on the credit card statement [5].",
+  "judge_factuality": 0.25
+ },
+ {
+  "id": "a20",
+  "question": "What's the difference between 'site sessions' and 'unique visitors'?",
+  "reference_answer": "Site sessions' refer to visits to your site, starting when a visitor arrives and ending after a period of inactivity. Multiple page views and actions can occur within a single session. 'Unique visitors' are individual people who visit your site, counted uniquely by device and browser. If the same person visits from different devices, they are counted as separate unique visitors.",
+  "answer": "A site session is a visit to your site that starts when a visitor reaches your site and ends after 30 minutes of inactivity; a visitor can have multiple sessions and multiple page views within each session [3][2]. A unique visitor is a person who visited your site, counted once per device and browser, so the same person visiting from 2 different devices counts as 2 unique visitors [3][2].",
+  "judge_factuality": 0.75
+ },
+ {
+  "id": "a21",
+  "question": "how do I delete a page from my Wix site when delete is not an option",
+  "reference_answer": "To delete a page, go to the Wix Editor, click on 'Pages & Menu,' hover over the page, click the 'More Actions' icon, and select 'Delete.' If the page is linked to a Wix app, such as Wix Bookings, you need to delete the app to remove the page.",
+  "answer": "If the page is your current homepage, first set another page as the homepage by clicking Set as Homepage, then delete the old one [5]. If the page is linked to a Wix app (such as Blog, Stores, or Bookings), you must delete the app instead: cancel the app's paid subscription if you have one, click My Business on the left side of the Editor, select the app, click the More Actions icon next to it, and click Delete App [3][5].",
+  "judge_factuality": 0.5
+ },
+ {
+  "id": "a22",
+  "question": "I have just been charged due to auto-renewal and want to cancel this payment for a Wix site plan",
+  "reference_answer": "To cancel the auto-renewal and the recent charge for your Wix site plan, go to Premium Subscriptions in your Wix account, click the More Actions icon next to the relevant plan, click 'Cancel Plan' and then 'Cancel Now' to confirm. If within the refund period, you will be refunded; otherwise, the plan remains active until the end of the current subscription period.",
+  "answer": "The articles do not say how to get back a renewal charge that has already been processed. To stop future renewals, go to Premium Subscriptions in your Wix account, click the More Actions icon next to the plan, click Cancel Plan, then click Cancel Now to confirm [1][3]. Turning off auto-renewal means the plan ends when the subscription expires [1]. The 14-day refund period applies to initial upgrades, and cancelling within it ends the plan immediately [1][3].",
+  "judge_factuality": 0.5
+ },
+ {
+  "id": "a23",
+  "question": "I can't see how to edit my website",
+  "reference_answer": "To edit your website on a desktop, go to your site's dashboard and click 'Edit Site' to access the Wix Editor. From there, you can add and customize elements, adjust your site's design, and optimize it for mobile. Remember to save and publish your changes when you're ready.",
+  "answer": "To open the Editor, go to your site's dashboard and click Edit Site next to your site's name [2]. If you only see the content mode and not the full mode, your role may only include the Edit Content permission. The full mode requires at least one of the Edit Site Structure or Edit Layout & Design permissions [1].",
+  "judge_factuality": 0.75
+ },
+ {
+  "id": "a24",
+  "question": "I need to cancel my subscription",
+  "reference_answer": "To cancel your domain and Premium plan, you'll need to do it separately: For the Premium Plan, go to your Premium Subscriptions page, click the More Actions icon next to the relevant plan, and click 'Cancel Plan' and confirm. For the Domain, go to your Premium Subscriptions page, click the More Actions icon next to the relevant domain, and click 'Cancel Domain' and confirm. Both services will remain active until the end of their current subscription periods.",
+  "answer": "It depends on the type of subscription. For a pricing plan on a site, log in to the site, click your member profile, click My Subscriptions, click the More Actions arrow next to your plan, click Cancel Subscription, then click Yes, Cancel [1]. This option only appears if the site owner has enabled cancellation for the plan [1][5]. For a Wix app subscription, go to Premium Subscriptions in your Wix account, click the More Actions icon next to the app, click Cancel App, select Cancel auto renew, and click Submit [2]. Canceling a subscription does not trigger a refund [1].",
+  "judge_factuality": 0.25
+ },
+ {
+  "id": "a25",
+  "question": "how do I connect Wix Stores to Shippo app",
+  "reference_answer": "To connect Wix Stores to the Shippo app, go to Manage Apps in your site's dashboard, click Get More Apps, search for the Shippo app, click Add to Site, and then Agree & Add. Log into your existing Shippo account or create a new one. Once set up, your previous orders will appear in Shippo, and you can select orders to fulfill and print shipping labels.",
+  "answer": "Before you begin, enter your business address on the Business Info page [3]. Then: 1) In your site's dashboard, go to Manage Apps and click Get More Apps [3]. 2) Search for the Shippo app and click Add to Site [3]. 3) Click Agree & Add [3]. 4) Log into your existing Shippo account, or create a new one by filling in the required fields and clicking Try Shippo for Free, then fill in your business information and click Finish [3]. Once set up, your store orders appear in Shippo [3].",
+  "judge_factuality": 0.75
+ },
+ {
+  "id": "a26",
+  "question": "How can I add an MX record to Wix for a domain connected via name servers?",
+  "reference_answer": "To add an MX record to Wix while your domain is connected via name servers: Go to Domains in your Wix account, click the Domain Actions icon next to the relevant domain, select 'Edit MX Records,' click '+ Add Another' to add a new MX record, enter the mail server address and priority for the new MX record, and click 'Save.'",
+  "answer": "Go to Domains in your Wix account, click the Domain Actions icon next to the domain, and select Edit MX Records [1]. Choose your email provider from the drop-down and click Start Connecting if it is listed [1]. If it is not listed, select Other, get your provider's MX records, then enter each mail server address in the Points to field, adding lowest Priority value first, using + Add Another for extra records, and click Connect Business Email [1].",
+  "judge_factuality": 0.75
+ },
+ {
+  "id": "a27",
+  "question": "how to change on checkout page the telephone number that customer is putting",
+  "reference_answer": "To change the telephone number field on the checkout page, go to your site's dashboard and navigate to Checkout Settings. Click 'Edit' under Checkout form, then click on the Phone field and select 'Settings.' Ensure that the phone number format is consistent with the Delivery Details section. You can also make the phone number optional or mandatory by enabling or disabling the 'Required field' toggle.",
+  "answer": "The articles don't explain how to change a phone number a customer has already entered. You can control the Phone field on the Checkout Page: go to Checkout Settings in your site's dashboard, click Customize your checkout, click Edit next to Checkout form, click the Phone field in the preview, then enable or disable the Required field toggle [2]. If disabled, customers can complete checkout without entering a phone number [2]. The Phone field cannot be deleted [2]. For PayPal checkout, the phone number is requested in your PayPal account under Website Preferences, where you select the On (Required Field) checkbox in the Contact Telephone Number section [1][3].",
+  "judge_factuality": 0.5
+ },
+ {
+  "id": "a28",
+  "question": "how to report someone infringing on copyright",
+  "reference_answer": "Wix complies with the DMCA and will take action against copyright infringements when necessary. The process involves providing details about the copyrighted content, the infringing site, and contact information, followed by confirming sworn statements and submitting a digital signature.",
+  "answer": "To report a copyright infringement by a Wix user, fill out Wix's automated DMCA Copyright Complaint Form, which is the fastest way to report a case [1]. Wix responds to clear notices of alleged infringement that comply with the DMCA [1]. To report other abusive content such as copyright infringement, you can also visit the report abuse page [4].",
+  "judge_factuality": 0.5
+ },
+ {
+  "id": "a29",
+  "question": "how to insert images in a slide",
+  "reference_answer": "To insert images into a slide in Wix Editor, click on your slideshow in the editor, use the blue arrows to navigate to the relevant slide, and drag and drop the image element onto the slide and position it as needed.",
+  "answer": "In the Wix Editor, click the slideshow, use the arrows next to the slide number to go to the slide, click Change Slide Background, click Image or Video, select a file from the Media Manager or click Upload Media, then click Change Background [4]. For an ADI slideshow, hover over the slideshow and click Edit, hover over the relevant slide and click the Edit icon under the Slideshow items list, then replace the image in the edit panel [1].",
+  "judge_factuality": 0.5
+ },
+ {
+  "id": "a30",
+  "question": "I recently moved my website to wix.com and updated the DNS records, but I get an error message when trying to connect. What should I do?",
+  "reference_answer": "Ensure your DNS records are set correctly: A Record '@' to the specified IP address and CNAME Record 'www' to pointing.wixdns.net. It may take up to 48 hours for changes to propagate. If issues persist, check domain status, SSL certificate, and propagation status, or refer to the Wix Domain Assistant for troubleshooting.",
+  "answer": "The articles cover two likely errors. If you see \"This domain is associated with another Wix account,\" sign in to the Wix account where the domain is located and move the domain to your desired account [2]. If you see \"Hostname already in use\" when updating your DNS records, another record elsewhere uses the same host name. Remove that other record if it isn't required, or ask your service provider for a different hostname. The \"www\" host name is reserved for connecting a Wix site only [3].",
+  "judge_factuality": 0.0
+ },
+ {
+  "id": "b01",
+  "question": "How do I make an image smaller on my mobile site when I can't crop it?",
+  "reference_answer": "To make an image smaller on your mobile site without cropping it, adjust its size in the mobile editor by clicking the image, clicking the Settings icon, choosing Reset Image Proportions if needed, and dragging the corners of the image to make it smaller.",
+  "answer": "Click the image in the mobile Editor, then drag its handles to make it smaller. [1]",
+  "judge_factuality": 0.75
+ },
+ {
+  "id": "b02",
+  "question": "need to purchase another email address from Wix",
+  "reference_answer": "To purchase another email address through Wix, go to the Business Email section in your Wix account, click 'Add Users,' select the number of additional business emails, choose your payment method, and submit your purchase.",
+  "answer": "To purchase another business email from Wix: go to Business Email in your Wix account, click Get a Business Email, select the domain if you have more than one, set the quantity, enter the email prefix, click Continue, choose a Google Workspace plan and Monthly or Yearly subscription, click Continue to Checkout, select your payment method, and click Submit Purchase [1]. You can purchase several emails per domain, up to 300 total and 20 per transaction [1]. Once purchased, you can set up additional emails by going to Business Email, clicking Show User Info, then More Actions and Set Up User [5].",
+  "judge_factuality": 0.75
+ },
+ {
+  "id": "b03",
+  "question": "how do I unsync and resync my Google Calendar with Wix Bookings",
+  "reference_answer": "To unsync and resync your Google Calendar with Wix Bookings: Go to the Booking Calendar in your site's dashboard, click the More Actions icon at the top, select 'Sync personal calendar,' click 'Unsync' next to Google Calendar and confirm, then click 'Sync' next to Google Calendar again and follow the prompts to re-sync.",
+  "answer": "To unsync: go to Staff in your site's dashboard, click the relevant staff member, click Unsync under Staff settings, then click Unsync again to confirm [1]. To resync: go to Staff, click the relevant staff member, and click Invite to Sync Calendar; then click Email invite and ask the staff member to click Accept Invite in the email [1]. They must accept the invite from a desktop, then click Sync Calendars, click Sync next to Google Calendar, and click Continue to grant the necessary permissions [1]. Only your primary Google calendar can be synced [4].",
+  "judge_factuality": 0.25
+ },
+ {
+  "id": "b04",
+  "question": "how to unpublish a Wix site",
+  "reference_answer": "Open your site in the Wix Editor, select 'Site' in the top toolbar, click 'Unpublish Site', and confirm by clicking 'Unpublish' in the pop-up. Your site will no longer be accessible to the public, but you can republish it anytime.",
+  "answer": "The articles say you can unpublish an existing site to take it offline while you make changes, and you must publish it again when you're ready [4]. They do not give step-by-step instructions for unpublishing a site. The steps shown in the articles are for unpublishing a blog post [1].",
+  "judge_factuality": 0.25
+ },
+ {
+  "id": "b05",
+  "question": "how to edit the book a room",
+  "reference_answer": "To edit the 'Book a Room' page in Wix Hotels by HotelRunner: Go to your site's editor, click the Booking Page element, and click 'Settings' to customize display, text, and design options. You can also manage room types and other details from the Room Types tab in your site's dashboard.",
+  "answer": "To customize the Book a Room page in the Wix Hotels by HotelRunner app: Click Pages on the left side of the editor. Click Book a Room under Wix Hotels. Click the Booking Page element on the page. Click Settings. Then choose Display to set the reservation summary position and amenity icons, Text to edit the page text, or Design to customize the page design [1].",
+  "judge_factuality": 0.75
+ },
+ {
+  "id": "b06",
+  "question": "How can I get a refund for a renewal payment I did not want to renew?",
+  "reference_answer": "The 14-day trial period does not apply to renewal payments, but you can turn off auto-renewal to avoid future charges. For extenuating circumstances, you can request an expert to look into your situation.",
+  "answer": "Google Workspace business email renewals purchased through Wix are non-refundable [2]. If you believe you were charged in error, contact Wix to request a refund [2]. To avoid future renewals, go to Premium Subscriptions in your Wix account, click the More Actions icon next to the business email, click Cancel business email, select the I still want to cancel checkbox, and click Cancel business email before your next payment date [5].",
+  "judge_factuality": 0.5
+ },
+ {
+  "id": "b07",
+  "question": "how do i transfer ownership of a website in wix",
+  "reference_answer": "To transfer ownership of a website in Wix: Go to your sites dashboard, click the Site Actions icon, select 'Transfer Site,' enter the new owner's email, fill out required details, choose whether to transfer the site's premium plan, domain, and business email, decide if you want to keep a copy or remain as a co-owner, click 'Continue,' review the transfer summary, and click 'Transfer Ownership.' The new owner will receive an email to accept the transfer.",
+  "answer": "Go to your site's dashboard, click Site Actions, then click Transfer Site [2][3]. Enter the new owner's email address and choose whether to keep your role as Website Manager on the site [2]. If the site has Premium services, select the options to transfer the Premium plan and, if applicable, the domain and business email [5]. Click Next, review the details, and click Transfer Ownership [2][3][5]. The new owner receives an email and must click Accept Transfer and sign in to their Wix account within 3 days [1][5].",
+  "judge_factuality": 0.75
+ },
+ {
+  "id": "b08",
+  "question": "Can guests post or upload content on a Wix site without being members?",
+  "reference_answer": "Currently, Wix does not support allowing non-members to post on forums or groups or upload content to a gallery. Posting and uploading are restricted to site members to ensure a controlled and secure environment.",
+  "answer": "No, guests cannot post. Guests can only read, like, and share forum posts [1][2]. To post, follow, like, and comment, visitors need to sign up and become members [2]. Guests also do not have upload or posting rights in the forum as described in the articles, so the articles do not state that guests can upload content on a Wix site.",
+  "judge_factuality": 0.75
+ },
+ {
+  "id": "b09",
+  "question": "How can I connect my GoDaddy domain to Wix quickly?",
+  "reference_answer": "The fastest way is via pointing by updating the A record and CNAME record in your GoDaddy account. However, DNS propagation can still take up to a few hours.",
+  "answer": "Upgrade your Wix site, since a plan is required to connect your own domain [1]. In your Wix account, go to Domains, click Add an Existing Domain, then Connect a domain you already own, select your site, and enter your GoDaddy domain [1]. Log into your GoDaddy account, go to My Products, find your domain, click DNS, then click Change in the name servers section and select Enter my own name servers (advanced) [1]. Replace the name servers with the Wix name servers shown on your Wix domains page and click I've replaced my name servers [1]. It may take up to 48 hours for the change to propagate [1].",
+  "judge_factuality": 0.25
+ },
+ {
+  "id": "b10",
+  "question": "can I request a refund for a Wix domain purchase",
+  "reference_answer": "Wix domain purchases are non-refundable and not included in the trial period.",
+  "answer": "Wix domain purchases do not have the 14-day money-back guarantee that applies to site plans [2]. If you feel you deserve a refund, contact Wix and the request will be reviewed [2].",
+  "judge_factuality": 0.5
+ },
+ {
+  "id": "b11",
+  "question": "how to cancel and request a refund for a renewal purchase",
+  "reference_answer": "the trial period does not apply to renewal payments, but you can turn off auto-renewal to avoid future charges. For extenuating circumstances, contact an expert for assistance.",
+  "answer": "Cancel the renewal from Premium Subscriptions in your Wix account [3]. A refund is only available within the 14-day trial, meaning the first 14 days of having the plan, and you must cancel the plan from Premium Subscriptions to get it [3]. After the trial, the upgraded storage is not refundable, but you can cancel its renewal [3]. These steps are described for storage plans in the article, so they may not cover every Premium renewal [3].",
+  "judge_factuality": 0.5
+ },
+ {
+  "id": "b12",
+  "question": "What are the refund policies for domain purchases?",
+  "reference_answer": "Wix domain purchases are not included in the trial and are non-refundable.",
+  "answer": "Wix domain purchases are separate from Premium or Studio plan purchases and do not have a 14-day money-back guarantee [1][2]. To request a refund, contact Customer Care, who will review your request [1]. If you no longer want the domain, turn off auto renewal so it expires on the next renewal date [1].",
+  "judge_factuality": 0.25
+ },
+ {
+  "id": "b13",
+  "question": "I recently moved my website to wix.com and updated the DNS records, but I get an error message when trying to connect. What should I do?",
+  "reference_answer": "Ensure your DNS records are set correctly: A Record '@' to the specified IP address and CNAME Record 'www' to pointing.wixdns.net. It may take up to 48 hours for changes to propagate. If issues persist, check domain status, SSL certificate, and propagation status, or refer to the Wix Domain Assistant for troubleshooting.",
+  "answer": "The articles cover two likely errors. If you see \"This domain is associated with another Wix account,\" sign in to the Wix account where the domain is located and move the domain to your desired account [2]. If you see \"Hostname already in use\" when updating your DNS records, another record elsewhere uses the same host name. Remove that other record if it isn't required, or ask your service provider for a different hostname. The \"www\" host name is reserved for connecting a Wix site only [3].",
+  "judge_factuality": 0.0
+ },
+ {
+  "id": "b14",
+  "question": "how to insert images in a slide",
+  "reference_answer": "To insert images into a slide in Wix Editor, click on your slideshow in the editor, use the blue arrows to navigate to the relevant slide, and drag and drop the image element onto the slide and position it as needed.",
+  "answer": "In the Wix Editor, click the slideshow, use the arrows next to the slide number to go to the slide, click Change Slide Background, click Image or Video, select a file from the Media Manager or click Upload Media, then click Change Background [4]. For an ADI slideshow, hover over the slideshow and click Edit, hover over the relevant slide and click the Edit icon under the Slideshow items list, then replace the image in the edit panel [1].",
+  "judge_factuality": 0.5
+ },
+ {
+  "id": "b15",
+  "question": "Why is the video not playing sound even when sound is enabled?",
+  "reference_answer": "Videos set to autoplay always start on mute due to browser restrictions. Turning off autoplay will allow sound to play when users press the play button.",
+  "answer": "Most internet browsers only allow videos to autoplay when the sound is muted, so an autoplaying VideoBox plays without sound [1][2][3]. Visitors can turn the sound on in a single video player set to autoplay, since videos play muted but viewers can unmute them [5].",
+  "judge_factuality": 0.5
+ },
+ {
+  "id": "b16",
+  "question": "I have just been charged due to auto-renewal and want to cancel this payment for a Wix site plan",
+  "reference_answer": "To cancel the auto-renewal and the recent charge for your Wix site plan, go to Premium Subscriptions in your Wix account, click the More Actions icon next to the relevant plan, click 'Cancel Plan' and then 'Cancel Now' to confirm. If within the refund period, you will be refunded; otherwise, the plan remains active until the end of the current subscription period.",
+  "answer": "To stop future auto-renewals, go to Premium Subscriptions in your Wix account, click the More Actions icon next to the relevant plan, click Cancel Plan, then click Cancel Now to confirm [1][2]. Cancelling does not end the plan immediately; it remains active until the end of the current subscription period and then will not renew [2]. If you cancel within the first 14 days of purchase, the plan ends immediately and you are fully refunded within the next 20 business days [2]. If you cancel after 14 days, the plan stays active until the end of the billing cycle [2].",
+  "judge_factuality": 0.75
+ },
+ {
+  "id": "b17",
+  "question": "How do I get notified of purchases",
+  "reference_answer": "To get notified of purchases on Wix, you can set up email, desktop, and mobile push notifications through your site's dashboard and the Wix app.",
+  "answer": "To get notified when a fan buys your music, go to Settings in your site's dashboard, click Music Settings, and turn on the Sales notifications toggle. Notifications are sent to the email address registered to your Wix account [1].",
+  "judge_factuality": 0.5
+ },
+ {
+  "id": "b18",
+  "question": "how to set up offline payments for invoices on Wix",
+  "reference_answer": "to set up manual (offline) payments for Wix Invoices, go to Invoices in your site's dashboard, click More Actions and select Accept payments, scroll down to Manual Payments, click Connect next to Manual Payments, select the relevant payment type, enter the instructions, and enable the Accepting payments toggle.",
+  "answer": "Set up manual payments: in your site's dashboard, go to Accept Payments, scroll to Manual Payments, click Connect, select Manual payment, Cash payment or Offline payment, enter the payment instructions in the text box, and enable the Accepting payments toggle [1]. To record an offline payment on an invoice, go to Invoices in your site's dashboard, click the More Actions icon next to the invoice, click Record payment, enter the amount received, payment date and payment method, and click Record Payment [4]. Partial payments can be recorded for offline payments only, and you must record the full amount for the invoice to show as Paid [4].",
+  "judge_factuality": 1.0
+ },
+ {
+  "id": "b19",
+  "question": "how to report someone infringing on copyright",
+  "reference_answer": "Wix complies with the DMCA and will take action against copyright infringements when necessary. The process involves providing details about the copyrighted content, the infringing site, and contact information, followed by confirming sworn statements and submitting a digital signature.",
+  "answer": "To report content that infringes copyright on a Wix site, visit Wix's report abuse page [3]. Wix's Security team handles security issues, and the article directs copyright infringement to the relevant teams rather than Security [5].",
+  "judge_factuality": 0.25
+ },
+ {
+  "id": "b20",
+  "question": "How can I cancel my Wix Premium Plan - Light and get a refund?",
+  "reference_answer": "To cancel your Wix Premium Plan - Light, go to the Premium Subscriptions page in your Wix account, click the More Actions icon next to the relevant plan, and select 'Cancel Plan' followed by 'Cancel Now' to confirm. If canceled within the first 14 days, you are eligible for a full refund. To check the refund status, visit the Refund Page.",
+  "answer": "If you purchased your Premium plan within the last 14 days, you can cancel it from Premium Subscriptions in your Wix account or use the cancel button in the refund article to choose the plan to cancel, and you'll get a full refund [1]. Your payment method is refunded automatically, but allow up to 20 business days for the refund to appear on your credit card statement [1]. After canceling, the plan is deactivated immediately and Premium features are no longer available [1]. Refunds do not apply to plan renewals or upgrades of an existing plan [1].",
+  "judge_factuality": 0.75
+ }
+]
