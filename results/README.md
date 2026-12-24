@@ -2,8 +2,8 @@
 
 This page is for readers who want the details. The short version is in the [main README](../README.md).
 
-**Status:** all numbers here are from the 200 development questions, measured on 23 and 24 December 2026. The final test
-has not been run.
+**Status:** the final test was run once, on 24 December 2026. The version that was tested has the git tag
+`final-test-version`. All other numbers are from the 200 development questions.
 
 ## Words used here
 
@@ -26,7 +26,65 @@ has not been run.
 Factuality and Context Recall come from the WixQA paper. A language model gives the grades. The prompts are my own, and I
 gave the model 10 articles where the paper used 5, so the numbers cannot be compared directly with the paper.
 
-## Current version
+## Final test
+
+200 questions written by experts, graded by GPT-4o. No question failed.
+
+| | BM25 | Current version | Difference | 95% interval |
+|---|---|---|---|---|
+| Factuality | 0.710 | **0.820** | 0.110 | 0.061 to 0.160 |
+| Context Recall | 0.700 | **0.808** | 0.108 | 0.068 to 0.150 |
+| Supported claims | 0.981 | 0.976 | | |
+| Declined | 10.0% | 5.5% | | |
+| Median / p95 time | 2.0 / 6.2 s | 2.0 / 6.1 s | | |
+
+So the answer to the main question is yes. The current version got a higher Factuality on 51 questions, a lower one on 22 and
+the same on 127. The scores are higher than on the development questions, but both the questions and the grader are different,
+so that is not an improvement.
+
+**With the correct articles hidden** it declined 11.0%, far from the goal of 80%. 56.5% of the answers were still good, 22.5%
+partly right and 10.0% poor.
+
+**The 18 questions that were declined or got a Factuality below 0.5:**
+
+| Cause | Questions |
+|---|---|
+| Declined, although the articles held at least half of the answer | 8 |
+| Poor answer, although the articles held at least half of the answer | 5 |
+| The search did not find enough, and the assistant declined | 3 |
+| The search did not find enough, and the assistant gave a poor answer | 2 |
+
+**The search methods:**
+
+| Method | Recall@5 | nDCG@10 |
+|---|---|---|
+| BM25 | 0.482 | 0.418 |
+| BM25 + RM3 | 0.485 | 0.404 |
+| E5 | 0.649 | 0.548 |
+| Hybrid | 0.623 | 0.549 |
+| Hybrid + small re-ranker | 0.612 | 0.527 |
+| Hybrid + trained small re-ranker (current version) | 0.636 | 0.540 |
+| Hybrid + large re-ranker | 0.668 | 0.579 |
+
+Most of the gain over BM25 comes from the search that matches meaning. The trained re-ranker is not clearly better than no
+re-ranker: the difference in Recall@5 is 0.012 (-0.039 to 0.065). The large one is 0.045 better than no re-ranker, which may
+also be chance (-0.010 to 0.102). I did not test the answers without a re-ranker here, and I have not changed the version
+after seeing these numbers.
+
+### The plan, written before the test
+
+- **Main question:** does the current version get a higher Factuality than BM25? The answer is the difference with its 95%
+  interval, calculated by `scripts/compare_answers.py`.
+- **Also reported:** Context Recall, supported claims, declined questions, time, the result with the correct articles
+  hidden, and Recall@5 and nDCG@10 for each search method.
+- **Grader:** GPT-4o (`gpt-4o-2024-08-06`), so Claude does not grade its own answers. Its scores are never compared with the
+  development scores, which Claude Haiku 5.5 gave.
+- **Rules:** nothing is changed after the numbers are known. A call that fails for technical reasons is repeated. If it
+  still fails, the question is left out for both versions, and the number is reported.
+- **Known overlap:** one final-test question is worded much like a development question. Training questions that were
+  worded much like a question from either set were removed.
+
+## Current version on the development questions
 
 | | BM25 | Hybrid + large re-ranker | Hybrid + trained small re-ranker |
 |---|---|---|---|
@@ -49,37 +107,26 @@ The 48 questions that were declined or got a Factuality below 0.5:
 | Poor answer, although the articles held at least half of the answer | 11 |
 | Declined, although the articles held at least half of the answer | 7 |
 
-## Plan for the final test
-
-This was written before the test was run.
-
-- **Main question:** does the current version get a higher Factuality than BM25? The answer is the difference with its 95%
-  interval, calculated by `scripts/compare_answers.py`.
-- **Also reported:** Context Recall, supported claims, declined questions, time, the result with the correct articles
-  hidden, and Recall@5 and nDCG@10 for each search method.
-- **Grader:** GPT-4o (`gpt-4o-2024-08-06`), so Claude does not grade its own answers. Its scores are never compared with the
-  development scores, which Claude Haiku 5.5 gave.
-- **Rules:** nothing is changed after the numbers are known. A call that fails for technical reasons is repeated. If it
-  still fails, the question is left out for both versions, and the number is reported.
-- **Known overlap:** one final-test question is worded much like a development question. Training questions that were
-  worded much like a question from either set were removed.
-
 ## Can the automatic grader be trusted?
 
 I graded 30 answers from 1 to 5 without seeing the grader's score. The answers were picked to cover all five grades, so they
 are not a random sample.
 
-| | All 30 | Without 2 bad reference answers |
+| | Claude Haiku 5.5 (development) | GPT-4o (final test) |
 |---|---|---|
-| Same grade | 12 | 11 of 28 |
-| At most one grade apart | 24 | 22 of 28 |
-| Agree on whether the answer is good (4 or 5) | 24 | 22 of 28 |
+| Same grade | 12 of 30 | 17 of 30 |
+| At most one grade apart | 24 of 30 | 22 of 30 |
+| Agree on whether the answer is good (4 or 5) | 24 of 30 | 22 of 30 |
+| Grader stricter / more lenient than me | 14 / 4 | 7 / 6 |
 
-When we disagreed, the grader was usually the stricter one (14 against 4). So there is no sign that Claude is kind to its own
-answers. This check says nothing about GPT-4o. Some reference answers are wrong too: one question about leaving Wix has an
-answer about refunds.
+Claude was usually stricter than me, so there is no sign that it is kind to its own answers. GPT-4o was about as often
+stricter as more lenient. Both disagree with me on some answers, so a single grade can be wrong, and the averages say more.
+Some reference answers are wrong too: one question about leaving Wix has an answer about refunds. Without the two bad
+reference answers, the picture is the same (22 and 21 of 28 agree on whether the answer is good).
 
 ## What I tried
+
+All numbers in this section are from the development questions.
 
 ### Training the small re-ranker: kept
 
@@ -215,7 +262,10 @@ python -m scripts.train_embeddings
 python -m scripts.compare_embeddings
 ```
 
-Each `evaluate_answers` run costs about 0.80 USD on the development questions. Answers from the models are saved in `cache/`,
+The final test uses the same scripts with `--split final-test`, and `compare_judge` has `--judge gpt-4o`.
+
+Each `evaluate_answers` run costs about 0.80 USD on the development questions. The whole final test cost about 21 USD, almost
+all of it for GPT-4o. Answers from the models are saved in `cache/`,
 so repeating a run on the same computer is free. The models can answer slightly differently on another computer.
 
 ## Files
@@ -223,6 +273,7 @@ so repeating a run on the same computer is free. The models can answer slightly 
 | File | What is in it |
 |---|---|
 | `answers_development_*.jsonl` | Every question, answer, source and grade. `tuned` is the current version, `reranked` uses the large re-ranker |
+| `answers_final-test_*.jsonl`, `search_final-test.csv`, `reranking_final-test.csv` | The same for the final test |
 | `answer_check_development_*.jsonl` | The verdicts from the check before answering |
 | `search_development.csv`, `reranking_development.csv`, `rm3_development.csv`, `embeddings_development.csv` | The search results |
 | `review_items.json`, `human_ratings.json` | The answers I checked by hand, and my grades |

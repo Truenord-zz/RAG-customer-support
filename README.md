@@ -23,31 +23,33 @@ and real types of customer questions with reference answers (MIT license).
 
 ## Does it work?
 
-I compared it with a simple version that only searches by matching words. Both answered the same 200 questions, and
-another call to a language model graded every answer against the reference answer.
+I compared it with a simple version that only searches by matching words. Both answered the same 200 questions, written by
+experts at Wix. I had not used these questions to choose any settings, and the test was run once. A language model from
+another company (GPT-4o) graded every answer against the reference answer.
 
 | Out of 200 questions | Simple word search | This project |
 |---|---|---|
-| Good answer | 94 | **113** |
-| Partly right | 35 | 39 |
-| Poor answer | 37 | 25 |
-| Declined to answer | 34 | 23 |
+| Good answer | 133 | **160** |
+| Partly right | 28 | 22 |
+| Poor answer | 19 | 7 |
+| Declined to answer | 20 | 11 |
 
-The average score rose from 0.53 to 0.61 on a scale from 0 to 1. The gain is larger than chance alone would explain (95%
-interval: 0.03 to 0.12). Half of the answers were ready within 1.9 seconds.
+The average score rose from 0.71 to 0.82 on a scale from 0 to 1. The gain is larger than chance alone would explain (95%
+interval: 0.06 to 0.16). Half of the answers were ready within about 2 seconds.
 
-**These are not the final numbers.** I used the same 200 questions to choose the settings, so the result may be a little
-too good. The final test uses 200 other questions, runs once and has not been run yet.
-
-I also graded 30 answers by hand. The automatic grader and I agreed on whether the answer was good in 24 of them.
+The automatic grader is not perfect. I graded 30 other answers by hand, and we agreed on whether the answer was good in 22 of
+them.
 
 ## What it gets wrong
 
-- **It answers too often when it should decline.** When I hid the correct articles, it declined only 46 of 200 questions.
-  In 72 cases it still found a good answer in other articles, but 42 answers were poor. My goal was to decline 80%.
-- **The search misses articles.** This caused 30 of the 48 poor or declined answers above.
-- **It misunderstands the customer.** One customer bought a plan for the wrong "domain" but meant the wrong site. The
-  assistant did not see that.
+- **It rarely declines when the right article is missing.** When I hid the correct articles, it declined only 22 of 200
+  questions. In 113 cases it still found a good answer in other articles, but 20 answers were poor. My goal was to decline
+  80%.
+- **It sometimes declines when it could have helped.** In 8 of the 11 declined questions, the articles held at least half of
+  the answer. One customer asked about refunds for a "Premium Light" plan. The assistant had the refund rules for Premium
+  plans, but declined because the name "Light" was not there.
+- **The sorting step may not be worth it.** It clearly helped on the questions I used during development. In the final test,
+  the search was not clearly better with it than without it.
 
 ## What could make it better
 
