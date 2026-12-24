@@ -1,90 +1,81 @@
-# Customer support RAG
+# Customer support assistant that shows its sources
 
-Answers customer support questions from a knowledge base of 6,221 help articles and cites its sources.
-It declines when the articles do not hold the answer.
+A customer asks a question. The assistant finds the right help articles, writes a short answer and shows which articles
+it used. If the articles do not hold the answer, it should say so instead of guessing.
 
 ![The demo page with an answer and its sources](docs/demo.jpg)
 
-Data: [WixQA](https://huggingface.co/datasets/Wix/WixQA) by Wix.com AI Research (MIT).
+**Why not just ask a chatbot?** A language model on its own can make up an answer that sounds right. Here it may only use
+the company's own help articles, so every answer can be checked. This is called RAG, retrieval-augmented generation:
+first search, then write.
 
-## Results
-
-**Final test:** not run yet. It uses the 200 expert-written questions once, after everything is locked, with GPT-4o as judge.
-
-The numbers below are from the 200 development questions, which were also used to choose the settings.
-Claude Haiku 5.5 is both the answering model and the judge here.
-
-| | BM25 | Hybrid + fine-tuned re-ranker |
-|---|---|---|
-| Factuality, declined counts as 0 | 0.530 | **0.605** |
-| Context Recall | 0.615 | **0.706** |
-| Claims supported by the cited articles | 0.954 | 0.960 |
-| Declined | 17.0% | 11.5% |
-| Median / p95 | 1.9 / 6.0 s | 1.9 / 5.9 s |
-
-The gain in Factuality is 7.5 points (95% interval 2.8 to 12.2).
-
-![Speed against quality for the re-rankers](results/speed_quality.svg)
-
-The small re-ranker was fine-tuned on 5,531 synthetic questions. It loses 1.2 points in Recall@5 against a model that
-takes 10 times as long (95% interval -5.8 to 3.3), and Factuality is the same.
-
-All experiments, including the ones that did not help, are in [results/README.md](results/README.md).
+The project uses [WixQA](https://huggingface.co/datasets/Wix/WixQA), a public dataset from Wix with 6,221 help articles
+and real types of customer questions with reference answers (MIT license).
 
 ## How it works
 
-1. **Search:** BM25 and E5 embeddings each rank the articles, and the two lists are combined with reciprocal rank fusion.
-2. **Re-ranking:** a fine-tuned MiniLM cross-encoder reads the best chunk of 20 candidates and reorders them.
-3. **Answer:** Claude Haiku 5.5 gets the 10 best articles and must cite them or decline. An answer that cites an unknown
-   source, or none, is rejected.
+1. **Search.** Two methods look for articles. One matches words, the other matches meaning, so "get my money back" can
+   find an article about refunds. The two lists are combined.
+2. **Sort.** A small model reads the 20 best candidates and puts the most relevant first. I trained it further on 5,531
+   example questions.
+3. **Answer.** A language model (Claude Haiku 5.5) gets the 10 best articles. It must point to its sources or decline.
+   The code rejects an answer that has no source, or that points to an article it was never given.
 
-## Remaining errors
+## Does it work?
 
-48 of the 200 development answers were declined or got a Factuality below 0.5.
+I compared it with a simple version that only searches by matching words. Both answered the same 200 questions, and
+another call to a language model graded every answer against the reference answer.
 
-- **The search does not find enough (30, of which 16 were declined).** For "how can I switch from AI-generated site to
-  custom" it finds nothing about copying the content to a new site.
-- **Wrong answer from good articles (11).** A student council without a company is told that it cannot use Wix Payments,
-  although it can sign up as an individual.
-- **Declined, although the articles hold at least half of the answer (7).** One customer bought a plan for the wrong
-  "domain" but meant the wrong site, and the assistant did not make that connection.
+| Out of 200 questions | Simple word search | This project |
+|---|---|---|
+| Good answer | 94 | **113** |
+| Partly right | 35 | 39 |
+| Poor answer | 37 | 25 |
+| Declined to answer | 34 | 23 |
 
-Some reference answers are also wrong: one question about leaving Wix has an answer about refunds.
+The average score rose from 0.53 to 0.61 on a scale from 0 to 1. The gain is larger than chance alone would explain (95%
+interval: 0.03 to 0.12). Half of the answers were ready within 1.9 seconds.
 
-When the correct articles are removed, the assistant declines only 23% of the questions. The goal was 80%. 36% still get
-a good answer from other articles, but 21% get a poor one.
+**These are not the final numbers.** I used the same 200 questions to choose the settings, so the result may be a little
+too good. The final test uses 200 other questions, runs once and has not been run yet.
 
-## Run
+I also graded 30 answers by hand. The automatic grader and I agreed on whether the answer was good in 24 of them.
+
+## What it gets wrong
+
+- **It answers too often when it should decline.** When I hid the correct articles, it declined only 46 of 200 questions.
+  In 72 cases it still found a good answer in other articles, but 42 answers were poor. My goal was to decline 80%.
+- **The search misses articles.** This caused 30 of the 48 poor or declined answers above.
+- **It misunderstands the customer.** One customer bought a plan for the wrong "domain" but meant the wrong site. The
+  assistant did not see that.
+
+It is a demo, not a finished product. Real customers should not use it without a person checking the answers.
+
+## Try it
+
+You need Python 3.12, an API key from Anthropic and preferably an NVIDIA graphics card. Without one, the first start is
+slow, because the program has to read all the articles once.
 
 ```
 pip install -r requirements.txt
-python -m scripts.train_reranker
 ```
 
-The training takes about 40 minutes on an RTX 2060 SUPER, including the first E5 embeddings. The model is saved in
-`cache/tuned_reranker`.
-
-For the demo, copy `.env.example` to `.env`, fill in `ANTHROPIC_API_KEY` and start the server:
+Copy `.env.example` to `.env`, write your key after `ANTHROPIC_API_KEY=` and start the demo:
 
 ```
 python -m uvicorn support_rag.api:app
 ```
 
-Open http://127.0.0.1:8000. `POST /ask` takes `{"question": "..."}` and returns the answer, its sources and the time for
-each step.
+Then open http://127.0.0.1:8000.
 
-To repeat the experiments:
+The demo starts with the original small sorting model. To use the trained one, run `python -m scripts.train_reranker`
+first. It takes about 40 minutes on an RTX 2060 SUPER.
 
-```
-python -m scripts.check_data
-python -m scripts.compare_search --methods bm25 bm25_rm3 e5 hybrid
-python -m scripts.compare_reranking
-python -m scripts.draw_speed_chart
-python -m scripts.evaluate_answers --search bm25
-python -m scripts.evaluate_answers --search tuned
-python -m scripts.evaluate_answers --search tuned --remove-correct-articles
-python -m scripts.compare_judge
-pytest
-```
+## Find your way around
 
-The answers cost about 0.80 USD per run on the development questions. `wixqa_expertwritten` is held out for the final test.
+| Folder | What is in it |
+|---|---|
+| `support_rag/` | The assistant: search, sorting, answers, grading and the demo page |
+| `scripts/` | Training and the experiments |
+| `results/` | [All results explained](results/README.md), and every answer with its grade |
+| `tests/` | Automatic tests, which run on GitHub at every change |
