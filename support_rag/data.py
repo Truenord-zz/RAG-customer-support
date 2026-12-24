@@ -11,6 +11,10 @@ def load_development_questions():
     return load_dataset(DATASET_NAME, "wixqa_simulated")["train"].to_list()
 
 
+def load_questions(split):
+    return load_development_questions() if split == "development" else load_final_test_questions()
+
+
 def load_synthetic_questions():
     return load_dataset(DATASET_NAME, "wixqa_synthetic")["train"].to_list()
 

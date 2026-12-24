@@ -8,14 +8,14 @@ from pathlib import Path
 import pandas as pd
 
 from support_rag.answering import NUMBER_OF_SOURCES, answer_question
-from support_rag.data import load_articles, load_development_questions, load_final_test_questions
+from support_rag.data import load_articles, load_questions
 from support_rag.judging import judge_context_recall, judge_factuality, judge_groundedness
 from support_rag.keyword_search import KeywordSearch
 from support_rag.llm import CLAUDE_MODEL, GPT_MODEL, CachedLLM, LLMError
 
 # Scores from two judges cannot be compared, so each data split has exactly one.
 JUDGE_BY_SPLIT = {"development": CLAUDE_MODEL, "final-test": GPT_MODEL}
-SIMULTANEOUS_QUESTIONS = {CLAUDE_MODEL: 8, GPT_MODEL: 2}
+SIMULTANEOUS_QUESTIONS = {CLAUDE_MODEL: 8, GPT_MODEL: 4}
 
 
 def build_search_method(name, articles):
@@ -43,7 +43,11 @@ def retrieve(search_method, question, article_by_id, remove_correct_articles, nu
 
 
 def answer_and_judge(question, articles, search_seconds, answer_llm, judge_llm):
-    row = {"question": question["question"], "reference_answer": question["answer"]}
+    row = {
+        "question": question["question"],
+        "reference_answer": question["answer"],
+        "correct_article_ids": question["article_ids"],
+    }
     try:
         answer, result = answer_question(question["question"], articles, answer_llm)
         row.update(
@@ -53,6 +57,7 @@ def answer_and_judge(question, articles, search_seconds, answer_llm, judge_llm):
             invalid_sources=answer.has_invalid_sources,
             cited_article_ids=answer.cited_article_ids,
             retrieved_article_ids=[article["id"] for article in articles],
+            search_seconds=search_seconds,
             total_seconds=search_seconds + result.seconds,
             answer_cost=result.cost_in_usd,
             judge_cost=0.0,
@@ -62,14 +67,17 @@ def answer_and_judge(question, articles, search_seconds, answer_llm, judge_llm):
         row["context_recall"], result = judge_context_recall(
             question["question"], question["answer"], articles, judge_llm
         )
+        row["context_recall_reason"] = result.output.justification
         row["judge_cost"] += result.cost_in_usd
         if not answer.declined:
             row["factuality"], result = judge_factuality(
                 question["question"], question["answer"], answer.text, judge_llm
             )
+            row["factuality_reason"] = result.output.justification
             row["judge_cost"] += result.cost_in_usd
             cited_articles = [article for article in articles if article["id"] in answer.cited_article_ids]
             row["groundedness"], result = judge_groundedness(answer.text, cited_articles, judge_llm)
+            row["unsupported_claims"] = [claim.claim for claim in result.output.claims if not claim.supported]
             row["judge_cost"] += result.cost_in_usd
     except LLMError as error:
         row["error"] = str(error)
@@ -128,7 +136,7 @@ def run(
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--search", choices=["bm25", "reranked", "tuned"], default="reranked")
+    parser.add_argument("--search", choices=["bm25", "reranked", "tuned"], default="tuned")
     parser.add_argument("--split", choices=list(JUDGE_BY_SPLIT), default="development")
     parser.add_argument("--questions", type=int, help="use a fixed random sample instead of all questions")
     parser.add_argument("--remove-correct-articles", action="store_true")
@@ -137,7 +145,7 @@ if __name__ == "__main__":
 
     articles = load_articles()
     article_by_id = {article["id"]: article for article in articles}
-    questions = load_development_questions() if arguments.split == "development" else load_final_test_questions()
+    questions = load_questions(arguments.split)
     if arguments.questions:
         questions = random.Random(0).sample(questions, arguments.questions)
 

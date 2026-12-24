@@ -1,15 +1,17 @@
+import argparse
 import time
 from pathlib import Path
 
 import pandas as pd
 
-from support_rag.data import load_articles, load_development_questions
+from support_rag.data import load_articles, load_questions
 from support_rag.evaluation import ndcg_at_k, paired_bootstrap_interval, recall_at_k
 from support_rag.keyword_search import KeywordSearch
 from support_rag.reranking import LARGE_MODEL_NAME, SMALL_MODEL_NAME, TUNED_MODEL_PATH, RerankedSearch, load_reranker
 from support_rag.semantic_search import SemanticSearch
 
-CANDIDATE_COUNTS = [100, 50, 20]
+# The final test only measures the number that was chosen on the development questions.
+CANDIDATE_COUNTS = {"development": [100, 50, 20], "final-test": [20]}
 
 
 def evaluate(search_method, questions, use_reranker=True):
@@ -53,8 +55,12 @@ def summarize(scores, hybrid_scores, reference_scores):
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--split", choices=["development", "final-test"], default="development")
+    arguments = parser.parse_args()
+
     articles = load_articles()
-    questions = load_development_questions()
+    questions = load_questions(arguments.split)
     keyword_search = KeywordSearch(articles)
     semantic_search = SemanticSearch(articles)
 
@@ -64,7 +70,7 @@ if __name__ == "__main__":
     for model_label, model_name in [("large", LARGE_MODEL_NAME), ("small", SMALL_MODEL_NAME), ("tuned", TUNED_MODEL_PATH)]:
         reranker = load_reranker(model_name)
         print(f"{model_name} on {reranker.device}")
-        for number_of_candidates in CANDIDATE_COUNTS:
+        for number_of_candidates in CANDIDATE_COUNTS[arguments.split]:
             variant = f"{model_label}-{number_of_candidates}"
             search_method = RerankedSearch(keyword_search, semantic_search, reranker, number_of_candidates)
             scores_by_variant[variant] = evaluate(search_method, questions)
@@ -79,4 +85,4 @@ if __name__ == "__main__":
     print(results_table.to_string())
 
     Path("results").mkdir(exist_ok=True)
-    results_table.to_csv("results/reranking_development.csv", index_label="variant")
+    results_table.to_csv(f"results/reranking_{arguments.split}.csv", index_label="variant")

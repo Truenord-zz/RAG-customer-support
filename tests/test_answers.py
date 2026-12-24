@@ -1,5 +1,7 @@
+import pandas as pd
 import pytest
 
+from scripts.compare_answers import cause_of_weak_answer, compare
 from scripts.evaluate_answers import run, summarize
 from support_rag.answering import ModelAnswer, answer_question
 from support_rag.judging import Claim, Claims, Rating, judge_groundedness, rating_to_score
@@ -108,3 +110,28 @@ def test_a_failed_call_is_counted_and_does_not_stop_the_run():
 
     summary = summarize(evaluate_with(RefusingLLM()))
     assert summary["failed"] == 1 and summary["questions"] == 0
+
+
+def saved_answers(**columns):
+    return pd.DataFrame({"question": ["a", "b", "c"], **columns}).set_index("question")
+
+
+def test_comparison_counts_declined_as_zero_and_uses_shared_questions():
+    answers = saved_answers(factuality=[1.0, None, 0.5], context_recall=[1.0, 0.0, 0.5])
+    baseline = saved_answers(factuality=[0.5, 0.0, 1.0], context_recall=[1.0, 0.0, 0.5]).drop("c")
+    table = compare(answers, baseline)
+    assert table.at["factuality", "score"] == 0.5
+    assert table.at["factuality", "difference"] == 0.25
+    assert table.at["context_recall", "difference"] == 0
+
+
+@pytest.mark.parametrize("declined, factuality, context_recall, expected", [
+    (False, 0.75, 0.0, None),
+    (True, None, 0.25, "search did not find enough, declined"),
+    (False, 0.25, 0.25, "search did not find enough, answered"),
+    (True, None, 0.5, "declined, although the articles held the answer"),
+    (False, 0.0, 1.0, "poor answer from good articles"),
+])
+def test_cause_of_weak_answer(declined, factuality, context_recall, expected):
+    answer = {"declined": declined, "factuality": factuality, "context_recall": context_recall}
+    assert cause_of_weak_answer(answer) == expected

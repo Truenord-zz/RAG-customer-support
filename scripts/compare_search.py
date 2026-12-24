@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from support_rag.data import load_articles, load_development_questions
+from support_rag.data import load_articles, load_questions
 from support_rag.evaluation import ndcg_at_k, recall_at_k
 from support_rag.keyword_search import KeywordSearch
 
@@ -53,10 +53,11 @@ def build_search_methods(method_names, articles):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--methods", nargs="+", choices=["bm25", "bm25_rm3", "e5", "hybrid"], default=["bm25"])
+    parser.add_argument("--split", choices=["development", "final-test"], default="development")
     arguments = parser.parse_args()
 
     articles = load_articles()
-    questions = load_development_questions()
+    questions = load_questions(arguments.split)
 
     results = {}
     for name, search_method in build_search_methods(arguments.methods, articles).items():
@@ -66,4 +67,4 @@ if __name__ == "__main__":
     print(results_table)
 
     Path("results").mkdir(exist_ok=True)
-    results_table.to_csv("results/search_development.csv", index_label="method")
+    results_table.to_csv(f"results/search_{arguments.split}.csv", index_label="method")
