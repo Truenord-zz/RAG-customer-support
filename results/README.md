@@ -154,6 +154,35 @@ questions and counted on the rest.
 The score is almost the same for good and poor answers, so it cannot tell them apart. A good answer has the higher score in
 only 58% of the pairs, where 50% is a coin toss.
 
+### Checking the articles before answering: not kept
+
+An extra call to Claude Haiku 5.5 first decides whether the articles hold the answer. If not, the assistant declines. The rule
+was set before the run: keep it if it stops at least a quarter of the poor answers when the correct articles are hidden, and
+the normal Factuality falls by at most 0.01.
+
+| | Poor answers stopped | Good or partly right answers lost | Factuality |
+|---|---|---|---|
+| Normal | 8 of 25 | 12 of 152 | 0.605 to 0.557 |
+| Correct articles hidden | 11 of 42 | 9 of 112 | 0.435 to 0.389 |
+
+It met the first half of the rule but not the second.
+
+### Training E5: not kept
+
+`scripts/train_embeddings.py` trains the upper half of E5 on the same machine-written questions as the re-ranker. On 618 held-out
+machine-written questions, Recall@5 rose from 0.977 to 0.990. On the development questions it did not help the full search:
+
+| | Original E5 | Trained E5 | 95% interval for the difference |
+|---|---|---|---|
+| E5 alone, Recall@5 | 0.592 | 0.631 | -0.018 to 0.098 |
+| E5 alone, nDCG@10 | 0.502 | 0.543 | 0.004 to 0.078 |
+| Full search, Recall@5 | **0.642** | 0.618 | -0.065 to 0.015 |
+| Full search, Recall@10 | **0.760** | 0.740 | -0.060 to 0.018 |
+
+The rule was to switch only if more correct articles were among the 10 that the assistant reads. The machine-written questions
+are too easy to teach the search much about real ones. The re-ranker was also trained on candidates from the original E5, and
+it was not trained again here.
+
 ### The first search experiments
 
 | Method | Recall@5 | nDCG@10 | Median time |
@@ -181,6 +210,9 @@ python -m scripts.evaluate_answers --search tuned --remove-correct-articles
 python -m scripts.compare_answers
 python -m scripts.compare_judge
 python -m scripts.analyse_decline_threshold
+python -m scripts.analyse_answer_check
+python -m scripts.train_embeddings
+python -m scripts.compare_embeddings
 ```
 
 Each `evaluate_answers` run costs about 0.80 USD on the development questions. Answers from the models are saved in `cache/`,
@@ -191,5 +223,6 @@ so repeating a run on the same computer is free. The models can answer slightly 
 | File | What is in it |
 |---|---|
 | `answers_development_*.jsonl` | Every question, answer, source and grade. `tuned` is the current version, `reranked` uses the large re-ranker |
-| `search_development.csv`, `reranking_development.csv`, `rm3_development.csv` | The search results |
+| `answer_check_development_*.jsonl` | The verdicts from the check before answering |
+| `search_development.csv`, `reranking_development.csv`, `rm3_development.csv`, `embeddings_development.csv` | The search results |
 | `review_items.json`, `human_ratings.json` | The answers I checked by hand, and my grades |
