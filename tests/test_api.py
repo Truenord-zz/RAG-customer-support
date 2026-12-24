@@ -66,3 +66,12 @@ def test_a_failing_model_gives_an_error_without_details():
 def test_page_is_served():
     with TestClient(create_app(lambda: None)) as client:
         assert "Wix support assistant" in client.get("/").text
+
+
+def test_demo_works_without_the_trained_model(tmp_path, monkeypatch):
+    from support_rag import reranking
+
+    monkeypatch.setattr(reranking, "TUNED_MODEL_PATH", str(tmp_path / "missing"))
+    assert reranking.find_small_model() == reranking.SMALL_MODEL_NAME
+    monkeypatch.setattr(reranking, "TUNED_MODEL_PATH", str(tmp_path))
+    assert reranking.find_small_model() == str(tmp_path)

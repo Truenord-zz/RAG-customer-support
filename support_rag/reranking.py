@@ -1,3 +1,6 @@
+import logging
+from pathlib import Path
+
 import torch
 from sentence_transformers import CrossEncoder
 
@@ -8,6 +11,16 @@ SMALL_MODEL_NAME = "cross-encoder/ms-marco-MiniLM-L6-v2"
 # Made by scripts/train_reranker.py.
 TUNED_MODEL_PATH = "cache/tuned_reranker"
 ARTICLES_PER_SEARCH = 100
+
+logger = logging.getLogger(__name__)
+
+
+def find_small_model():
+    """Use the fine-tuned model if it has been trained on this computer, and the original one if not."""
+    if Path(TUNED_MODEL_PATH).exists():
+        return TUNED_MODEL_PATH
+    logger.warning("No fine-tuned re-ranker in %s, so the original small one is used.", TUNED_MODEL_PATH)
+    return SMALL_MODEL_NAME
 
 
 def load_reranker(model_name):
