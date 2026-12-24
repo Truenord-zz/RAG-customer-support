@@ -7,14 +7,21 @@ from sentence_transformers import SentenceTransformer
 from support_rag.chunking import split_into_chunks
 
 MODEL_NAME = "intfloat/e5-large-v2"
+# Made by scripts/train_embeddings.py.
+TUNED_MODEL_PATH = "cache/tuned_e5"
 CACHE_FOLDER = Path("cache")
 
 
 class SemanticSearch:
     """E5 embeddings over chunks, where an article is ranked by its best chunk."""
 
-    def __init__(self, articles):
-        self.model = SentenceTransformer(MODEL_NAME)
+    def __init__(self, articles, model_name=MODEL_NAME):
+        self.model = SentenceTransformer(model_name)
+        self.model_version = model_name
+        weights_path = Path(model_name) / "model.safetensors"
+        if weights_path.exists():
+            # A model trained again keeps its name, so its embeddings must be told apart by the time it was saved.
+            self.model_version += str(weights_path.stat().st_mtime_ns)
         self.chunks = split_into_chunks(articles, self.model.tokenizer)
         self.chunk_embeddings = self._load_or_create_embeddings()
 
@@ -22,7 +29,7 @@ class SemanticSearch:
         passages = ["passage: " + chunk["text"] for chunk in self.chunks]
 
         # The file name depends on the content, so new chunks never reuse old embeddings.
-        content_to_hash = MODEL_NAME + "\n".join(passages)
+        content_to_hash = self.model_version + "\n".join(passages)
         content_hash = hashlib.sha256(content_to_hash.encode("utf-8")).hexdigest()[:12]
         embeddings_path = CACHE_FOLDER / f"embeddings_{content_hash}.npy"
 
