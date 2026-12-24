@@ -140,6 +140,20 @@ Here the correct articles are removed before the model answers. The goal was to 
 Many articles overlap, so some questions can still be answered well. But the changes that gave more good answers also made the
 assistant decline less often. The poor answers are the most important thing to improve.
 
+### Declining when the best score is low: not kept
+
+The re-ranker gives every article a score. The idea was to decline when even the best score is low. I counted on the saved
+answers, with a limit chosen so that about 10% of the good answers are lost. The limit was chosen on four fifths of the
+questions and counted on the rest.
+
+| | Poor answers avoided | Good answers lost |
+|---|---|---|
+| Normal | 4 of 25 | 13 of 113 |
+| Correct articles hidden | 8 of 42 | 10 of 72 |
+
+The score is almost the same for good and poor answers, so it cannot tell them apart. A good answer has the higher score in
+only 58% of the pairs, where 50% is a coin toss.
+
 ### The first search experiments
 
 | Method | Recall@5 | nDCG@10 | Median time |
@@ -166,6 +180,7 @@ python -m scripts.evaluate_answers --search tuned
 python -m scripts.evaluate_answers --search tuned --remove-correct-articles
 python -m scripts.compare_answers
 python -m scripts.compare_judge
+python -m scripts.analyse_decline_threshold
 ```
 
 Each `evaluate_answers` run costs about 0.80 USD on the development questions. Answers from the models are saved in `cache/`,

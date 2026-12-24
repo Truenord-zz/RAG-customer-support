@@ -51,12 +51,13 @@ I also graded 30 answers by hand. The automatic grader and I agreed on whether t
 
 ## What could make it better
 
-These are ideas that I have not tested yet:
+I first tried to let the assistant decline when even the best article got a low score from the sorting model. It did not
+help: it removed more good answers than poor ones.
 
-1. **Decline when the best article is a weak match.** The sorting model gives every article a score. If even the best score is
-   low, the assistant could decline.
-2. **Check before writing.** A separate step could first ask whether the articles really hold the answer.
-3. **Train the search too.** Only the sorting model is trained now, and most of the weak answers start with a search that
+Two ideas that I have not finished testing:
+
+1. **Check before writing.** A separate step could first ask whether the articles really hold the answer.
+2. **Train the search too.** Only the sorting model is trained now, and most of the weak answers start with a search that
    misses articles.
 
 It is a demo, not a finished product. Real customers should not use it without a person checking the answers.
