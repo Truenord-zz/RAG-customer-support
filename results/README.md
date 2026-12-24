@@ -10,7 +10,7 @@ This page is for readers who want the details. The short version is in the [main
 | Word | Meaning |
 |---|---|
 | Development questions | 200 questions used to try things out and choose settings (`wixqa_simulated`) |
-| Final test | 200 other questions, written by experts and used once at the end (`wixqa_expertwritten`) |
+| Final test | 200 other questions from real customers, with answers written by experts. Used once at the end (`wixqa_expertwritten`) |
 | BM25 | Search that matches words. This is the simple version that everything is compared with |
 | E5 | Search that matches meaning |
 | Hybrid | BM25 and E5 combined |
@@ -28,7 +28,7 @@ gave the model 10 articles where the paper used 5, so the numbers cannot be comp
 
 ## Final test
 
-200 questions written by experts, graded by GPT-4o. No question failed.
+200 real customer questions with answers written by experts, graded by GPT-4o. No question failed.
 
 | | BM25 | Current version | Difference | 95% interval |
 |---|---|---|---|---|
@@ -67,7 +67,8 @@ partly right and 10.0% poor.
 | Hybrid + large re-ranker | 0.668 | 0.579 |
 
 Most of the gain over BM25 comes from the search that matches meaning. The trained re-ranker is not clearly better than no
-re-ranker: the difference in Recall@5 is 0.012 (-0.039 to 0.065). The large one is 0.045 better than no re-ranker, which may
+re-ranker: the difference in Recall@5 is 0.012 (-0.039 to 0.065), and it was
+0.039 (-0.012 to 0.091) on the development questions. The large one is 0.045 better than no re-ranker, which may
 also be chance (-0.010 to 0.102). I did not test the answers without a re-ranker here, and I have not changed the version
 after seeing these numbers.
 

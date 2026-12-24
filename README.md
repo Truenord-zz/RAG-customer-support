@@ -23,9 +23,10 @@ and real types of customer questions with reference answers (MIT license).
 
 ## Does it work?
 
-I compared it with a simple version that only searches by matching words. Both answered the same 200 questions, written by
-experts at Wix. I had not used these questions to choose any settings, and the test was run once. A language model from
-another company (GPT-4o) graded every answer against the reference answer.
+I compared it with a simple version that only searches by matching words. Both answered the same 200 real
+customer questions, which have reference answers written by support experts. I had not used these questions to choose any
+settings, and the test was run once. A language model from another company (GPT-4o) graded every answer against the
+reference answer.
 
 | Out of 200 questions | Simple word search | This project |
 |---|---|---|
@@ -48,8 +49,8 @@ them.
 - **It sometimes declines when it could have helped.** In 8 of the 11 declined questions, the articles held at least half of
   the answer. One customer asked about refunds for a "Premium Light" plan. The assistant had the refund rules for Premium
   plans, but declined because the name "Light" was not there.
-- **The sorting step may not be worth it.** It clearly helped on the questions I used during development. In the final test,
-  the search was not clearly better with it than without it.
+- **The sorting step may not be worth it.** With it, the search found slightly more of the right articles, both during
+  development and in the final test. But the gain is so small that it may be chance.
 
 ## What could make it better
 
