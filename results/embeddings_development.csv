@@ -1,0 +1,13 @@
+search,metric,original,fine-tuned,difference,low,high
+E5 alone,Recall@5,0.592,0.631,0.039,-0.018,0.098
+E5 alone,Recall@10,0.73,0.761,0.031,-0.023,0.086
+E5 alone,Recall@20,0.848,0.845,-0.002,-0.048,0.042
+E5 alone,nDCG@10,0.502,0.543,0.041,0.004,0.078
+hybrid,Recall@5,0.603,0.631,0.028,-0.007,0.063
+hybrid,Recall@10,0.732,0.725,-0.008,-0.045,0.03
+hybrid,Recall@20,0.824,0.819,-0.005,-0.04,0.028
+hybrid,nDCG@10,0.514,0.507,-0.007,-0.032,0.017
+hybrid + re-ranker,Recall@5,0.642,0.618,-0.025,-0.065,0.015
+hybrid + re-ranker,Recall@10,0.76,0.74,-0.02,-0.06,0.018
+hybrid + re-ranker,Recall@20,0.824,0.819,-0.005,-0.04,0.028
+hybrid + re-ranker,nDCG@10,0.551,0.528,-0.023,-0.049,0.002
