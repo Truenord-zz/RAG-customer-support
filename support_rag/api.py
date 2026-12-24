@@ -22,12 +22,12 @@ def load_assistant():
     from support_rag.data import load_articles
     from support_rag.keyword_search import KeywordSearch
     from support_rag.llm import CLAUDE_MODEL, CachedLLM
-    from support_rag.reranking import LARGE_MODEL_NAME, RerankedSearch, load_reranker
+    from support_rag.reranking import TUNED_MODEL_PATH, RerankedSearch, load_reranker
     from support_rag.semantic_search import SemanticSearch
 
     articles = load_articles()
     search_method = RerankedSearch(
-        KeywordSearch(articles), SemanticSearch(articles), load_reranker(LARGE_MODEL_NAME), number_of_candidates=20
+        KeywordSearch(articles), SemanticSearch(articles), load_reranker(TUNED_MODEL_PATH), number_of_candidates=20
     )
     search_method.search("How do I connect my domain?")  # warm up, so the first visitor does not wait
     return SupportAssistant(articles, search_method, CachedLLM(CLAUDE_MODEL))

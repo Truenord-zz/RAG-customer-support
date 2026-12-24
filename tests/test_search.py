@@ -99,3 +99,11 @@ def test_expansion_finds_an_article_that_shares_no_word_with_the_question():
 def test_expansion_handles_a_question_with_only_unknown_words():
     articles = [{"id": "a", "contents": "refund invoice"}, {"id": "b", "contents": "domain name"}]
     assert len(ExpandedKeywordSearch(articles).search("xyzzy")) == 2
+
+
+def test_similar_training_questions_are_removed():
+    from scripts.train_reranker import remove_similar_questions
+
+    training = [{"question": "How do I connect my domain?"}, {"question": "How do I issue a refund?"}]
+    measured = [{"question": "how do i connect my domain"}]
+    assert remove_similar_questions(training, measured) == [{"question": "How do I issue a refund?"}]

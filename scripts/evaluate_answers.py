@@ -23,11 +23,12 @@ def build_search_method(name, articles):
     if name == "bm25":
         return keyword_search
 
-    from support_rag.reranking import LARGE_MODEL_NAME, RerankedSearch, load_reranker
+    from support_rag.reranking import LARGE_MODEL_NAME, TUNED_MODEL_PATH, RerankedSearch, load_reranker
     from support_rag.semantic_search import SemanticSearch
 
+    model_name = TUNED_MODEL_PATH if name == "tuned" else LARGE_MODEL_NAME
     return RerankedSearch(
-        keyword_search, SemanticSearch(articles), load_reranker(LARGE_MODEL_NAME), number_of_candidates=20
+        keyword_search, SemanticSearch(articles), load_reranker(model_name), number_of_candidates=20
     )
 
 
@@ -127,7 +128,7 @@ def run(
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--search", choices=["bm25", "reranked"], default="reranked")
+    parser.add_argument("--search", choices=["bm25", "reranked", "tuned"], default="reranked")
     parser.add_argument("--split", choices=list(JUDGE_BY_SPLIT), default="development")
     parser.add_argument("--questions", type=int, help="use a fixed random sample instead of all questions")
     parser.add_argument("--remove-correct-articles", action="store_true")
