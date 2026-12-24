@@ -49,6 +49,16 @@ I also graded 30 answers by hand. The automatic grader and I agreed on whether t
 - **It misunderstands the customer.** One customer bought a plan for the wrong "domain" but meant the wrong site. The
   assistant did not see that.
 
+## What could make it better
+
+These are ideas that I have not tested yet:
+
+1. **Decline when the best article is a weak match.** The sorting model gives every article a score. If even the best score is
+   low, the assistant could decline.
+2. **Check before writing.** A separate step could first ask whether the articles really hold the answer.
+3. **Train the search too.** Only the sorting model is trained now, and most of the weak answers start with a search that
+   misses articles.
+
 It is a demo, not a finished product. Real customers should not use it without a person checking the answers.
 
 ## Try it
