@@ -1,0 +1,5 @@
+variant,Recall@5,nDCG@10,Recall of candidates,search median ms,rerank median ms,rerank p95 ms,vs hybrid,vs hybrid low,vs hybrid high,vs large-20,vs large-20 low,vs large-20 high
+hybrid,0.623,0.549,0.947,31.898,0.008,0.015,0.0,0.0,0.0,-0.045,-0.102,0.01
+large-20,0.668,0.579,0.817,32.299,286.432,299.423,0.045,-0.01,0.102,0.0,0.0,0.0
+small-20,0.612,0.527,0.817,32.024,27.458,30.001,-0.011,-0.068,0.047,-0.056,-0.105,-0.008
+tuned-20,0.636,0.54,0.817,32.505,27.85,32.706,0.012,-0.039,0.065,-0.032,-0.082,0.016
