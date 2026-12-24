@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="system-ui, sans-serif">
+<rect width="760" height="420" fill="#fff"/>
+<text x="70" y="28" fill="#191919" text-anchor="start" font-size="16">The fine-tuned small re-ranker is close to the large one and much faster</text>
+<text x="70" y="50" fill="#666666" text-anchor="start" font-size="13">Recall@5 on 200 development questions, with 20, 50 and 100 candidates (left to right)</text>
+<line x1="70" x2="590" y1="360" y2="360" stroke="#e7e7e7"/>
+<text x="60" y="364" fill="#666666" text-anchor="end" font-size="12">0.56</text>
+<line x1="70" x2="590" y1="263" y2="263" stroke="#e7e7e7"/>
+<text x="60" y="267" fill="#666666" text-anchor="end" font-size="12">0.60</text>
+<line x1="70" x2="590" y1="167" y2="167" stroke="#e7e7e7"/>
+<text x="60" y="171" fill="#666666" text-anchor="end" font-size="12">0.64</text>
+<line x1="70" x2="590" y1="70" y2="70" stroke="#e7e7e7"/>
+<text x="60" y="74" fill="#666666" text-anchor="end" font-size="12">0.68</text>
+<text x="70" y="380" fill="#666666" text-anchor="middle" font-size="12">20</text>
+<text x="173" y="380" fill="#666666" text-anchor="middle" font-size="12">50</text>
+<text x="252" y="380" fill="#666666" text-anchor="middle" font-size="12">100</text>
+<text x="330" y="380" fill="#666666" text-anchor="middle" font-size="12">200</text>
+<text x="433" y="380" fill="#666666" text-anchor="middle" font-size="12">500</text>
+<text x="512" y="380" fill="#666666" text-anchor="middle" font-size="12">1,000</text>
+<text x="590" y="380" fill="#666666" text-anchor="middle" font-size="12">2,000</text>
+<text x="330" y="404" fill="#666666" text-anchor="middle" font-size="12">Median time for search and re-ranking, ms (log scale)</text>
+<circle cx="125" cy="256" r="5" fill="#9c9c9c"/>
+<text x="125" y="276" fill="#191919" text-anchor="middle" font-size="13">No re-ranking</text>
+<polyline points="191,205 240,268 285,275" fill="none" stroke="#f47230" stroke-width="2"/>
+<circle cx="191" cy="205" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="240" cy="268" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="285" cy="275" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="295" y="289" fill="#191919" text-anchor="start" font-size="13">Small</text>
+<polyline points="191,162 234,215 281,191" fill="none" stroke="#00b894" stroke-width="2"/>
+<circle cx="191" cy="162" r="5" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="234" cy="215" r="5" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="281" cy="191" r="5" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<text x="291" y="195" fill="#191919" text-anchor="start" font-size="13">Small, fine-tuned</text>
+<polyline points="384,133 470,145 543,118" fill="none" stroke="#257de0" stroke-width="2"/>
+<circle cx="384" cy="133" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="470" cy="145" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="543" cy="118" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="553" y="122" fill="#191919" text-anchor="start" font-size="13">Large</text>
+</svg>

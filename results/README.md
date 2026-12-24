@@ -1,21 +1,24 @@
 # Results so far
 
-All numbers are from the 200 **development** questions (`wixqa_simulated`), measured on 23 December 2026.
+All numbers are from the 200 **development** questions (`wixqa_simulated`), measured on 23 and 24 December 2026.
 The final test on `wixqa_expertwritten` has not been run.
 
 ## Current version
 
-10 articles, titles in every chunk and clearer rules for when to decline. Claude Haiku 5.5 answers and judges.
+Fine-tuned small re-ranker, 10 articles, titles in every chunk and clearer rules for when to decline.
+Claude Haiku 5.5 answers and judges.
 
-| | BM25 | Hybrid + re-ranker |
-|---|---|---|
-| Factuality, declined counts as 0 | 0.530 | **0.608** |
-| Context Recall | 0.615 | **0.729** |
-| Claims supported by the cited articles | 0.954 | 0.961 |
-| Declined | 17.0% | 11.0% |
-| Median / p95 | 1.9 / 6.0 s | 2.2 / 6.2 s |
+| | BM25 | Hybrid + large re-ranker | Hybrid + fine-tuned small re-ranker |
+|---|---|---|---|
+| Factuality, declined counts as 0 | 0.530 | 0.608 | **0.605** |
+| Context Recall | 0.615 | 0.729 | **0.706** |
+| Claims supported by the cited articles | 0.954 | 0.961 | 0.960 |
+| Declined | 17.0% | 11.0% | 11.5% |
+| Median / p95 | 1.9 / 6.0 s | 2.2 / 6.2 s | 1.9 / 5.9 s |
 
-The gain over BM25 is 7.8 points in Factuality (95% interval 3.4 to 12.5) and 11.4 points in Context Recall (8.1 to 14.9).
+The current version gains 7.5 points in Factuality over BM25 (95% interval 2.8 to 12.2) and 9.1 in Context Recall
+(5.5 to 13.0). Against the large re-ranker, Factuality is the same (-0.2 points, -3.2 to 2.8), and Context Recall is
+2.2 points lower (-4.4 to -0.2).
 The WixQA paper used 5 documents, so these Context Recall numbers cannot be compared directly with the paper.
 
 The sections below show how we got here, starting with the first version.
@@ -34,7 +37,41 @@ picked to cover all five ratings, so they are not a random sample.
 When they disagreed, Haiku was usually the stricter one (14 against 4), so there is no sign that it is lenient with its
 own answers. This says nothing about GPT-4o. The check of answers without the correct articles is not finished.
 
-## Search
+## Fine-tuning the small re-ranker
+
+`scripts/train_reranker.py` trains `cross-encoder/ms-marco-MiniLM-L6-v2` on the synthetic WixQA questions: the correct
+article against 7 random wrong ones from the 20 candidates. Training questions that nearly repeat a development or final-test
+question were removed. That left 5,531 for training and 618 for picking the best of three epochs.
+
+| 20 candidates | Recall@5 | nDCG@10 | Re-ranking, median |
+|---|---|---|---|
+| Small | 0.624 | 0.498 | 27 ms |
+| **Small, fine-tuned** | **0.642** | **0.551** | **27 ms** |
+| Large | 0.654 | 0.554 | 291 ms |
+
+The rule was set before training: switch if the small model loses at most 2 points in Recall@5. It loses 1.2, but the
+95% interval goes from -5.8 to 3.3, so the real loss can be larger. Fine-tuning gives +5.3 points in nDCG@10 (2.3 to 8.3).
+Its gain in Recall@5 is not certain (-2.5 to 6.2). The synthetic questions are easy, since the untrained model already
+reaches 0.981 in Recall@5 on them, so there is a limit to what they can teach.
+
+![Speed against quality](speed_quality.svg)
+
+`reranking_development.csv` has the current numbers for 20, 50 and 100 candidates.
+
+## BM25 + RM3
+
+RM3 adds typical words from the best articles to the question and searches again. With an original-question weight of 1
+it gives exactly the same scores as BM25, as it should.
+
+| | Recall@5 | nDCG@10 |
+|---|---|---|
+| BM25 | 0.392 | 0.346 |
+| BM25 + RM3, usual settings | 0.418 (-2.2 to +7.8 points) | 0.333 (-4.2 to +1.5 points) |
+
+None of the 18 settings gave a certain gain over BM25, alone or together with E5, so BM25 was kept. RM3 loses 6.6 points in
+nDCG@10 on the questions where BM25 already had a correct article in the top 5, and gains 2.8 on the others.
+
+## Search, first version
 
 | Method | Recall@5 | nDCG@10 | Median time |
 |---|---|---|---|
@@ -43,7 +80,7 @@ own answers. This says nothing about GPT-4o. The check of answers without the co
 | Hybrid | 0.578 | 0.506 | 28 ms |
 | **Hybrid + large re-ranker, 20 candidates** | **0.648** | 0.525 | 33 + 290 ms |
 
-## Re-ranking: speed against quality
+## Re-ranking, first version
 
 | Model | Candidates | Recall@5 | nDCG@10 | Re-ranking, median | p95 |
 |---|---|---|---|---|---|
@@ -86,7 +123,7 @@ The gain in Factuality is 10.5 points (95% interval 5.5 to 15.8).
 
 The goal was to decline at least 80%. Many articles overlap, so many questions can still be answered.
 
-## Why answers fail
+## Why answers failed in the first version
 
 72 of the 200 questions were declined or got a Factuality below 0.5. They are sorted by rule: Context Recall below 0.5
 means that the search did not find enough.
@@ -131,8 +168,9 @@ The changes were chosen on these questions, so the final test may show a smaller
 
 ## Files
 
+- `rm3_development.csv`: all RM3 settings
 - `search_development.csv` and `reranking_development.csv`: the search tables
 - `answers_development_*.jsonl`: every question, answer, source and score. Files with
-  `5_sources` have changes 1 and 2 only, and the others are the current version
+  `tuned` are the current version, `reranked` use the large re-ranker, and `5_sources` have changes 1 and 2 only
 - `human_ratings.json`: the ratings by hand, compared by `scripts/compare_judge.py`
 - `review_items.json`: 50 answers from the first version, picked for a check by hand
