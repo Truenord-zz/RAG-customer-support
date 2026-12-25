@@ -3,7 +3,7 @@
 A customer asks a question. The assistant finds the right help articles, writes a short answer and shows which articles
 it used. If the articles do not hold the answer, it should say so instead of guessing.
 
-![The demo page with an answer and its sources](docs/demo.jpg)
+![The demo page with an answer and its sources](docs/demo.png)
 
 **Why not just ask a chatbot?** A language model on its own can make up an answer that sounds right. Here it may only use
 the company's own help articles, so every answer can be checked. This is called RAG, retrieval-augmented generation:
