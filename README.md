@@ -95,4 +95,5 @@ first. It takes about 40 minutes on an RTX 2060 SUPER.
 | `support_rag/` | The assistant: search, sorting, answers, grading and the demo page |
 | `scripts/` | Training and the experiments |
 | `results/` | [All results explained](results/README.md), and every answer with its grade |
+| `docs/` | Slides about the project in [English](docs/presentation-en.pptx) and [Danish](docs/presentation-da.pptx) |
 | `tests/` | Automatic tests, which run on GitHub at every change |
