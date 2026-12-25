@@ -1,6 +1,7 @@
 import pandas as pd
 import pytest
 
+from scripts.compare_answer_models import BudgetedLLM, answer_again, grade
 from scripts.compare_answers import cause_of_weak_answer, compare
 from scripts.check_newer_judge import BudgetedJudge, BudgetReached
 from scripts.evaluate_answers import run, summarize
@@ -146,3 +147,21 @@ def test_newer_judge_stops_at_the_cost_limit():
     judge.grade(item)
     with pytest.raises(BudgetReached):
         judge.grade(item)
+
+
+def test_another_model_answers_from_the_same_articles():
+    row = {
+        "question": "How?",
+        "reference_answer": "Settings.",
+        "correct_article_ids": ["domain"],
+        "retrieved_article_ids": ["refund", "domain"],
+        "search_seconds": 0.5,
+        "context_recall": 1.0,
+    }
+    llm = BudgetedLLM(FakeLLM(model_answer("Go to Settings [2].", [2]), Rating(justification="ok", rating=5)), max_cost=1)
+    new_row = answer_again(row, {article["id"]: article for article in ARTICLES}, llm)
+    grade(new_row, llm)
+    assert new_row["cited_article_ids"] == ["domain"]
+    assert new_row["total_seconds"] == 1.5
+    assert new_row["factuality_by_judge"] == {CLAUDE_MODEL: 1.0}
+    assert llm.cost == pytest.approx(0.2)

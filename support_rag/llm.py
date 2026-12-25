@@ -8,13 +8,19 @@ from dotenv import load_dotenv
 from pydantic import BaseModel, ValidationError
 
 CLAUDE_MODEL = "claude-haiku-5-5"
+LARGER_CLAUDE_MODEL = "claude-sonnet-5-6"
 GPT_MODEL = "gpt-4o-2024-08-06"
 NEWER_GPT_MODEL = "gpt-6.2-sol"
 CACHE_FOLDER = Path("cache/llm")
 MAX_OUTPUT_TOKENS = 8192
 
 # USD per million tokens (input, output), checked 25 December 2026.
-PRICES = {CLAUDE_MODEL: (0.10, 0.50), GPT_MODEL: (2.50, 10.00), NEWER_GPT_MODEL: (2.00, 10.00)}
+PRICES = {
+    CLAUDE_MODEL: (0.10, 0.50),
+    LARGER_CLAUDE_MODEL: (2.00, 10.00),
+    GPT_MODEL: (2.50, 10.00),
+    NEWER_GPT_MODEL: (2.00, 10.00),
+}
 
 
 class LLMError(Exception):
@@ -82,7 +88,7 @@ class CachedLLM:
         return LLMResult(output, self.model, input_tokens, output_tokens, seconds)
 
     def _call_claude(self, instructions, prompt, output_type):
-        # Haiku 5.5 takes no temperature. The cache is what makes a run repeatable.
+        # These models take no temperature. The cache is what makes a run repeatable.
         response = self.client.messages.parse(
             model=self.model,
             max_tokens=MAX_OUTPUT_TOKENS,
