@@ -21,7 +21,7 @@ def load_assistant():
     from support_rag.assistant import SupportAssistant
     from support_rag.data import load_articles
     from support_rag.keyword_search import KeywordSearch
-    from support_rag.llm import CLAUDE_MODEL, CachedLLM
+    from support_rag.llm import LARGER_CLAUDE_MODEL, CachedLLM
     from support_rag.reranking import RerankedSearch, find_small_model, load_reranker
     from support_rag.semantic_search import SemanticSearch
 
@@ -30,7 +30,7 @@ def load_assistant():
         KeywordSearch(articles), SemanticSearch(articles), load_reranker(find_small_model()), number_of_candidates=20
     )
     search_method.search("How do I connect my domain?")  # warm up, so the first visitor does not wait
-    return SupportAssistant(articles, search_method, CachedLLM(CLAUDE_MODEL))
+    return SupportAssistant(articles, search_method, CachedLLM(LARGER_CLAUDE_MODEL))
 
 
 def create_app(assistant_loader=load_assistant):

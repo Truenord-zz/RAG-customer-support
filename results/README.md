@@ -3,7 +3,9 @@
 This page is for readers who want the details. The short version is in the [main README](../README.md).
 
 **Status:** the final test was run once, on 24 December 2026. The version that was tested has the git tag
-`final-test-version`. All other numbers are from the 200 development questions.
+`final-test-version`. In the tables, "current version" is that version with Claude Haiku
+5.5. The demo has since switched to Claude Sonnet 5.6, see
+[Answers from Claude Sonnet 5.6](#answers-from-claude-sonnet-56). All other numbers are from the 200 development questions.
 
 ## Words used here
 
@@ -92,6 +94,26 @@ the answer left out a detail from the reference.
 
 On my 30 graded answers, the newer grader agreed with me on whether the answer was good in 24, against 22 for GPT-4o. In the
 other 6 I called the answer good and it did not, so it is stricter than me.
+
+### Answers from Claude Sonnet 5.6
+
+On 25 December 2026, Sonnet 5.6 answered the same 200 questions from the same 10 articles that Haiku 5.5 had been given. The
+search and the instructions were not changed. Both graders graded the answers. The demo now uses Sonnet.
+
+| | BM25 + Haiku | Current search + Haiku | Current search + Sonnet |
+|---|---|---|---|
+| Good answers, GPT-6.2 Sol | 99 | 109 | **126** |
+| Poor or declined, GPT-6.2 Sol | 52 | 22 | **15** |
+| Factuality, GPT-6.2 Sol | 0.565 | 0.651 | **0.719** |
+| Good answers, GPT-4o | 133 | 160 | **175** |
+| Poor or declined, GPT-4o | 39 | 18 | **9** |
+| Factuality, GPT-4o | 0.710 | 0.820 | **0.902** |
+| Median time | 2.0 s | 2.0 s | 4.7 s |
+| Cost per answer | 0.002 USD | 0.002 USD | 0.036 USD |
+
+With the same articles, Sonnet gains 0.068 in Factuality with GPT-6.2 Sol (95% interval 0.041 to 0.094) and 0.082 with GPT-4o
+(0.050 to 0.116). The test questions had already been used once, so this is a comparison and not a new final test. BM25 with
+Sonnet, and Sonnet with the correct articles hidden, were not measured.
 
 ### The plan, written before the test
 
@@ -279,6 +301,7 @@ python -m scripts.evaluate_answers --search tuned --remove-correct-articles
 python -m scripts.compare_answers
 python -m scripts.compare_judge
 python -m scripts.check_newer_judge
+python -m scripts.compare_answer_models
 python -m scripts.analyse_decline_threshold
 python -m scripts.analyse_answer_check
 python -m scripts.train_embeddings
@@ -300,4 +323,5 @@ so repeating a run on the same computer is free. The models can answer slightly 
 | `answer_check_development_*.jsonl` | The verdicts from the check before answering |
 | `search_development.csv`, `reranking_development.csv`, `rm3_development.csv`, `embeddings_development.csv` | The search results |
 | `review_items.json`, `human_ratings.json` | The answers I checked by hand, and my grades |
+| `answers_final-test_tuned_sonnet.jsonl` | The answers from Sonnet 5.6, with the grades from both graders |
 | `newer_judge_gpt-6.2-sol.json` | Every grade and reason from the check with a newer grader |
