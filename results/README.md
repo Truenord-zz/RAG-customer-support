@@ -72,6 +72,27 @@ re-ranker: the difference in Recall@5 is 0.012 (-0.039 to 0.065), and it was
 also be chance (-0.010 to 0.102). I did not test the answers without a re-ranker here, and I have not changed the version
 after seeing these numbers.
 
+### Check with a newer grader
+
+GPT-4o is an older model. On 25 December 2026, after the final test, GPT-6.2 Sol graded the same saved answers with the same
+instructions. This was not part of the plan below, and nothing else was changed or run again.
+
+| | BM25 | Current version | Difference | 95% interval |
+|---|---|---|---|---|
+| Factuality, GPT-4o | 0.710 | 0.820 | 0.110 | 0.061 to 0.160 |
+| Factuality, GPT-6.2 Sol | 0.565 | 0.651 | 0.086 | 0.049 to 0.126 |
+| Good answers, GPT-4o | 133 | 160 | 27 | 14 to 40 |
+| Good answers, GPT-6.2 Sol | 99 | 109 | 10 | -2 to 22 |
+| Poor or declined, GPT-4o | 39 | 18 | -21 | -32 to -11 |
+| Poor or declined, GPT-6.2 Sol | 52 | 22 | -30 | -41 to -20 |
+
+Both graders give the current version a higher Factuality and far fewer poor or declined questions. They do not agree on the
+good answers: with the newer grader, that difference may be chance. It often gave a 3 where GPT-4o gave a 4 or 5, because
+the answer left out a detail from the reference.
+
+On my 30 graded answers, the newer grader agreed with me on whether the answer was good in 24, against 22 for GPT-4o. In the
+other 6 I called the answer good and it did not, so it is stricter than me.
+
 ### The plan, written before the test
 
 - **Main question:** does the current version get a higher Factuality than BM25? The answer is the difference with its 95%
@@ -244,7 +265,7 @@ These are from before the titles were added. Sorting 50 or 100 candidates instea
 
 ## Repeat the experiments
 
-You need the setup from the main README. `OPENAI_API_KEY` is only needed for GPT-4o.
+You need the setup from the main README. `OPENAI_API_KEY` is only needed for the GPT models.
 
 ```
 python -m scripts.compare_search --methods bm25 bm25_rm3 e5 hybrid
@@ -257,6 +278,7 @@ python -m scripts.evaluate_answers --search tuned
 python -m scripts.evaluate_answers --search tuned --remove-correct-articles
 python -m scripts.compare_answers
 python -m scripts.compare_judge
+python -m scripts.check_newer_judge
 python -m scripts.analyse_decline_threshold
 python -m scripts.analyse_answer_check
 python -m scripts.train_embeddings
@@ -278,3 +300,4 @@ so repeating a run on the same computer is free. The models can answer slightly 
 | `answer_check_development_*.jsonl` | The verdicts from the check before answering |
 | `search_development.csv`, `reranking_development.csv`, `rm3_development.csv`, `embeddings_development.csv` | The search results |
 | `review_items.json`, `human_ratings.json` | The answers I checked by hand, and my grades |
+| `newer_judge_gpt-6.2-sol.json` | Every grade and reason from the check with a newer grader |

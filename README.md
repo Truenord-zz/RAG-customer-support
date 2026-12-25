@@ -38,6 +38,11 @@ reference answer.
 The average score rose from 0.71 to 0.82 on a scale from 0 to 1. The gain is larger than chance alone would explain (95%
 interval: 0.06 to 0.16). Half of the answers were ready within about 2 seconds.
 
+**A second opinion.** GPT-4o is an older model, so afterwards I let a newer one (GPT-6.2 Sol) grade the same answers again.
+It was stricter. It also gave this project the higher average score (0.65 against 0.57), and it counted 22 poor or declined
+answers against 52 for the simple version. But it saw only 109 good answers against 99, which may be chance. So the
+safest conclusion is that this project gives fewer bad answers, not that it gives many more very good ones.
+
 The automatic grader is not perfect. I graded 30 other answers by hand, and we agreed on whether the answer was good in 22 of
 them.
 
