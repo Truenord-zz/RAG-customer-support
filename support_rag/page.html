@@ -62,9 +62,10 @@ function showAnswer(result) {
     answer.textContent = "I can't answer that from the help articles. " + (result.decline_reason ?? "");
   } else {
     const known = new Set(result.sources.map(source => source.number));
-    for (const part of result.answer.split(/(\[\d+\])/)) {
+    for (const part of result.answer.split(/(\[\d+\]|\*\*[^*\n\[\]]+\*\*)/)) {
       const number = Number(part.slice(1, -1));
-      if (/^\[\d+\]$/.test(part) && known.has(number)) {
+      if (/^\*\*[^*]+\*\*$/.test(part)) answer.append(create("strong", part.slice(2, -2)));
+      else if (/^\[\d+\]$/.test(part) && known.has(number)) {
         const link = create("a", part);
         link.href = "#source-" + number;
         answer.append(link);
