@@ -1,0 +1,1608 @@
+{
+ "judge": "gpt-6.2-sol",
+ "cost_in_usd": 0.7654,
+ "rated_by_person": {
+  "a01": {
+   "factuality": 0.5,
+   "reason": "The lightbox approach lets visitors reveal information without leaving the page, but it opens a popup rather than expanding hidden text inline. The answer omits the reference’s Collapsible Text feature and the steps to add it."
+  },
+  "a02": {
+   "factuality": 0.5,
+   "reason": "The answer identifies some reduced e-commerce features and lower storage, but it omits potential reductions in bandwidth, advanced marketing and SEO tools, and priority support. It also doesn’t direct the customer to the Premium Plans page to verify the exact differences."
+  },
+  "a03": {
+   "factuality": 0.5,
+   "reason": "The answer gives the correct More Actions → Edit → resend workflow, but explains how to change an email address instead of correcting the billing address on the invoice. Its added caveats concern email changes and do not resolve the customer's request."
+  },
+  "a04": {
+   "factuality": 0.25,
+   "reason": "The answer describes a discount for eligible nonprofits but omits the reference’s main advice to check the Wix website directly for promotions and special offers. Its opening also implies that discounts are limited to TechSoup members."
+  },
+  "a05": {
+   "factuality": 0.75,
+   "reason": "The answer gives removal steps and correctly explains that a card linked to an active subscription cannot be removed. It omits that the customer can still update the card information in that case."
+  },
+  "a06": {
+   "factuality": 0.5,
+   "reason": "The answer explains how to keep a section in place, but it recommends Pinned rather than the reference’s Sticky position feature. It also omits the alternative background scroll effects, such as Parallax or Zoom In."
+  },
+  "a07": {
+   "factuality": 1.0,
+   "reason": "The answer includes all the steps in the reference for deleting the store and canceling the plan. The added confirmation steps and subscription details do not contradict the reference."
+  },
+  "a08": {
+   "factuality": 0.0,
+   "reason": "The answer offers a staff-specific workaround but omits all three recommended steps: confirm that both email and SMS notifications are off in Booking Settings, check for active automations, and verify the changes with a test booking."
+  },
+  "a09": {
+   "factuality": 0.25,
+   "reason": "The answer describes resending to contacts who didn’t open the email rather than reusing a published campaign to send it to a specific segment. It omits the Reuse, Target group, and Add Segment steps needed to select the intended audience."
+  },
+  "a10": {
+   "factuality": 1.0,
+   "reason": "The answer gives the correct steps to cancel the site plan and domain separately and explains that both generally remain active until their subscription periods end. The 14-day site-plan refund exception does not change the cancellation steps."
+  },
+  "a11": {
+   "factuality": 1.0,
+   "reason": "The answer correctly explains how to unpublish a Wix site from either the Editor or the dashboard, including the confirmation step."
+  },
+  "a12": {
+   "factuality": 1.0,
+   "reason": "The answer includes all the essential steps: open Premium Subscriptions, use More Actions next to the relevant plan, select Update Payment Method, and enter the new card details. Nothing contradicts the reference."
+  },
+  "a13": {
+   "factuality": 1.0,
+   "reason": "The answer includes all the essential steps: use Wix Multilingual, switch languages in the editor, select the text, choose Edit Translation or Auto-translate, and publish the changes. The additional dashboard options do not contradict the reference."
+  },
+  "a14": {
+   "factuality": 1.0,
+   "reason": "The answer explains that Wix Customer Care can help transfer the Google Workspace business email to Google and correctly notes that the transfer is irreversible and the email cannot be repurchased through Wix."
+  },
+  "a15": {
+   "factuality": 1.0,
+   "reason": "The answer correctly states that sites cannot be moved between the Studio Editor and the classic Wix Editor in either direction."
+  },
+  "a16": {
+   "factuality": 0.0,
+   "reason": "The answer claims Wix offers enterprise location-based routing, which contradicts the reference’s statement that Wix has no built-in geographic redirect. It also omits that auto-switching uses the browser’s language and that a manual language menu is the suggested alternative."
+  },
+  "a17": {
+   "factuality": 0.0,
+   "reason": "The answer explains how to delete a site and close a Wix account, but it does not address the reference’s refund guidance. It omits that renewal payments are excluded from the 14-day trial and that customers with extenuating circumstances can submit a refund request through Wix’s request page for Expert review."
+  },
+  "a18": {
+   "factuality": 0.0,
+   "reason": "The answer explains how to book several services for one client, not how to book multiple participants for one service. It omits the group booking settings, per-participant pricing, and the restriction to classes and courses."
+  },
+  "a19": {
+   "factuality": 0.0,
+   "reason": "The answer explains refunds for customer payments and site plans, but omits both essential facts: Wix domain purchases are non-refundable and are not covered by the trial period."
+  },
+  "a20": {
+   "factuality": 1.0,
+   "reason": "The answer correctly distinguishes visits from visitors and explains that sessions can include multiple page views, while unique visitors are counted by device and browser. It includes all essential facts from the reference."
+  },
+  "a21": {
+   "factuality": 0.5,
+   "reason": "The answer correctly explains that an app-linked page must be removed by deleting the app. It omits the standard Wix Editor steps: open Pages & Menu, hover over the page, then choose More Actions > Delete."
+  },
+  "a22": {
+   "factuality": 0.5,
+   "reason": "The answer gives the correct cancellation steps and explains when the plan expires, but it does not tell the customer that the recent charge will be refunded if they cancel within the applicable refund period. Instead, it frames refunds as available only for initial upgrades."
+  },
+  "a23": {
+   "factuality": 0.75,
+   "reason": "The answer gives the key steps to open the Wix Editor. It omits the desktop guidance, what you can customize in the editor, and the reminder to save and publish your changes."
+  },
+  "a24": {
+   "factuality": 0.0,
+   "reason": "The answer gives cancellation steps for site pricing plans and Wix apps, not for the Premium plan and domain. It omits that those two services must be canceled separately and remain active until their current subscription periods end."
+  },
+  "a25": {
+   "factuality": 0.75,
+   "reason": "The answer includes all the steps needed to connect Wix Stores to Shippo and notes that store orders will appear after setup. It does not explicitly say that previous orders are imported or that you can select orders to fulfill and print shipping labels."
+  },
+  "a26": {
+   "factuality": 0.5,
+   "reason": "The answer correctly explains how to reach Edit MX Records and use + Add Another, but it tells the customer to order records by priority rather than enter a priority value for each record. It also directs the customer to click Connect Business Email instead of Save."
+  },
+  "a27": {
+   "factuality": 0.5,
+   "reason": "The answer explains how to make the checkout Phone field optional or required, but it omits opening the field’s Settings and checking that the phone number format matches the Delivery Details section."
+  },
+  "a28": {
+   "factuality": 0.5,
+   "reason": "The answer correctly directs the customer to Wix’s DMCA complaint form, but it omits what they need to submit: details about the copyrighted work and infringing site, contact information, sworn confirmations, and a digital signature."
+  },
+  "a29": {
+   "factuality": 0.25,
+   "reason": "The answer correctly explains how to select the slideshow and navigate to the desired slide, but it describes changing the background rather than dragging an image element onto the slide and positioning it."
+  },
+  "a30": {
+   "factuality": 0.0,
+   "reason": "The answer addresses two specific errors the customer didn't report, but omits the required A and CNAME settings, the 48-hour propagation window, and the recommended troubleshooting steps."
+  }
+ },
+ "final_test": {
+  "bm25": {
+   "Can I start accepting payments on my site while my Wix Payments account is still under verification?": {
+    "factuality": 1.0,
+    "reason": "The answer correctly says customers can pay before verification is complete and explains that Wix must verify the account before bank payouts can begin."
+   },
+   "I am inquiring about purchasing the yearly premium plan for $17.00, which includes a free domain for 1 year. However, the voucher does not show up at checkout. Do I need to purchase the plan first and then will the voucher be available to activate?": {
+    "factuality": 0.75,
+    "reason": "The answer correctly confirms that the voucher appears after purchase and explains where to claim it, the two-month deadline, and when to contact Customer Care. It omits that the voucher covers one year of domain registration and that buying a domain before the plan can affect eligibility."
+   },
+   "I want to know if the Wix store function work for selling services instead of just physical goods": {
+    "factuality": 0.25,
+    "reason": "The answer describes a Wix Stores workaround that requires manual scheduling, but omits the reference’s recommended solution: Wix Bookings lets customers schedule and pay for services online."
+   },
+   "I am trying to change the order of the items within a CMS collection on my Wix site, but the provided steps did not work for me.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all the essential sorting and mirroring steps and explains that dataset sorts can override the mirrored order. The additional information does not contradict the reference or prevent the customer from solving the problem."
+   },
+   "How do I sync the hotel app with my calendars ical link to allow visitors to book available dates on my site?": {
+    "factuality": 0.75,
+    "reason": "The answer gives the complete import procedure, explains the one-way sync, and notes the Channel Manager restriction. It omits where to find imported rates and does not explicitly say that the external service must support iCal export, but neither omission prevents a customer who already has an iCal URL from setting up the sync."
+   },
+   "I am trying to verify my domain with Google Workspace. I need to add a TXT record to my domains DNS settings. I have confirmed that my domain is connected to Wix via pointing. What to do now?": {
+    "factuality": 0.75,
+    "reason": "The answer correctly explains that the TXT record must be added through the domain host, not Wix, and tells the customer where to get the record. It discusses retrying verification but omits the explicit step to return to the Google Admin Console and click Verify after the record is added."
+   },
+   "I cant access my old email address to change my password. I have a recovery phone number added to my Wix account.": {
+    "factuality": 0.5,
+    "reason": "The answer covers the SMS recovery and password reset, but skips the first Next after selecting “Can’t access my login email.” It also tells the customer to update their email without explaining how to do so in Account Settings or verify the new address with Wix’s six-digit code."
+   },
+   "I forgot the password for my second Gmail account for business and Im not able to reset it. I have an admin account as well. Can you guide me on how to reset the password for my second Gmail account?": {
+    "factuality": 0.75,
+    "reason": "The answer includes the full password reset procedure, including both password options and how to share the new password. It omits the direct Admin console link and the troubleshooting reminder to verify password-reset permissions."
+   },
+   "I have created pages in the Wix editor, but they are not showing up on the live site even though I have hit publish. I have made sure the pages are not hidden and they are published, but they are still not showing up on the live site.": {
+    "factuality": 0.75,
+    "reason": "The answer correctly recommends using an up-to-date supported browser and the Wix Technical Assistant if the issue persists. It omits the dedicated Wix Editor publishing-issues article for users who encounter a publishing error."
+   },
+   "I have not received my payment in my bank account yet.": {
+    "factuality": 0.25,
+    "reason": "The answer correctly recommends checking Wix Payments verification, but incorrectly says payouts are always weekly and omits the 3–5 business-day window after a payout is sent. It also leaves out checking bank details, reviewing failed or held payouts in the dashboard, and contacting Wix Support if the issue persists."
+   },
+   "I need assistance with creating custom hours for a staff member in the work schedule.": {
+    "factuality": 1.0,
+    "reason": "The answer includes the full desktop procedure, explains how custom hours interact with default hours, and gives the Wix app path. It compresses the remaining app steps into “follow the same steps,” but the desktop instructions provide the necessary details."
+   },
+   "Can you help me understand how to enable guest checkout for my pricing plans on Wix?": {
+    "factuality": 1.0,
+    "reason": "The answer includes every required step, including clicking Save, and correctly explains that guest checkout lets visitors buy plans without signing up or logging in. The repeated instructions do not prevent the customer from completing the setup."
+   },
+   "I need help managing the categories my booking services are in on my Wix website.": {
+    "factuality": 0.75,
+    "reason": "The answer correctly covers creating, assigning, renaming, reordering, and deleting categories. It omits how to reorder services within a category: select the category from the top drop-down, then use the drag handles to arrange its services."
+   },
+   "How do I block off time slots in a staff schedule for a single staff member.": {
+    "factuality": 0.75,
+    "reason": "The dashboard instructions include every essential step and let the customer block time for one staff member. The Wix app instructions are less complete because they say to enter the details without specifying the start and end dates and times or the optional title and note."
+   },
+   "How can I delete items from a CMS collection?": {
+    "factuality": 1.0,
+    "reason": "The answer includes all the essential desktop steps, including Shift-selection for multiple items, the second Delete click to confirm, and the warning about breaking connected pages or references. The additional guidance does not contradict the reference."
+   },
+   "I need help with setting up two different emails on my website. One for receiving order invoices and the other for general inquiries. Im specifically looking for guidance on how to set the email address for order confirmations in the Business Info section of my sites settings.": {
+    "factuality": 0.5,
+    "reason": "The answer gives all the steps for setting the order confirmation email, but it omits the Business Email and Google Workspace steps for creating a separate general inquiries address."
+   },
+   "I need to add funds to my Wix Payments account in order to issue a refund. Can you guide me on how to do this?": {
+    "factuality": 1.0,
+    "reason": "The answer includes every required dashboard step, from selecting the payment and confirming the refund to entering card details and completing the add-funds payment. The additional guidance does not contradict the reference."
+   },
+   "How long will it take for my products to show up in a Wix Google Ads campaign?": {
+    "factuality": 0.75,
+    "reason": "The answer gives the 72-hour approval window, the Live and Visible requirements, and the prerequisites for creating a campaign. It omits where to check product status and that you must purchase a subscription and launch the campaign for products to appear as part of it."
+   },
+   "I need to know if more information is required for Wix payment verification status for my individual account.": {
+    "factuality": 0.75,
+    "reason": "The answer covers the required documents, personal and business details, and the seven-business-day review period. It omits the instruction to double-check the bank account numbers and confirm that the submitted information matches the bank account details before contacting Wix Customer Care."
+   },
+   "I need to know if more information is required for Wix payment verification status for my business account.": {
+    "factuality": 0.75,
+    "reason": "The answer covers the main verification steps and when to contact Wix Customer Care, but omits two checklist items: confirming that the Doing Business As name matches what appears on customers’ statements and double-checking the bank account numbers."
+   },
+   "I need to renew my Premium Business plan after missing the renewal notice. I couldnt find the subscription under my account, but I want to proceed with purchasing a new Premium plan for my site.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the steps needed to purchase a new plan and notes that the missing subscription may be in another account. It omits the account email locator and the reminder to review the total, and its closing caveat obscures the reference’s point that buying a new plan is the remedy if the old one was canceled."
+   },
+   "How can I restore some deleted products?": {
+    "factuality": 1.0,
+    "reason": "The answer correctly states that deleted products cannot be restored and that hiding products is an alternative for temporarily removing them from the store."
+   },
+   "I need to switch my business type from sole prop to LLC in order to use an EIN.": {
+    "factuality": 0.75,
+    "reason": "The answer correctly says that account types can’t be changed in Wix Payments and tells the customer to gather verification documents and contact Customer Care. However, it casts unnecessary doubt on whether Customer Care can handle the specific sole proprietorship-to-LLC switch that the reference directs the customer to request."
+   },
+   "I need to temporarily remove the quick action button from the mobile view as I have not set it up yet.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the correct steps to remove the Quick Action Bar and notes that there are no settings to lose in this case. It omits the general warning that deleting a configured bar clears its action details, which must be re-entered manually if the bar is added back."
+   },
+   "I need to track the status of chargeback #1124381935-1.": {
+    "factuality": 1.0,
+    "reason": "The answer explains how to track the chargeback in the Wix Payments dashboard and lists all eight statuses from the reference. Nothing in the answer contradicts the reference."
+   },
+   "I need to update the og:image for my entire site to ensure the correct image appears when the link is posted on social media. I also want to know if this will affect the image when the link is posted in an email or on Instagram.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the correct steps and explains how the image is used in social previews, but it omits that the site settings should be opened in the Wix Editor. It appropriately avoids making claims about email or Instagram previews that the reference does not support."
+   },
+   "I received a manual payment from the pay button and I am unable to see the payment history.": {
+    "factuality": 0.75,
+    "reason": "The answer correctly explains that manual payments must be marked as paid before they appear in the payment history. It gives a mobile navigation path but omits the site dashboard’s All Payments page and the fact that manual payments cannot be refunded, deleted, or have their status changed from the Payments tab."
+   },
+   "How can I add a personalized name to my automated emails? I was advised to use dynamic values for this.": {
+    "factuality": 0.5,
+    "reason": "The answer gives the Wix Automations workflow, including fallback text and publishing. It only partially covers Wix Bookings and omits the separate workflows for Email Marketing and Wix Hotels by HotelRunner."
+   },
+   "I want to change the currency for my course.": {
+    "factuality": 0.75,
+    "reason": "The answer correctly explains that course currency is set at the site level and gives the steps to select and save a new currency. It omits the minor navigation detail that the Currency drop-down is under Site Currency."
+   },
+   "I want to change the header background to black when scrolling in Wix Editor.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly identifies the header’s scroll state and sets its background to black. However, it gives a different menu path and omits the reference’s key step: opening the Inspector and enabling “Color while scrolling” under Design."
+   },
+   "I want to create a custom sign-up form that links to the members area on my site.": {
+    "factuality": 0.5,
+    "reason": "The answer covers the basic Wix Editor setup and customization, but omits the Studio Editor steps, how to add custom Member Fields, and the final link verification and publishing step. It also does not explicitly state that the site must already have a Members Area."
+   },
+   "I want to customize a booking form.": {
+    "factuality": 0.5,
+    "reason": "The answer gives the service-specific steps and shows how to reach the editor settings, but it only names the customization tabs without explaining what they control. It omits key options such as the video conferencing badge, default payment methods, and styling controls for fields and buttons."
+   },
+   "I want to enable customers to personalize shirts on my website by adding their name. I need guidance on adding a custom text field to the product page for this purpose.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all the essential steps for adding and configuring the custom text field, as well as where to find the submitted name after an order. The missing dashboard shortcut does not prevent the customer from completing the task."
+   },
+   "I want to know how to add a subscribe form to my site.": {
+    "factuality": 0.5,
+    "reason": "The answer gives the correct steps for Wix Editor and Wix ADI, but omits the Editor X and HubSpot options. Users of either omitted option would not have the steps they need."
+   },
+   "I want to know how to add or mark a certain item as low in stock in my Wix shoe store.": {
+    "factuality": 1.0,
+    "reason": "The answer correctly explains that the message appears automatically when inventory drops below 10 and gives the exact Editor setting needed to enable it."
+   },
+   "I want to know how to do tests with orders in Wix Stores.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all the essential setup and checkout steps from the reference, including how to avoid being charged and where to select the test-order option. Nothing contradicts the reference."
+   },
+   "I want to know more about the \"Right Click Protect App\" to prevent visitors from copying my website content.": {
+    "factuality": 1.0,
+    "reason": "The answer covers the app’s purpose, how to install it in Wix, and how to customize the copyright message. It also includes both key limitations: the app does not prevent copying with Ctrl+C or taking screenshots with Print Screen."
+   },
+   "I want to know where to find Marketing Integrations in my sites dashboard to connect tools like Google Tag Manager and Google Analytics.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the correct dashboard section and all the steps to connect an integration. It omits the reference’s direct link to Marketing Integrations, which would make the section easier to find."
+   },
+   "I need help processing a refund for a recurring payment made by one of my customers through Wix Payments.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the complete desktop refund process, covers partial refunds, and provides the expected processing time. It omits the option to issue the refund through the Wix Owner app, but the customer can still complete the refund on desktop."
+   },
+   "I want to transfer my domain to another host.": {
+    "factuality": 0.5,
+    "reason": "The standard EPP transfer steps are correct, but the answer does not tell .co.uk customers to get an IPS tag from the new provider and enter it in Wix. It also misleadingly says transferring the domain necessarily disconnects it from the Wix site."
+   },
+   "I want to unfreeze the header on my Wix site.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all three steps and all three scroll settings from the reference. The extra mobile guidance does not conflict with those steps."
+   },
+   "I want to update the picture that appears when I share my website link with someone using my editor.": {
+    "factuality": 0.25,
+    "reason": "The answer identifies the thumbnail as part of a Facebook link preview, but it does not explain how to change it. It omits both the page-level and site-wide Wix settings, as well as the step to publish the change."
+   },
+   "I would like to change my billing cycle from 2 years to monthly payments.": {
+    "factuality": 0.25,
+    "reason": "The answer acknowledges that some billing cycles can be changed, but it leaves the requested two-year-to-monthly switch unconfirmed and directs the customer to support instead of giving the self-service steps. It also omits that monthly billing starts when the current two-year cycle ends."
+   },
+   "I would like to download the reports of my website visits from December 15 to January 15.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly directs the customer to All Reports and explains how to set a custom date range, but it omits the key download steps: click the Download drop-down at the top right and choose Excel, CSV, or PNG."
+   },
+   "I would like to know how many options Wix offers per product.": {
+    "factuality": 0.0,
+    "reason": "The answer omits the requested limit of 6 options per product, as well as the limits of 100 option choices and 1,000 total variants. Its explanation of pricing and inventory does not answer the question."
+   },
+   "I would like to know how to set up a policy agreement checkbox during checkout in Wix Stores.": {
+    "factuality": 1.0,
+    "reason": "The answer includes the essential steps: open Checkout Settings, select the policies in the Policies section, and enter the policy text. It also explains how to enable the agreement checkbox so customers can accept the policies at checkout."
+   },
+   "I'd like to see what items my customers added to their cart, and how items were sold": {
+    "factuality": 0.25,
+    "reason": "The answer correctly points to Reports in the site dashboard, but directs the customer to Stores rather than Sales and omits the Store Conversion Funnel over Time report. The alternative reports cover abandoned products and variant sales separately, not trends in add-to-cart activity and checkout completion."
+   },
+   "I would like to unpublish my site.": {
+    "factuality": 0.75,
+    "reason": "The Wix Editor instructions match the reference and let the customer unpublish the site. The answer limits the Site Manager method to ADI sites and omits the direct link, while the reference presents it as a general option."
+   },
+   "I would like to view my invoices.": {
+    "factuality": 0.5,
+    "reason": "The answer gives the correct Billing History and Hopp Pro steps, but it omits how to view an invoice from a Wix Stores order and how to find invoices in the Wix app. It also doesn't explicitly say that Shutterstock and Google Ads invoices are available in Billing History."
+   },
+   "I'm attempting to redesign the product page of my Wix Store. I need guidance on customizing the layout, image display & button text.": {
+    "factuality": 0.75,
+    "reason": "The answer covers how to select a layout, adjust image display, preview zoom, and edit button text. It omits the reference’s tip about using “Reset to original layout” to restore the default settings."
+   },
+   "How can I customize my wishlist page?": {
+    "factuality": 0.5,
+    "reason": "The Wix Editor steps are correct, but the Studio Editor instructions customize a product-page button rather than the My Wishlist page. Studio users need to open their Member Page under Members Area, navigate to My Wishlist if needed, select it in the editor, and open Settings."
+   },
+   "I'm interested in customizing the layout of my products in a grid gallery": {
+    "factuality": 0.75,
+    "reason": "The answer covers the setup steps, all layout controls, and the key limitations. It omits the recommendation to choose Responsive when the gallery is stretched to full width and adds an unrelated Pro Gallery workaround that could confuse the customer."
+   },
+   "I'm a sole trader in the UK. What account type is best for me?": {
+    "factuality": 0.75,
+    "reason": "The answer correctly states that UK sole traders need a UTR and a business bank account, and that they can choose an Individual account if they lack a UTR or only have a personal bank account. The added advice about an EIN or company registration ID is misleading in this UK context."
+   },
+   "Im encountering an error with Wix Payments regarding region or currency.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains how to change the site currency and recommends confirming support with the payment provider. However, it omits the supported Wix Payments country–currency pairs and the steps to check the business location or switch providers."
+   },
+   "Im encountering an issue with my payment settings on my unpublished website. The error message says that payouts are on hold.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly identifies both causes, tells the customer where to find the specific reason, and explains when the payout will resume. It omits the key failed-payout checks—matching the bank account holder’s name and confirming the account can receive EFT or ACH transfers—and steers the customer toward publishing without first confirming that site accessibility is the issue."
+   },
+   "Im experiencing an issue with my website automation. Despite receiving form submissions, the trigger for my automation is not working. The automation is set to trigger immediately after the form submission.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly covers the automation statistics, specific form selection, and once-per-contact behavior, but points to the wrong settings for the frequency limit. It also omits checking the trigger app and the email troubleshooting steps: field type, Contact List mapping, and contacts with multiple email addresses."
+   },
+   "Im experiencing trouble with the website editor. Theres a stray logo on the published version that doesnt show up in the editor, making it impossible to correct.": {
+    "factuality": 0.0,
+    "reason": "The answer omits both ways to locate the logo in the editor: selecting it through the Layers panel or cycling through elements with Ctrl (Cmd on Mac) + Shift + M. It offers generic troubleshooting instead of explaining that the logo may be behind another element or outside the gridlines."
+   },
+   "Im having trouble applying a 50% off coupon in Wix Stores. Its not applying the discount, and I need assistance with this issue.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly identifies date settings, usage limits, and a hidden promo-code field as possible causes. It omits checking whether the coupon is active, ensuring the link contrasts with the background, and entering the code without extra spaces."
+   },
+   "Im having trouble figuring out which PayPal account is connected to my site and where a payment went after connecting a second account.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all the reference steps: open Accept Payments, click Manage next to PayPal, and check the current credentials in Account information. The reference does not explain how to trace the payment."
+   },
+   "Im having trouble finding the address section in the rooms of Wix Hotels. Can you help me with this?": {
+    "factuality": 0.75,
+    "reason": "The answer includes all the required steps and address fields, but adds an unsupported setup prerequisite that could lead the customer to skip the address when creating their first room."
+   },
+   "Im having trouble finding the arrows and the \"Change Slide Background\" option in a full-width slideshow on Wix.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all the essential steps: use the arrows next to the slide number to select a slide, click Change Slide Background, and enable visitor-facing arrows through the Layout icon. The extra note about full-width design options does not contradict those instructions."
+   },
+   "Im having trouble finding the payments section in my Wix dashboard to refund a recurring payment made through Wix Payments.": {
+    "factuality": 0.5,
+    "reason": "The answer gives the correct refund steps once the customer reaches Payments, but it omits the direct link that solves their main problem: finding the Payments section."
+   },
+   "Im having trouble resizing the gallery widget in the desktop editor.": {
+    "factuality": 0.75,
+    "reason": "The answer correctly explains how to resize the gallery with its handles and how to disable full-width mode if the handles don't work. It omits the option to turn on full-width mode and adjust the side margins."
+   },
+   "Im having trouble updating the terms & conditions checkbox at checkout in Wix Stores. I confirmed that I have a \"Products\" section in my sites dashboard.": {
+    "factuality": 0.5,
+    "reason": "The answer gives the correct settings path and explains how to update the policy text, but it omits that enabling the Policy agreement checkbox requires customers to agree before completing checkout. The reference also does not support the added instruction about checking it by default."
+   },
+   "Im having trouble with a popup that says \"You cant order this plan at the moment\" on my Wix site. When I cancel the popup, I can see the plan with a \"buy\" button. I would like instructions on how to enable guest checkout for my pricing plans.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all three essential steps: open Pricing Plans Settings in the dashboard, select the Checkout tab, and enable the Guest Checkout toggle. The additional caveats do not prevent the customer from following those steps."
+   },
+   "Im having trouble with my site not being indexed by Google. Ive checked that my site is published and not password protected, but its still not being indexed.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains how to enable indexing in Wix and check a page with Google’s URL Inspection tool, but it omits two important troubleshooting steps: checking for a 301 redirect and verifying sitemap submission. It also gives a word-count recommendation that the reference doesn’t support."
+   },
+   "Im having trouble with the verification process for my Wix Payments account. Specifically, my documents arent being accepted.": {
+    "factuality": 0.25,
+    "reason": "The answer includes some matching and recency requirements, but incorrectly presents a bank statement as mandatory when Wix also accepts a qualifying voided check or bank letter. It also says the articles do not explain rejections, omitting the reference’s rejection checklist, file requirements, and country-of-issue rules."
+   },
+   "What are the collection limits in Wix Store?": {
+    "factuality": 0.0,
+    "reason": "The answer discusses Wix CMS quotas instead of Wix Stores limits. It omits all four requested limits: 50,000 products, 6 options per product, 100 choices per option, and 1,000 variants per product."
+   },
+   "How do the payment processing fees for credit card, PayPal, and Apple Pay work in Canada?": {
+    "factuality": 0.5,
+    "reason": "The answer gives the correct Wix Payments rates for credit/debit cards and Apple Pay. It notes that the cited articles do not list a Canadian PayPal rate, but omits that PayPal fees vary by location and that the customer should contact PayPal for the applicable rate."
+   },
+   "What is the pricing for email marketing on Wix?": {
+    "factuality": 0.75,
+    "reason": "The answer correctly states the free allowance of 200 emails per month and explains that paid upgrades let you send more. It leaves out the direct way to view and compare prices: select “Upgrade” under “Monthly Balance” in the Wix Email Marketing dashboard."
+   },
+   "Im inquiring about the duration for Wix payment verification for my account.": {
+    "factuality": 1.0,
+    "reason": "The answer gives the correct verification timeframe and explains when to contact Wix Customer Care after checking that the submitted information matches the bank account details. The extra information does not contradict the reference or interfere with those steps."
+   },
+   "Im interested in finding a Wix Partner to help redesign and update my existing website.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly directs the customer to the Wix Marketplace, but it presents project matching as an Editor X option rather than a general Marketplace option. It also omits the filters for service, price, location, and language."
+   },
+   "Im looking to create an automation for a standard Wix form.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the steps needed to create and activate a Wix Forms automation and identifies the blue trigger for new Wix Forms. It omits the Any versus Specific form choices, the available frequency settings, and the optional follow-up actions, but those omissions do not prevent basic setup."
+   },
+   "I would like to know how to customize the content in automated emails for Wix Bookings (confirmation, cancellation and reminders for users)": {
+    "factuality": 0.75,
+    "reason": "The answer gives the correct settings path and explains how to customize and save the email templates. It omits the specific instruction to click Edit under Create an email, but the customer can still find the template editor."
+   },
+   "I would like to know how to customize the text in automated emails for Wix Bookings (confirmation, cancellation and reminders for users)": {
+    "factuality": 0.75,
+    "reason": "The answer gives the shared workflow for editing and saving confirmation, cancellation, and reminder emails, including the reminder-only timing option. It omits where to enter the new text in the template editor and how to use the Content and Design tabs."
+   },
+   "Im looking to set up an option for free shipping when the customer buys more.": {
+    "factuality": 0.75,
+    "reason": "The answer explains how to set a free-shipping threshold and how to create a minimum-subtotal coupon. It lists Rate by Price as an eligible rule even though the reference lists only Flat Rate, Rate by Weight, and Rate by Product."
+   },
+   "Im not seeing a payment reflected in my Chase account from a payout through Wix. The payout status is fine, and it has been 4 days since it was sent.": {
+    "factuality": 1.0,
+    "reason": "The answer gives the 3–5 business-day window after processing and covers all the timing factors in the reference. It correctly explains that four calendar days may still be within that window."
+   },
+   "Im troubleshooting why my automated email isnt being sent after a form submission. Ive confirmed that Ive checked the automation statistics.": {
+    "factuality": 0.75,
+    "reason": "The answer covers the main troubleshooting steps but only implies that the form must collect contact details; it does not explicitly tell the customer to check for an email or phone field. It also omits that without the email-field sync, no contact is created and the automated email cannot be sent."
+   },
+   "Im trying to add a hamburger menu to my desktop site in the Wix Editor, but its not listed.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all four steps from the reference in the correct order. The extra comments do not contradict those steps or prevent the customer from following them."
+   },
+   "Im trying to connect my domain to the correct website on Wix. The domain is already added to my Wix account but for some reason, its attached to another website.": {
+    "factuality": 0.25,
+    "reason": "The answer correctly points to Domains and the Domain Actions menu, but tells the customer to remove and re-add the domain instead of using “Assign to a Different Site.” It also omits the redirect-or-replace options and the final Assign step."
+   },
+   "Im trying to set up events with my Meta Pixel for Wix Bookings. I need guidance on how to track events related to service views and bookings.": {
+    "factuality": 1.0,
+    "reason": "The answer explains how to connect Meta Pixel & CAPI, correctly identifies all five automatic Wix Bookings events and their triggers, and shows where to find the data in Facebook Events Manager. It summarizes the repeated setup prompts without omitting an essential step."
+   },
+   "Im unable to access the Google Maps element in the footer of my Wix site. Im having trouble removing it, and I dont know where the overlapping items feature is located.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains how to select the map through Layers and unfreeze the footer, but it wrongly says removal is not covered: once the map is selected, press Delete. It also omits the Ctrl (Cmd on Mac) + Shift + M fallback for locating an element outside the gridlines."
+   },
+   "I'd like to know how to customize the cart page on the mobile version of my site.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all four steps and both checkout button placement options. The additional notes do not contradict the reference or prevent the customer from following the instructions."
+   },
+   "Im using Wix Payments and Im trying to figure out where my payments are going.": {
+    "factuality": 0.0,
+    "reason": "The answer points to transaction reports but does not explain that payouts go to the linked bank account or show how to verify or update those bank details. It also omits the first-payout verification requirement and both payout timing estimates."
+   },
+   "My automated emails triggered by form submissions are not sending.": {
+    "factuality": 0.5,
+    "reason": "The answer covers most recipient and email-field checks, but it omits verifying that the submission appears in the submissions table and that the trigger app is Wix Forms. It also leaves out the stats navigation and the instruction to whitelist the confirmed reply-to address when one is configured."
+   },
+   "My banking information for payouts hasnt been updated for a couple of weeks. I need help with identifying if theres an issue with the verification process for my individual account or if the details were not updated correctly.": {
+    "factuality": 0.5,
+    "reason": "The answer explains how to check and correct bank details, gives the seven-business-day timeline, and tells the customer when to contact Wix Customer Care. It omits that initial verification starts after the first successful payment, as well as the address, business description, and document requirements that could explain the delay."
+   },
+   "My business email in GMAIL suite is suspended and I dont know why or how to reactivate it. It says \"suspended by reseller.\"": {
+    "factuality": 0.75,
+    "reason": "The answer correctly explains the likely causes and gives the steps for both renewing the subscription and updating payment details. It omits that these steps are done in Wix and does not include the direct links to the relevant pages."
+   },
+   "My customers are unable to complete orders with the message \"Sorry, we are not accepting orders.\" I am using cash on delivery as the payment method and do not have a premium plan. If I want to receive manual payments, do I have to buy a plan?": {
+    "factuality": 0.75,
+    "reason": "The answer correctly confirms that cash on delivery requires an upgrade to a plan that supports payments, but it omits that the qualifying plan must be a Premium or Studio plan."
+   },
+   "My emails sent through Wix Email Marketing are being marked as spam or not received by clients, leading to delivery issues.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly recommends emailing only recipients who explicitly opted in, cleaning the list, and removing bounced addresses. It omits key prevention guidance: checking for Gmail spam triggers, keeping content engaging and sending on a consistent schedule, avoiding purchased lists, removing inactive contacts using the six-month cutoff, and monitoring sender reputation."
+   },
+   "My old website pages are still showing on Google despite updating the SEO. I have already tried removing the old URLs and submitting the updated sitemap to Google, but the issue persists.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains that removal takes time and covers verified removal requests and 301 redirects. It omits two important next steps: requesting a recrawl through Google Search Console’s URL Inspection Tool and checking that the new pages do not have noindex tags."
+   },
+   "My Premium plan auto-renewed, and Im seeking a refund. The renewal occurred within the last 14 days, so I may be eligible for a refund.": {
+    "factuality": 0.75,
+    "reason": "The answer correctly explains that the 14-day refund policy covers only new Premium or Studio plans, not renewals, and that Wix will review a request if contacted. It omits the direct Wix contact link provided in the reference."
+   },
+   "My site is unable to provide a secure connection.": {
+    "factuality": 0.25,
+    "reason": "The answer correctly identifies the need to check A and CNAME records for a pointed domain, but omits the required values, the checks for other connection methods, the 48-hour propagation window, DNSSEC, and HTTP embeds. It substitutes browser advice for the reference’s operating-system update guidance and incorrectly says there are no further troubleshooting steps."
+   },
+   "My website does not appear in search engine results. I need help with indexing and optimizing my site's SEO to ensure it gets listed.": {
+    "factuality": 0.5,
+    "reason": "The answer covers the indexing check, Wix indexing setting, and SEO Setup Checklist, but omits troubleshooting 301 redirects and explaining automatic and manual sitemap submission. It also leaves out structured data as an option for improving how indexed pages appear in search results."
+   },
+   "My Wix Payments account verification documents have been denied, specifically the company details.": {
+    "factuality": 0.75,
+    "reason": "The answer includes all document requirements, but it presents contacting Customer Care as optional rather than as a specific step when a business name change causes a mismatch. It does correctly tell the customer to upload the registration document they have and explains that proof of the name change may be requested."
+   },
+   "Potential clients are unable to book a tour on my website due to the current plan limitations. I received an email stating that I need to upgrade to a Wix Business & eCommerce Premium Plan to enable bookings.": {
+    "factuality": 0.75,
+    "reason": "The answer correctly identifies the plan required for Wix Bookings and gives a usable upgrade path. It omits how to check the site's current plan in the Wix dashboard before upgrading."
+   },
+   "The picture on my mobile site is dark. Its a standalone image that was carried over from my desktop site. I need guidance on adjusting the image settings for my mobile site.": {
+    "factuality": 0.25,
+    "reason": "The answer correctly directs the customer to the Settings icon and identifies Image Behaviors, but it omits the tap options and lists Reset Image Proportions instead of the reference’s Keep Proportions and Auto-fill options. It also leaves out the steps for adding a lighter mobile-only image, which is the reference’s practical solution for the dark picture."
+   },
+   "The user is inquiring about connecting Google Analytics 4 with their Wix site.": {
+    "factuality": 0.5,
+    "reason": "The answer explains how to add a GA4 measurement ID for a new connection, but it gives the wrong Wix menu path for updating an existing Universal Analytics connection. It also omits the GA4 Setup Assistant and the instructions to disable browser-history page views and site search."
+   },
+   "The user is inquiring about how the billing works with Google Ads.": {
+    "factuality": 0.5,
+    "reason": "The answer explains the shared monthly subscription, the 15% Wix fee, and how to buy extra credits. It omits that pausing stops credit use and that pausing the last active campaign turns off auto-renewal, and it does not explicitly say that one-time purchases leave the monthly subscription unchanged."
+   },
+   "I would like to know how to sell products on my site": {
+    "factuality": 0.25,
+    "reason": "The answer correctly identifies Wix Stores but omits both ways to add it and the requirement for a Premium plan that supports payments. Its advice about CBD and dropshipping does not explain how to set up a general online store."
+   },
+   "User is inquiring about adding more menu titles to show in the header on their website.": {
+    "factuality": 0.5,
+    "reason": "The Editor X steps broadly match the reference’s menu-management path, but the answer omits that a submenu title creates a dropdown and that existing items can be dragged under it. The ADI instructions describe adding a link rather than a submenu title."
+   },
+   "User is requesting assistance with adjusting the menu layout on the mobile site.": {
+    "factuality": 1.0,
+    "reason": "The answer gives the steps to open the Layout settings and correctly lists all text and submenu arrow alignment options. The extra resizing instructions do not interfere with those steps."
+   },
+   "I am experiencing issues with fonts not displaying correctly on the mobile version of my website. The fonts I am using are default fonts provided by Wix.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the customer the key steps: try a similar font, check iOS compatibility, and contact Wix Support if the issue persists. It omits the explanation that rendering varies by browser and font, and does not specify that the support recommendation applies when the default font is supported on the device."
+   },
+   "Can I get information about the 2-step methods verification on Wix?": {
+    "factuality": 1.0,
+    "reason": "The answer correctly lists all four verification methods, explains that multiple methods can be enabled and gives their prompt order, provides the setup steps, and notes that backup codes are not supported."
+   },
+   "I need help adding new bank details to Wix Payments.": {
+    "factuality": 0.5,
+    "reason": "The answer gives the main navigation and the account-holder name requirement, but omits the Save step before Resubmit. It also leaves out that verification can take up to seven business days, during which customers can still pay but bank payouts are paused."
+   },
+   "I am trying to cancel my Premium subscription within the 14-day period, but I cant find the cancel feature.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the correct cancellation steps and refund timing. It omits the fallback most relevant to the customer’s issue: if the cancel option is still missing, verify the account and permissions, then contact Wix Support if needed."
+   },
+   "I need help enabling customers to purchase multiple quantities of the same product at a discounted rate. For example, \"Buy 3 hats, get 20% off\".": {
+    "factuality": 0.75,
+    "reason": "The answer gives the correct automatic discount setup, including a minimum quantity of 3 and 20% off. It lists Specific products as an option but does not explicitly tell the customer to select it and choose the hat product so other products don't count toward the minimum."
+   },
+   "I need help with our Google Ads campaign. I cant see our paid ad in the campaign list and Im wondering if it will appear after its been reviewed. Also, I want to know if the payment for our campaign will be automatically deducted from our credit card or if we need to top up the credit.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly says the campaign is listed as In Review before approval and that extra credits can be purchased with a one-time payment. However, it leaves the main billing question unanswered: a monthly subscription automatically charges the credit card, so no manual top-up is needed unless extra credits are required."
+   },
+   "How can I rename web links?": {
+    "factuality": 0.25,
+    "reason": "The answer explains how to rename a menu label, not how to change a page’s URL. It shares the initial editor steps but omits opening SEO Basics, editing the URL slug, and pressing Enter."
+   },
+   "I tried updating the picture that shows up when sharing my website link, but it didnt work.": {
+    "factuality": 0.0,
+    "reason": "The answer suggests refreshing previews on Facebook and Telegram but omits how to change the social share image in Wix, either for an individual page or for the whole site. It also omits the need to publish the site after making the change."
+   },
+   "I want to know how to go back to the history of my Wix site.": {
+    "factuality": 0.75,
+    "reason": "The answer correctly explains how to open Site History from the Wix Editor or dashboard and use the arrow to view a revision. It omits the Studio Editor route and does not mention that Site History shows who made each revision and when."
+   },
+   "I need to know how to clear my browser cache.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the cache-clearing steps for all four browsers and tells the customer to restart afterward. It doesn’t explicitly tell them to open a fresh tab after closing all windows and tabs, but they can still clear the cache."
+   },
+   "Im having an issue with changing the name of a menu item on my site using the Wix Editor.": {
+    "factuality": 1.0,
+    "reason": "The answer includes every step for renaming an item in an advanced menu, from selecting the menu through clicking Done. The additional instructions do not contradict the reference."
+   },
+   "I need to know how to transfer the edited page from the copy version of my site to the original version.": {
+    "factuality": 0.25,
+    "reason": "The answer notes that entire pages can be copied between sites in the Editor, but it omits the steps for copying, pasting, and renaming the page. It also leaves out which page types cannot be copied and the option to apply the original site's theme when pasting."
+   },
+   "Im having trouble removing a lightbox I added for subscriptions in the Wix Editor.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all three essential steps: select the lightbox in the Pages panel, open More Actions, and click Delete."
+   },
+   "I accidentally erased something in the Wix Editor and I need to add it back on.": {
+    "factuality": 1.0,
+    "reason": "The answer explains how to undo the deletion in the current session and gives all the Site History steps: select the earlier version with the arrow, review it, and click Restore."
+   },
+   "Im trying to connect my business Instagram account to my Wix site.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the prerequisites and all the steps needed to connect the business account. It implies selecting one Facebook page but does not explicitly warn against selecting more than one, and it omits that creator accounts can follow the same steps."
+   },
+   "I want to update the Wix Editor to the new Wix Studio Editor.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly says that a site built in the Wix Editor cannot be migrated to the Studio Editor. However, it omits the practical next step: rebuilding the site in the Studio Editor to use its features."
+   },
+   "I want to know if theres a way to hide a page on my website but still send a link for people to access it.": {
+    "factuality": 0.5,
+    "reason": "The answer explains how to hide the page from the Wix menu and share its direct link, but it omits how to disable search engine indexing. Without that step, people may still find the page through search results."
+   },
+   "I want to make a duplicate version in the dashboard of my site for testing and trying new things.": {
+    "factuality": 0.25,
+    "reason": "The answer correctly says you can duplicate the site from its dashboard, but leaves out all the steps: open Home, select Site Actions → Duplicate Site, enter a name, and click Duplicate."
+   },
+   "I need to block access to my website from countries other than the UK. Can you provide information on how to achieve this?": {
+    "factuality": 0.75,
+    "reason": "The answer identifies the correct app and explains that it can block multiple countries. It omits that the app is available through the Wix App Market and that Wix separately restricts registration and use of its services from certain countries."
+   },
+   "I need help setting up an email for website messages to go to instead of mine.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all essential steps: inviting the alternate email, accepting the invitation, enabling notifications for the new address, and optionally disabling them for the original address. Nothing contradicts the reference."
+   },
+   "I need help with switching my websites template to a new design.": {
+    "factuality": 0.75,
+    "reason": "The answer explains that the customer must create a new site to use a different template and can bring over elements, pages, and media and transfer the plan and domain. It omits the minor detail that the customer can create as many sites as they want in the same account."
+   },
+   "I need help putting an anchor on a page using the Wix Editor.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the correct menu and explains how to add or drag the anchor, but it calls the subsection “In-Page Navigation” instead of “Anchors.” The customer can still find the Anchor option in the correct menu."
+   },
+   "I accidentally deleted a photo from the Wix Editor and lost all my work. Im still in the editor and dont know how to undo the deletion.": {
+    "factuality": 0.75,
+    "reason": "The answer correctly explains how to undo the deletion using the Undo icon, but it leaves out the Ctrl + Z keyboard shortcut."
+   },
+   "I created a website using the Wix Editor, but it’s not responsive.": {
+    "factuality": 0.25,
+    "reason": "The answer correctly identifies Wix Studio as an option for agencies and enterprises, but misleadingly implies that improving responsiveness requires rebuilding the site. It omits the main guidance for the existing Wix Editor site: use responsive full-width elements, keep non-stretchable elements within the vertical gridlines, and be careful when layering them over responsive elements."
+   },
+   "I'm trying to copy a gallery page with pictures from one Wix site to another using the Wix Editor. The paste option appears, but the images do not transfer, and I do not get an option to upload the images.": {
+    "factuality": 1.0,
+    "reason": "The answer correctly explains that Wix Pro Gallery cannot be copied between sites and offers a practical workaround: create a new gallery and upload the images there. The other non-copyable elements in the reference are not relevant to this issue."
+   },
+   "Im having trouble connecting my Instagram business account to my Wix site. The instructions are saying to clear cookies if there are issues.": {
+    "factuality": 1.0,
+    "reason": "The answer gives the key instruction: if you previously connected an Instagram account, you may need to clear Wix cookies from your browser before trying to connect again. The additional troubleshooting does not contradict that instruction."
+   },
+   "I'm experiencing slow performance and unresponsive pages in the Wix Editor. How do I open my browser in incognito mode to troubleshoot this issue?": {
+    "factuality": 0.75,
+    "reason": "The answer gives the correct shortcuts for all four browsers, so the customer can open a private window. However, its closing caveat casts unnecessary doubt on using private browsing to troubleshoot the Wix Editor issue, which the reference explicitly recommends."
+   },
+   "Im experiencing a 404 error when trying to access my store page. It occurs on multiple platforms and with other users.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains the 404 and includes the main URL checks and escalation to Wix Support. It omits the dynamic-page troubleshooting instructions and the advice to try another supported browser and clear the cache if the error is browser-specific."
+   },
+   "Im experiencing an issue with my image on the website. When I try to resize it, the image gets cut off and then multiplies.": {
+    "factuality": 0.0,
+    "reason": "The answer offers a plausible fix for a tiled strip background, but it omits all four reference steps: checking upload requirements, testing on another device, using the editor’s help, and following Wix’s interactive troubleshooting tutorial."
+   },
+   "Im encountering an Error 403 \"We Looked Everywhere For This Page\" while trying to modify my website.": {
+    "factuality": 0.5,
+    "reason": "The answer includes the URL, cache, cookies, and support steps, but omits the main fix: open the relevant CMS collection and use More Actions → Permissions & privacy to grant visitors access. Its closing claim also wrongly suggests that the reported error is not covered."
+   },
+   "Im having trouble adding a page to the horizontal menu on my website.": {
+    "factuality": 0.25,
+    "reason": "The answer correctly notes that a new page appears in the Wix Editor menu automatically, but it omits how to create the page: open Pages & Menu, click Add Page, choose a template, name the page, and click Done. The steps for Studio Editor and Editor X don’t replace the Wix Editor instructions."
+   },
+   "I want to change the preview picture that shows when using my URL.": {
+    "factuality": 0.25,
+    "reason": "The answer identifies the page-level og:image but omits the steps to change it, the site-wide social image setting, and the need to publish. It focuses on LinkedIn even though the customer did not specify a platform."
+   },
+   "I want to use pre-set Wix website designs.": {
+    "factuality": 0.5,
+    "reason": "The answer identifies Wix’s pre-designed templates, lists the relevant categories, and tells the customer where to browse. It omits the steps to sign in, select a subcategory, and hover over a template and click Edit to open it in the Editor."
+   },
+   "Im having trouble adjusting the page height in the Wix Editor for a page without a footer. The section will not moving as expected.": {
+    "factuality": 1.0,
+    "reason": "The answer explains how to drag the page-height handle, move or delete an element that blocks resizing, and use the Layers panel to locate it. It includes all the essential steps and does not contradict the reference."
+   },
+   "Im having trouble adding content to a repeater in the Wix Editor. I need assistance with this issue.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains that dragging an element onto a repeater item adds it to every item, and that content can vary while the design stays consistent. However, it omits the Add Elements step and misleadingly directs the customer to Manage Items to edit individual elements instead of clicking the elements directly."
+   },
+   "My website displays correctly on PC and smartphone, but not on a tablet. The words on the page are off the screen.": {
+    "factuality": 1.0,
+    "reason": "The answer correctly explains tablet cropping and includes both fixes: keeping content within the Editor’s vertical gridlines and using responsive columns. The browser troubleshooting is unnecessary but does not contradict the reference or prevent the customer from applying the fixes."
+   },
+   "I am struggling with adjusting section heights in the Wix Editor. I need assistance with this issue.": {
+    "factuality": 0.0,
+    "reason": "The answer gives instructions for Wix Studio instead of the Wix Editor. It omits the key step: select the section and drag the Adjust section height handle at the bottom to make it taller or shorter."
+   },
+   "How can I use the Toolbar and Layers Panel in the Wix Editor to adjust the positioning of my images?": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains how to set X and Y coordinates and select an image in the Layers panel. However, it incorrectly treats the panel as only a way to find elements and omits the keyboard shortcuts and drag-to-reorder controls for changing the stacking order."
+   },
+   "I want to undo the latest change in my site design.": {
+    "factuality": 1.0,
+    "reason": "The answer includes both methods from the reference: click the Undo icon at the top of the Editor or press Ctrl + Z. The additional information does not contradict those instructions."
+   },
+   "I want to unpublish my site on Wix using the Wix Editor.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all five steps in the correct order, including the dashboard action and the final pop-up confirmation. The additional notes do not contradict the reference or interfere with unpublishing."
+   },
+   "Im having trouble changing the browser tab title on my live site. I followed the steps provided, but its still not working.": {
+    "factuality": 0.75,
+    "reason": "The answer identifies the correct Title tag setting, the need to publish, and custom code as a possible cause, but it omits the Pages & Menu → More Actions path to SEO basics. The search-engine recrawl advice is irrelevant to the live browser tab title."
+   },
+   "I need help adding a button with a link in the Wix Editor.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all the essential steps for adding a button and linking it, from opening Add Elements to clicking Done. The additional button and link options do not conflict with the reference."
+   },
+   "Im using the Wix website editor and Im experiencing free space on the edges of my site on larger screens. I need to understand why this is happening and how to correct it.": {
+    "factuality": 1.0,
+    "reason": "The answer includes the Layers panel checks and all the recommended fixes for elements, images, and galleries. Its closing note does not contradict the reference, which gives troubleshooting steps but does not explain why the gap appears specifically on larger screens."
+   },
+   "I would like to change the text size.": {
+    "factuality": 0.0,
+    "reason": "The answer gives instructions for Pro Gallery captions instead of explaining how to select a text box, click Edit Text, and resize the text with the Font size slider or a value from 6 to 999 pixels."
+   },
+   "I am inquiring about the steps to publish my website in the real world.": {
+    "factuality": 0.75,
+    "reason": "The answer correctly explains how to publish the site and optionally view it live, but omits clicking Done to return to the editor."
+   },
+   "How can I edit a published website?": {
+    "factuality": 0.75,
+    "reason": "The answer correctly explains that you can edit a published site at any time by opening its dashboard and clicking Edit Site. It omits the reminder to sign in to the Wix account that owns or has access to the site."
+   },
+   "Im experiencing unwanted gaps at the bottom of my page when I publish it on the desktop version using the Wix Editor.": {
+    "factuality": 0.0,
+    "reason": "The answer offers generic footer and page-height fixes but misses both essential steps for Wix dynamic item pages: edit the layout on the shortest item page and attach elements to strips instead of placing them freely in sections."
+   },
+   "I need info on third-party POS solutions that would work for businesses in the UK.": {
+    "factuality": 0.75,
+    "reason": "The answer correctly identifies Square and SumUp as UK options and explains how to connect them. It does not clearly state that either provider lets UK businesses take card payments on the go, and the caveat about Wix Mobile POS could obscure that distinction."
+   },
+   "I would like to know how to set up all available POS solutions in the UK": {
+    "factuality": 0.75,
+    "reason": "The answer correctly identifies both UK providers and gives the setup steps for cash, Square, and SumUp. It omits minor details: you can connect either provider before upgrading, and SumUp readers support swipe, tap, and insert payments."
+   },
+   "I am unable to open the Wix Editor on Google Chrome, even in incognito mode. This issue persists across different devices.": {
+    "factuality": 0.5,
+    "reason": "The answer includes the main troubleshooting steps and directs the customer to Wix Customer Care. However, it omits the site name or URL and the operating system name and version, and it asks for a generic screenshot rather than a console screenshot showing the first line of the error."
+   },
+   "Hey! I finished the \"Verifying Your Site with Google Search Console\" steps, but the \"Connect site to Google Chrome Console\" in the SEO Setup Checklist is still showing as incomplete.  Any ideas on what to do?\n\n\n": {
+    "factuality": 0.0,
+    "reason": "The answer correctly identifies Google Search Console, but tells the customer to ignore the incomplete step instead of providing any of the reference’s troubleshooting steps for completing the connection."
+   },
+   "Hey! I finished the \"Verifying Your Site with Google Search Console\" steps, but my site isn’t showing up in Google searches, even for specific queries, and I’ve checked that it’s indexed and can be crawled. Any ideas on what to do?\n": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains that indexing does not guarantee a high ranking and offers practical SEO advice. It omits the reference’s key recommendation to add structured data markup for richer search results and does not explain that Google may not index every page."
+   },
+   "How can I get a printed receipt for Wix Mobile POS.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the printer setup and checkout steps needed to print a receipt. It omits that receipt customizations apply to both printed and emailed receipts."
+   },
+   "I need to update the inventory for over 100 product selections with 3 different options each.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains how to add the same quantity or set the same inventory level for selected products. It omits the CSV export, edit, and re-import workflow, which is important when many products or variants need different quantities."
+   },
+   "I want to completely remove the login bar and anything associated with it from my site.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the correct Wix Editor steps and explains why deleting only the login bar is insufficient. It notes that members remain listed in the dashboard, but omits that you can still add and manage them there."
+   },
+   "How can I set up a flat rate shipping fee in Wix Stores.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the dashboard steps needed to create a shipping region and save a flat rate. It omits the warnings about regions without shipping rules and existing merchant-account settings, as well as how to apply a free-shipping threshold to each delivery option and where to add local delivery or pickup."
+   },
+   "Im experiencing issues with the mobile view of my site. Elements are misplaced and some are overlapping.": {
+    "factuality": 0.5,
+    "reason": "The answer covers splitting overlapping text into separate boxes and grouping elements in a transparent container. It omits how to reposition elements in the mobile editor, including the Move To options, and leaves out mobile-only elements and device and browser compatibility checks."
+   },
+   "I need to connect the elements on my dynamic item page to the correct fields in my CMS collection. Im looking for guidance on how to do this in Editor.": {
+    "factuality": 0.5,
+    "reason": "The answer explains how to connect text and images to fields, preview the results, and publish, but it omits how to select or create the dataset that connects the element to the correct collection. It also leaves out the filter-versus-collect choice for applicable input elements and the option to create a new field from the connection panel."
+   },
+   "I need to know how to prevent an item in my CMS collection from being published to my website before its completed while using the Wix Editor.": {
+    "factuality": 0.75,
+    "reason": "The answer explains how to enable item visibility and hide an individual item, so the customer can solve the immediate problem. It omits the Wix Editor navigation steps, the Save step, and the option to make new items Hidden by default."
+   },
+   "Im having trouble getting my dynamic list page to show items alphabetically on the published site, even though I have set up the sort conditions in the dataset settings.": {
+    "factuality": 1.0,
+    "reason": "The answer covers all four essential checks: set the intended field to alphabetical order, confirm the dataset sort overrides the mirrored view, use Read or Read & Write mode, and publish the changes. The additional troubleshooting tips do not contradict the reference."
+   },
+   "Im having trouble with my URL not indexing on Google. The URL inspection says the URL is available to Google and can be indexed, but its still not indexing.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains how to run Test Live URL in Search Console. However, it omits how to act on the results: warnings don’t necessarily require action, while indexing errors should be fixed."
+   },
+   "How users can check my calendar on the website?": {
+    "factuality": 0.0,
+    "reason": "The answer gives instructions for a Wix Hotels availability calendar, not the general website calendar the customer asked about. It omits how to find calendar apps through Add Apps, add one to the site, and configure it in the Editor."
+   },
+   "I want to know how to set up a table and connect it to my collection in Wix Studio.": {
+    "factuality": 0.75,
+    "reason": "The answer correctly explains how to add a table and connect it to a CMS dataset. It names the column management options but omits the specific controls for reordering, renaming, and deleting columns, as well as the Inspector dropdowns for editing connections and links."
+   },
+   "I want to add and format text in a Rich Text field in the CMS.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the steps needed to create the field and format text, including how to expand the editor. It omits the optional Help text and the Velo-only note that the Field ID cannot be changed after saving."
+   },
+   "Im looking for the autoplay toggle for a video.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly locates the Wix Video autoplay toggle and notes that autoplay starts muted. It omits the separate toggle locations for the mobile editor and the Single Video Player, as well as the mobile autoplay limitations."
+   },
+   "I want to create a new domain name and website with Wix.": {
+    "factuality": 0.75,
+    "reason": "The answer covers creating a free Wix site, registering an available domain, and upgrading to connect it. It omits the specific Premium or Studio plan options and the fact that domains purchased through Wix automatically use Wix name servers."
+   },
+   "I want to customize the email template for my thank you emails in automations.": {
+    "factuality": 0.75,
+    "reason": "The answer explains how to edit and personalize a thank-you email template. However, it only explicitly explains how to switch templates and save or activate the automation in the previous builder, leaving those steps unclear for users of the new builder."
+   },
+   "Im experiencing an issue with a strangely large space between the footer and the bottom of the page that cannot be fixed.": {
+    "factuality": 0.75,
+    "reason": "The answer covers the four main fixes but omits how to find and use the footer’s bottom stretch handle, what to do with hidden elements, and how to access the page-height control when strips cover the page. It also leaves out the caveat that adding content may still leave a gap on larger screens."
+   },
+   "Im having trouble removing the collapsible text in the Wix Editor. I need help with identifying the Layers icon.": {
+    "factuality": 0.25,
+    "reason": "The answer correctly explains what the Layers panel does, but sends the customer to Tools in the top right instead of the Layers icon at the bottom left. It also omits how to find and select the element under Header, Page, or Footer; hiding it on mobile does not remove it."
+   },
+   "Im having trouble updating a PDF on my website using the dashboard CMS. After replacing the PDF in the collection, it doesnt update on the website. I need guidance on enabling sandbox collections and syncing them with live collections to resolve this issue.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains how to sync selected or all items from Sandbox to Live, but it directs the customer to the dashboard rather than the editor to enable sandbox collections and omits the Your Collections > Manage steps. That error could prevent the customer from finding the Sandbox toggle."
+   },
+   "How does the pricing for Google Ads work?": {
+    "factuality": 0.5,
+    "reason": "The answer covers the payment options, 15% Wix fee, budget setup, rollover, and $150 monthly minimum, but incorrectly says all ad credit is in USD; supported payment currencies retain their denomination. It also omits qualifying Google Ads credits and the ability to keep running ads with existing credit after the subscription expires."
+   },
+   "I want to retry a subscription payment using the same card.": {
+    "factuality": 0.0,
+    "reason": "The answer describes grace-period workflows instead of the Wix account billing steps the customer needs. It omits going to Premium Subscriptions, selecting Update Payment Method, re-entering the same card details, and clicking Submit to trigger an automatic retry."
+   },
+   "My website isnt showing up on Google. I checked if its indexed and nothing showed up. I need help with allowing search engines to index my site and submitting my sitemap to Google.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the correct steps to enable indexing and submit the sitemap manually, and explains when Wix submits it automatically. It omits the `site:` check, the fact that Wix keeps the sitemap updated without resubmission, and the optional steps for requesting indexing of individual pages."
+   },
+   "Im having trouble verifying my business Wix Account to receive payments. The error message says my company couldnt be verified based on the Company number I provided. Its asking me to re-enter the Company number and upload a matching company document.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly notes that the document should show the registration number and matching company name and be issued within the last 12 months. It omits the dashboard steps to correct, save, and resubmit the details, as well as the matching address requirement, Canada exception, applicable director details, and file requirements."
+   },
+   "I need to grant a developer access to our Wix site to integrate the Beam payment method. Im unsure about the specific permissions I should grant to ensure the sites safety.": {
+    "factuality": 0.5,
+    "reason": "The answer gives sensible least-privilege advice and flags the sensitive data a Payments Admin can access, but it omits the key fact that this role can connect third-party payment providers. It also leaves out the Admin/Co-Owner alternative and its Brazil limitation."
+   },
+   "Im having trouble resizing the image and adding text to a new section I added to my site on Wix editor.": {
+    "factuality": 0.25,
+    "reason": "The answer correctly starts by selecting the image, but it gives drag-handle instructions instead of Editor X’s Inspector settings for Fixed or Fluid sizing and omits the restriction on stretched images. It explains how to edit existing text rather than how to add a text element, fit it within the column, and drop it when “Attach to Column” appears."
+   },
+   "Im having a glitch on my site where the text on one of my menu items wont update.": {
+    "factuality": 0.25,
+    "reason": "The answer includes the More Actions and rename steps, but gives instructions for ADI instead of the advanced menu in the editor. It omits Manage Menu and tells the customer to press Enter rather than click Done."
+   },
+   "I want to start a new website design from scratch using the Wix Editor.": {
+    "factuality": 0.75,
+    "reason": "The answer explains the essential workflow: choose a blank template from the Templates page, then build the site with the Wix Editor’s drag-and-drop tools. It omits the direct link to the Templates page and the reassurance that no coding or design experience is needed."
+   },
+   "Im trying to remove a menu from the header of my Wix site.": {
+    "factuality": 0.25,
+    "reason": "The answer explains how to move the menu out of the header, but it omits the steps to delete it: select the menu in the Wix Editor and press Delete or right-click it and choose Delete. Hiding the entire header is not the same as removing the menu."
+   }
+  },
+  "tuned": {
+   "Can I start accepting payments on my site while my Wix Payments account is still under verification?": {
+    "factuality": 1.0,
+    "reason": "The answer confirms that you can accept payments before verification is complete and explains that Wix must verify your information before payouts are available."
+   },
+   "I am inquiring about purchasing the yearly premium plan for $17.00, which includes a free domain for 1 year. However, the voucher does not show up at checkout. Do I need to purchase the plan first and then will the voucher be available to activate?": {
+    "factuality": 0.75,
+    "reason": "The answer correctly explains that the voucher is issued after purchase and how to claim it within two months. It leaves checkout visibility uncertain rather than confirming the voucher won't appear there, and it omits that the voucher covers one year of domain registration."
+   },
+   "I'm want to know how much it would cost to upgrade my email plan.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all the essential steps: open Email Marketing in the site dashboard, click Upgrade under Monthly Balance, then select a plan and check out. It also explains where to see the price rather than quoting a price the reference does not provide."
+   },
+   "I want to know if the Wix store function work for selling services instead of just physical goods": {
+    "factuality": 0.25,
+    "reason": "The answer explains how to sell a fixed-price service through Wix Stores, but it omits the reference’s key recommendation: Wix Bookings lets customers schedule and pay for services online. Presenting manual scheduling as the only option leaves out the more suitable solution."
+   },
+   "How can I add discounts to my service prices when customers pay for a plan?": {
+    "factuality": 0.25,
+    "reason": "The answer notes that coupons apply to the plan price, but it does not explain how to create a pricing-plan coupon or how customers redeem it at checkout. Instead, it focuses on event discounts and Bookings packages, which do not address the reference solution."
+   },
+   "I am trying to change the order of the items within a CMS collection on my Wix site, but the provided steps did not work for me.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the sorting steps, explains how to mirror the order on the live site, and identifies dataset sorts as a possible override. It omits selecting the intended collection view when multiple views exist."
+   },
+   "How do I sync the hotel app with my calendars ical link to allow visitors to book available dates on my site?": {
+    "factuality": 0.75,
+    "reason": "The answer gives the full import procedure and correctly explains the one-way sync, separate room-type URLs, and Channel Manager restriction. It omits that the external service must support iCal export and that imported rates can be viewed under Payment Details in the reservation."
+   },
+   "I am trying to verify my domain with Google Workspace. I need to add a TXT record to my domains DNS settings. I have confirmed that my domain is connected to Wix via pointing. What to do now?": {
+    "factuality": 0.75,
+    "reason": "The answer correctly directs the customer to add Google’s TXT record through the domain host, not Wix, and then click Verify in the Google Admin Console. It gives contacting the host as a workable option but omits the direct self-service step of signing in to the host and adding the record there."
+   },
+   "I cant access my old email address to change my password. I have a recovery phone number added to my Wix account.": {
+    "factuality": 0.5,
+    "reason": "The answer gives the complete SMS recovery and password reset procedure. It recommends changing the account email afterward but omits the Account Settings steps and the six-digit confirmation code needed to complete that change."
+   },
+   "I forgot the password for my second Gmail account for business and Im not able to reset it. I have an admin account as well. Can you guide me on how to reset the password for my second Gmail account?": {
+    "factuality": 0.75,
+    "reason": "The answer includes the core password-reset steps and both password options. It omits the direct link to the Google Admin console and presents the Business Email page as the starting point, even though it isn’t required."
+   },
+   "I have created pages in the Wix editor, but they are not showing up on the live site even though I have hit publish. I have made sure the pages are not hidden and they are published, but they are still not showing up on the live site.": {
+    "factuality": 0.75,
+    "reason": "The answer correctly recommends using a supported browser and the Wix Technical Assistant. It omits the reference’s advice to consult Wix’s publishing-issues article if an error occurs during publishing."
+   },
+   "I have not received my payment in my bank account yet.": {
+    "factuality": 0.5,
+    "reason": "The answer covers verification, payout timing, and how to diagnose a failed payout and correct bank details. It omits how to find the reason and resolution instructions for a payout marked On Hold, and it does not recommend contacting Wix Support if the issue persists."
+   },
+   "I need assistance with creating custom hours for a staff member in the work schedule.": {
+    "factuality": 0.75,
+    "reason": "The desktop instructions are complete, and the Wix app instructions provide enough detail to create and save custom hours. The answer omits that custom hours override the staff member’s default hours and are unaffected by later changes to those defaults."
+   },
+   "Can you help me understand how to enable guest checkout for my pricing plans on Wix?": {
+    "factuality": 1.0,
+    "reason": "The answer includes all required steps, including clicking Save, and correctly explains that visitors can purchase plans without signing up or logging in. The additional details do not contradict the reference."
+   },
+   "I need help managing the categories my booking services are in on my Wix website.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains how to create, assign, reorder, rename, and delete categories, but it omits how to reorder services within a category: select the category from the top drop-down, then drag the services by their handles."
+   },
+   "How do I block off time slots in a staff schedule for a single staff member.": {
+    "factuality": 0.75,
+    "reason": "The answer includes all the dashboard steps needed to block time for one staff member. It omits the Wix app instructions, but the dashboard method fully solves the customer’s problem."
+   },
+   "How can I delete items from a CMS collection?": {
+    "factuality": 1.0,
+    "reason": "The answer includes all the deletion steps, the Shift-click tip for selecting multiple items, and the warning about breaking connected pages or references. The additional Sandbox and Live guidance does not contradict the reference."
+   },
+   "I need help with setting up two different emails on my website. One for receiving order invoices and the other for general inquiries. Im specifically looking for guidance on how to set the email address for order confirmations in the Business Info section of my sites settings.": {
+    "factuality": 0.5,
+    "reason": "The answer gives the correct steps for setting the order-confirmation address in Business Info. However, it omits the Business Email and Google Workspace steps for creating a separate general-inquiries address, which the reference provides."
+   },
+   "I need to add funds to my Wix Payments account in order to issue a refund. Can you guide me on how to do this?": {
+    "factuality": 1.0,
+    "reason": "The answer includes every step from the reference, including confirming the refund and entering card details to add funds and complete it. The additional guidance does not contradict the reference or prevent the customer from completing the refund."
+   },
+   "I need to change my domain name to something that doesnt include \"DBT\" for legal reasons.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly says that a registered domain cannot be renamed and that the customer must register a new one. It omits the important step of turning off auto-renewal so the old domain expires and becomes inactive, and instead says the articles do not explain how to retire it."
+   },
+   "How long will it take for my products to show up in a Wix Google Ads campaign?": {
+    "factuality": 0.75,
+    "reason": "The answer correctly gives the approval window of up to 72 hours and explains that products must be Live and Visible. It omits the initial Google Merchant account connection and the need to purchase a subscription and launch the campaign after approval."
+   },
+   "I need to know how to change the order of my products.": {
+    "factuality": 0.75,
+    "reason": "The answer gives all the steps to reorder products and explains how to override the order on the Category Page. It omits that the saved order applies wherever the category is displayed on the site, unless overridden."
+   },
+   "I need to know if more information is required for Wix payment verification status for my individual account.": {
+    "factuality": 1.0,
+    "reason": "The answer includes the full individual verification checklist, the seven-business-day timeframe, and when to contact Wix Customer Care. It also directs the customer to their dashboard to check for any account-specific requests."
+   },
+   "I need to know if more information is required for Wix payment verification status for my business account.": {
+    "factuality": 0.5,
+    "reason": "The answer covers the main document uploads and the seven-business-day escalation, but omits several checklist requirements: a physical address rather than a PO box, a DBA matching customer statements, and the business type and description. It also does not explicitly tell the customer to check bank account numbers or match shareholder details to the business bank account."
+   },
+   "How can I restore some deleted products?": {
+    "factuality": 1.0,
+    "reason": "The answer correctly states that deleted products cannot be restored and that hiding products is an alternative for temporarily removing them from the store."
+   },
+   "Hoe can I restore the selection of projects for my Wix collection?": {
+    "factuality": 0.0,
+    "reason": "The answer gives instructions for manually editing a Portfolio collection instead of restoring it from a CMS backup. It omits the entire restore workflow and incorrectly says recovery isn't explained."
+   },
+   "How can I set up an automation for a clients birthday to send an email offering a free class?": {
+    "factuality": 0.5,
+    "reason": "The answer correctly identifies the birthday segment and the trigger that fires when a contact enters it. However, it omits the steps for creating the segment, configuring the email and trigger frequency, and activating the automation, even though the reference provides them."
+   },
+   "I need to switch my business type from sole prop to LLC in order to use an EIN.": {
+    "factuality": 1.0,
+    "reason": "The answer correctly explains that the customer cannot switch account types in Wix Payments, but Customer Care can make the switch. It also tells the customer to gather the required business verification documents before contacting Customer Care."
+   },
+   "I need to temporarily remove the quick action button from the mobile view as I have not set it up yet.": {
+    "factuality": 1.0,
+    "reason": "The answer gives the correct removal steps and explains that any saved action details must be entered again if the bar is re-added. Nothing contradicts the reference."
+   },
+   "I need to track the status of chargeback #1124381935-1.": {
+    "factuality": 1.0,
+    "reason": "The answer directs the customer to the relevant payment in the Wix Payments dashboard and correctly lists all possible statuses from the reference."
+   },
+   "I need to update the og:image for my entire site to ensure the correct image appears when the link is posted on social media. I also want to know if this will affect the image when the link is posted in an email or on Instagram.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the full update and publishing procedure, but it doesn’t specify that the settings are in the Wix Editor or explicitly confirm that the new image will appear in previews on supported networks such as Facebook and Twitter."
+   },
+   "I received a manual payment from the pay button and I am unable to see the payment history.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the key step: mark the manual payment as Paid so it appears in the Payments list. It omits where to find All Payments in the Wix dashboard and does not mention that manual payments cannot be refunded, deleted, or have their status changed from the Payments tab."
+   },
+   "How can I add a personalized name to my automated emails? I was advised to use dynamic values for this.": {
+    "factuality": 0.5,
+    "reason": "The answer explains how to personalize an email in an existing Wix automation, including selecting a dynamic value, entering fallback text, and saving or publishing. It omits the separate steps for Wix Bookings, Email Marketing, and Wix Hotels by HotelRunner, as well as how to start a new automation and select its trigger."
+   },
+   "How can I add delivery information to my product page?": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains how to display a shipping message and link it to a pop-up, but it omits the main method: adding and saving an Info Section on the product itself. Its claim that the articles do not explain how to add delivery information to a product page contradicts the reference."
+   },
+   "I want to change the header background to black when scrolling in Wix Editor.": {
+    "factuality": 0.5,
+    "reason": "The answer includes every step in the reference but presents them as Studio Editor instructions and says they may not apply to the Wix Editor the customer asked about. That leaves the customer unsure whether to follow the correct steps."
+   },
+   "I want to create a custom sign-up form that links to the members area on my site.": {
+    "factuality": 0.5,
+    "reason": "The answer covers the Members Area prerequisite and the basic Wix Editor steps for adding a custom signup form. It omits the distinct Studio Editor path, how to add custom member fields, and the final steps to verify the Members Area connection and publish the site."
+   },
+   "I want to customize a booking form.": {
+    "factuality": 0.5,
+    "reason": "The answer gives the main editor and per-service workflows, but it names the settings tabs without explaining key options such as the video conferencing badge and default payment method. It also omits the Form → Booking Form shortcut for editing fields and the step to title a service-specific form."
+   },
+   "I want to delete other payment methods and keep Square as my only payment processor.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the correct dashboard location and the basic process for removing each non-Square provider, but it misnames the controls: Wix uses “Manage” and “Disconnect,” not “Manage Account” and “Disconnect Account.”"
+   },
+   "I want to enable customers to personalize shirts on my website by adding their name. I need guidance on adding a custom text field to the product page for this purpose.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all essential setup steps, the two-field limit, and where to find customers’ entries after purchase. It does not contradict the reference."
+   },
+   "I want to know how to add a subscribe form to my site.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains how to add a subscribe form in Wix Editor and Wix ADI, but it omits the Editor X and HubSpot methods and does not mention customizing the form’s settings or design."
+   },
+   "I want to know how to add or mark a certain item as low in stock in my Wix shoe store.": {
+    "factuality": 1.0,
+    "reason": "The answer includes the automatic trigger when inventory drops below 10 and the exact steps to enable the Low stock message in the Product Page settings. Nothing contradicts the reference."
+   },
+   "I want to know how to do tests with orders in Wix Stores.": {
+    "factuality": 0.75,
+    "reason": "The answer covers the test setup and checkout process but omits the separate step of logging in to your Wix account if you aren’t already signed in."
+   },
+   "I want to know more about the \"Right Click Protect App\" to prevent visitors from copying my website content.": {
+    "factuality": 0.75,
+    "reason": "The answer explains how to install the app, customize its message, and understand its Ctrl+C and Print Screen limitations. It does not explicitly say that the app helps prevent visitors from downloading images or copying text through the right-click menu."
+   },
+   "I want to know where to find Marketing Integrations in my sites dashboard to connect tools like Google Tag Manager and Google Analytics.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the correct dashboard location and explains how to find and connect both tools. It omits the reference’s direct link to Marketing Integrations, which would make the page easier to find."
+   },
+   "I need help processing a refund for a recurring payment made by one of my customers through Wix Payments.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the complete desktop refund procedure, supports partial refunds, and states the correct processing timeframe. It omits the option to issue the refund through the Wix Owner mobile app."
+   },
+   "I want to switch my current domain on premium to a new domain because my other business is closing down and theres no revenue. I have purchased the new domain but havent added it to my Wix account yet. I need to know if my current subscription can be easily changed to the new domain once I set it up on Wix.": {
+    "factuality": 0.5,
+    "reason": "The answer explains how to connect the new domain to the existing Premium site and replace the current primary domain. However, it omits pointing as an alternative connection method and does not give the separate steps for reassigning the Premium plan to a different site through Premium Subscriptions."
+   },
+   "I want to take the home page of my copy site and make it the home page on my current site.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all the essential Wix Editor steps: copy the page, paste it into the current site with the optional theme setting, and set it as the homepage."
+   },
+   "I want to transfer my domain to another host.": {
+    "factuality": 0.5,
+    "reason": "The answer gives the standard EPP transfer steps but omits the separate IPS-tag process for .co.uk domains and presents that process’s seven-day timeline as general. It also omits that the new provider manages contact information, DNS, and renewals, and misleadingly states that the Wix site and business email will necessarily stop working."
+   },
+   "I want to unfreeze the header on my Wix site.": {
+    "factuality": 1.0,
+    "reason": "The answer includes the correct steps: select the header, click Settings, and choose a non-freezing scroll option. It lists all three options from the reference."
+   },
+   "I want to update the picture that appears when I share my website link with someone using my editor.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains how to update and publish the share image for an individual page, but it omits the site-wide option in Website settings under General social image. Telling the customer to repeat the process for every page overlooks that default setting."
+   },
+   "I would like to change my billing cycle from 2 years to monthly payments.": {
+    "factuality": 0.75,
+    "reason": "The answer gives all the required steps and correctly explains when the change takes effect. However, it casts unsupported doubt on whether the customer can switch directly from a two-year plan to monthly, which the reference treats as supported."
+   },
+   "I would like to download the reports of my website visits from December 15 to January 15.": {
+    "factuality": 1.0,
+    "reason": "The answer includes every essential download step and all three file formats from the reference. It also explains how to select the requested date range without contradicting the reference."
+   },
+   "I would like to know how many options Wix offers per product.": {
+    "factuality": 1.0,
+    "reason": "The answer correctly includes all three limits: 6 options per product, 100 choices per option, and 1,000 total variants per product."
+   },
+   "I would like to know how many sites I can have.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly says there is no overall limit on Wix sites, but it omits the separate limit on free sites. It also doesn’t explain that if you reach that limit, you can move old sites to trash or upgrade sites to Premium."
+   },
+   "I would like to know how to set up a policy agreement checkbox during checkout in Wix Stores.": {
+    "factuality": 1.0,
+    "reason": "The answer includes the essential steps: open Checkout Settings, find Policies, select the policies to create, and enter their text. It also explains how to enable the agreement checkbox so customers can accept the policies before checking out."
+   },
+   "I would like to unpublish my site.": {
+    "factuality": 0.75,
+    "reason": "The Wix Editor steps are complete and correct, so the customer can unpublish the site. However, the answer omits the direct Site Manager link and labels that route as ADI-only, a restriction not present in the reference."
+   },
+   "I would like to view my invoices.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains how to find Wix Stores invoices, use the Wix app, and view Wix service invoices in Billing History. It omits the separate Hopp Pro invoice path and does not explicitly confirm that Shutterstock and Google Ads invoices are also in Billing History."
+   },
+   "I'm attempting to redesign the product page of my Wix Store. I need guidance on customizing the layout, image display & button text.": {
+    "factuality": 0.75,
+    "reason": "The answer covers the layout, image display, and button-text settings. It notes that image zoom is available for some layouts and can be previewed on the live site, but does not explicitly tell the customer to turn on the Zoom on image toggle."
+   },
+   "How can I customize my wishlist page?": {
+    "factuality": 0.5,
+    "reason": "The Wix Editor steps are correct, but the Studio Editor instructions incorrectly direct customers to select My Wishlist under Members Area instead of opening the Member Page. They also omit how to reach My Wishlist through the Member Menu if it isn’t already displayed."
+   },
+   "I'm interested in customizing the layout of my products in a grid gallery": {
+    "factuality": 0.75,
+    "reason": "The answer gives the correct steps and covers the main layout controls. It omits that the product-option toggles can show only color options or limit them, and it does not explicitly explain that Fixed keeps the grid unchanged across screen sizes or that Responsive is recommended for a stretched gallery."
+   },
+   "I'm a sole trader in the UK. What account type is best for me?": {
+    "factuality": 1.0,
+    "reason": "The answer includes both required items for a Wix Payments sole proprietor account: a UTR and a business bank account. It also correctly explains that an Individual account is an option if the customer has no UTR or only a personal bank account."
+   },
+   "Im encountering an error with Wix Payments regarding region or currency.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains how to change the site currency and recommends confirming currency support with the provider. It omits the supported Wix Payments country–currency pairs and the steps for checking the business location or switching providers."
+   },
+   "Im encountering an issue with my payment settings on my unpublished website. The error message says that payouts are on hold.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains why payouts are held, where to find the reason, and when the funds will be paid out. It omits two key troubleshooting checks—matching the bank account holder’s name to the Wix Payments account owner and confirming the bank can receive EFT or ACH transfers—and says to click Resubmit instead of Save."
+   },
+   "Im experiencing an issue with my website automation. Despite receiving form submissions, the trigger for my automation is not working. The automation is set to trigger immediately after the form submission.": {
+    "factuality": 0.5,
+    "reason": "The answer covers checking automation statistics, verifying the trigger and selected form, and reviewing the once-per-contact limit. It omits important email troubleshooting: confirming the field type and its mapping to Email or Email (Main), and checking whether multiple addresses or logged-in tests affect delivery."
+   },
+   "Im experiencing trouble with the website editor. Theres a stray logo on the published version that doesnt show up in the editor, making it impossible to correct.": {
+    "factuality": 0.0,
+    "reason": "The answer omits both ways to locate the stray logo: selecting it in the Layers panel or cycling through elements with Ctrl (Cmd on Mac) + Shift + M. Instead, it recommends restoring an older version without evidence that version history is the problem, which could undo unrelated edits."
+   },
+   "Im having trouble applying a 50% off coupon in Wix Stores. Its not applying the discount, and I need assistance with this issue.": {
+    "factuality": 0.75,
+    "reason": "The answer covers all five troubleshooting checks in the reference, but it does not explicitly mention that a coupon can fail because the customer has already used a one-use-per-person coupon, even if the total usage limit has not been reached."
+   },
+   "Im having trouble figuring out which PayPal account is connected to my site and where a payment went after connecting a second account.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all the steps in the reference for identifying the connected PayPal account. The reference does not explain where an earlier payment went, and the additional guidance does not contradict it."
+   },
+   "Im having trouble finding the address section in the rooms of Wix Hotels. Can you help me with this?": {
+    "factuality": 0.75,
+    "reason": "The answer includes all the steps for finding the Address section and saving the room’s address. However, it adds an unsupported setup requirement that could lead the customer to skip entering the address when creating their first room."
+   },
+   "Im having trouble finding the arrows and the \"Change Slide Background\" option in a full-width slideshow on Wix.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all the required steps for finding the editor arrows, changing a slide’s background, and enabling visitor-facing navigation arrows through Layout. Nothing contradicts the reference."
+   },
+   "Im having trouble finding the payments section in my Wix dashboard to refund a recurring payment made through Wix Payments.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the correct refund steps, including clicking Refund again to confirm. It omits the direct link to the Payments section, which would help the customer who is having trouble finding it."
+   },
+   "Im having trouble resizing the gallery widget in the desktop editor.": {
+    "factuality": 0.5,
+    "reason": "The answer explains how to resize the gallery with its edge handles and how to restore them if full-width mode is on. It omits the second resizing option—turning full-width mode on—and the optional Margins slider."
+   },
+   "Im having trouble updating the terms & conditions checkbox at checkout in Wix Stores. I confirmed that I have a \"Products\" section in my sites dashboard.": {
+    "factuality": 0.5,
+    "reason": "The answer explains how to edit the policy text and require agreement, but skips the “Customize your checkout” step needed to reach Policies. It also omits that the selected policy appears in the checkout footer once text is entered."
+   },
+   "Im having trouble with a popup that says \"You cant order this plan at the moment\" on my Wix site. When I cancel the popup, I can see the plan with a \"buy\" button. I would like instructions on how to enable guest checkout for my pricing plans.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all three essential steps: open Pricing Plans Settings in the dashboard, select the Checkout tab, and enable the Guest Checkout toggle. The extra notes do not prevent the customer from following those steps."
+   },
+   "Im having trouble with my site not being indexed by Google. Ive checked that my site is published and not password protected, but its still not being indexed.": {
+    "factuality": 0.5,
+    "reason": "The answer gives the correct Wix indexing setting and mentions sitemap submission, but it omits the recommended inspection tools and the steps for removing a 301 redirect that prevents a page from appearing. It also incorrectly treats an empty `site:` search as proof that the site is not indexed."
+   },
+   "Im having trouble with the verification process for my Wix Payments account. Specifically, my documents arent being accepted.": {
+    "factuality": 0.25,
+    "reason": "The answer correctly notes that the photo ID should be in color, that names and birth dates must match, and that proof of address must be recent. But it omits most of the requirements that would help the customer fix a rejected upload, incorrectly treats a bank statement as mandatory, and says rejection reasons aren’t covered even though the reference lists them."
+   },
+   "What are the collection limits in Wix Store?": {
+    "factuality": 0.75,
+    "reason": "The answer correctly lists all four Wix Stores limits. It omits the minor detail that products can be added from the Stores Dashboard either manually or by CSV import."
+   },
+   "How do the payment processing fees for credit card, PayPal, and Apple Pay work in Canada?": {
+    "factuality": 0.5,
+    "reason": "The answer gives the reference’s 2.9% + 0.30 CAD rate for credit/debit cards and Apple Pay, but adds an American Express exception not stated in the reference. It omits that PayPal fees vary by location and that Canadian customers should contact PayPal for their rate."
+   },
+   "What is the pricing for email marketing on Wix?": {
+    "factuality": 0.75,
+    "reason": "The answer correctly states that Wix offers 200 emails per month for free and directs customers to the Email Marketing dashboard for paid plans. It omits the specific step for comparing prices: select “Upgrade” under “Monthly Balance.”"
+   },
+   "Im inquiring about the duration for Wix payment verification for my account.": {
+    "factuality": 1.0,
+    "reason": "The answer gives the full timeline of up to 7 business days after submission and correctly advises contacting Wix Customer Care if that time has passed and the submitted information is correct and matches the bank account details."
+   },
+   "Im interested in finding a Wix Partner to help redesign and update my existing website.": {
+    "factuality": 0.75,
+    "reason": "The answer gives both main ways to find a Wix Partner: submit a project request for a match or search the Wix Marketplace directly. It omits the Marketplace filters for service, price, location, and language, as well as the links to Wix’s step-by-step guidance."
+   },
+   "Im looking to create an automation for a standard Wix form.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the main steps needed to create and activate a Wix Forms automation. It omits the trigger timing, the three frequency choices, and optional follow-up actions, and mentions Any or Specific forms only for the submission trigger."
+   },
+   "I would like to know how to customize the content in automated emails for Wix Bookings (confirmation, cancellation and reminders for users)": {
+    "factuality": 0.75,
+    "reason": "The answer gives the correct navigation and explains how to edit or add elements in all three email templates. It mentions Save only in the context of adding dynamic values, rather than clearly telling the customer to save any template changes."
+   },
+   "I would like to know how to customize the text in automated emails for Wix Bookings (confirmation, cancellation and reminders for users)": {
+    "factuality": 0.75,
+    "reason": "The answer gives the correct path to edit and save the automated emails, including how to adjust reminder timing. It leaves out the reference’s editor details: where to enter the text, how to format selected text, and how to use the Content and Design tabs."
+   },
+   "Im looking to set up an option for free shipping when the customer buys more.": {
+    "factuality": 0.75,
+    "reason": "The answer correctly explains how to set up free shipping above a specified subtotal using a shipping rule. It omits the alternative of creating a subtotal-based free shipping coupon in the Wix dashboard’s Coupons section."
+   },
+   "Im not seeing a payment reflected in my Chase account from a payout through Wix. The payout status is fine, and it has been 4 days since it was sent.": {
+    "factuality": 1.0,
+    "reason": "The answer gives the 3–5 business day window after processing and includes all the factors that can affect arrival. It correctly explains that four calendar days may still be within the expected window."
+   },
+   "Im troubleshooting why my automated email isnt being sent after a form submission. Ive confirmed that Ive checked the automation statistics.": {
+    "factuality": 0.5,
+    "reason": "The answer covers most delivery and form-field checks, but it omits an important configuration step: verify that the trigger app is Wix Forms, not Site Members or another app. It also adds an unsupported claim that testing while logged in merges test emails under one contact."
+   },
+   "Im trying to add a hamburger menu to my desktop site in the Wix Editor, but its not listed.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all four steps for adding a hamburger menu in the desktop Wix Editor. The additional comments do not contradict the reference or interfere with the instructions."
+   },
+   "Im trying to connect my domain to the correct website on Wix. The domain is already added to my Wix account but for some reason, its attached to another website.": {
+    "factuality": 0.75,
+    "reason": "The answer gives all the steps needed to reassign the domain and names both options if the destination site already has a domain. It omits the minor clarification that replacing the primary domain disconnects the one currently connected."
+   },
+   "Im trying to set up events with my Meta Pixel for Wix Bookings. I need guidance on how to track events related to service views and bookings.": {
+    "factuality": 0.75,
+    "reason": "The answer correctly lists all five automatic booking events and their triggers and explains where to view them. It identifies the right Wix integration but omits the Facebook sign-in and permissions steps, and it adds prerequisites that the reference does not establish."
+   },
+   "Im unable to access the Google Maps element in the footer of my Wix site. Im having trouble removing it, and I dont know where the overlapping items feature is located.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the Layers steps to select and delete the map, explains where to find Overlapping Items, and covers unfreezing the footer. It omits the Ctrl/Cmd + Shift + M shortcut for cycling through elements when the map is outside the editor gridlines."
+   },
+   "I'd like to know how to customize the cart page on the mobile version of my site.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all four steps and correctly identifies both checkout button placement options. The additional information does not contradict the reference or prevent the customer from following the steps."
+   },
+   "My automated emails triggered by form submissions are not sending.": {
+    "factuality": 0.5,
+    "reason": "The answer covers many core checks but omits verifying that the trigger app is Wix Forms and that the recipient is subscribed to the mailing list. It also leaves out the exact allowlist addresses and limits Contact List syncing to old forms, a distinction the reference does not make."
+   },
+   "My banking information for payouts hasnt been updated for a couple of weeks. I need help with identifying if theres an issue with the verification process for my individual account or if the details were not updated correctly.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly covers checking bank and identity details and contacting Wix Customer Care after 7 business days. However, it omits that verification starts after the first successful payment, that Wix reviews the site for compliance, and that individual accounts require a physical address with recent proof, a business description, a color photo ID, and a bank statement."
+   },
+   "My business email in GMAIL suite is suspended and I dont know why or how to reactivate it. It says \"suspended by reseller.\"": {
+    "factuality": 0.75,
+    "reason": "The answer correctly explains the two likely causes and gives the steps to renew the subscription or update payment details. It omits the direct Wix links to the Business Email and Payment Methods pages, but the named pages are enough to follow the instructions."
+   },
+   "My customers are unable to complete orders with the message \"Sorry, we are not accepting orders.\" I am using cash on delivery as the payment method and do not have a premium plan. If I want to receive manual payments, do I have to buy a plan?": {
+    "factuality": 0.5,
+    "reason": "The answer correctly says an upgrade to a payment-enabled plan is required, but it omits Studio plans and narrows the Premium option unnecessarily. It also incorrectly says cash on delivery is unavailable, when it can be configured as a manual payment method."
+   },
+   "My emails sent through Wix Email Marketing are being marked as spam or not received by clients, leading to delivery issues.": {
+    "factuality": 0.5,
+    "reason": "The answer covers permission-based sending, regular scheduling, list cleanup, and avoiding spammy wording. It omits several Gmail spam-filter factors, guidance to remove contacts inactive for over six months and use campaign statistics to identify bounces or unopened emails, and sender reputation monitoring."
+   },
+   "My old website pages are still showing on Google despite updating the SEO. I have already tried removing the old URLs and submitting the updated sitemap to Google, but the issue persists.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly notes that removal takes time and mentions Search Console verification and requesting indexing, but clearing cached content does not remove a URL from search results. It also omits 301 redirects and checking that replacement pages are not marked noindex."
+   },
+   "My Premium plan auto-renewed, and Im seeking a refund. The renewal occurred within the last 14 days, so I may be eligible for a refund.": {
+    "factuality": 1.0,
+    "reason": "The answer correctly explains that the 14-day refund policy applies only to new Premium or Studio plans, not renewals, and that Wix will review the request if the customer contacts support."
+   },
+   "My site is unable to provide a secure connection.": {
+    "factuality": 0.5,
+    "reason": "The answer covers all four troubleshooting steps and the older-device caveat, but omits the exact Wix name servers (ns2.wixdns.net and ns3.wixdns.net) and their IP addresses if required. A customer using the name-server connection method cannot fully verify their settings from the answer alone."
+   },
+   "My website does not appear in search engine results. I need help with indexing and optimizing my site's SEO to ensure it gets listed.": {
+    "factuality": 0.5,
+    "reason": "The answer covers the indexing check, the Wix indexing toggle, and the SEO Setup Checklist, but omits troubleshooting 301 redirects and explaining automatic or manual sitemap submission. It also leaves out the reference’s ranking advice on content optimization and structured data, while suggesting a word-count target the reference does not support."
+   },
+   "My website stopped working, and I received a DNS_PROBE_FINISHED_NXDOMAIN error. I havent made any changes to the domain, and its connected to Wix. I also encountered an error with ID 7809 and the opcode QUERY.": {
+    "factuality": 0.5,
+    "reason": "The answer covers domain expiration, Wix site assignment, and DNS propagation, but it doesn’t tell the customer to verify that the A and CNAME records match Wix’s requirements. It also omits clearing the browser cache and flushing the local DNS cache."
+   },
+   "My Wix Payments account verification documents have been denied, specifically the company details.": {
+    "factuality": 0.75,
+    "reason": "The answer covers the document and file requirements and explains what to submit after a legal name change. It mentions Customer Care but presents contacting them as optional rather than as part of the name-change process."
+   },
+   "Potential clients are unable to book a tour on my website due to the current plan limitations. I received an email stating that I need to upgrade to a Wix Business & eCommerce Premium Plan to enable bookings.": {
+    "factuality": 0.5,
+    "reason": "The answer explains how to upgrade and enable bookings, but it contradicts the reference by saying Core qualifies instead of clearly stating that Business Premium or higher is required. It also omits checking the current subscription in the Premium Plans section before upgrading."
+   },
+   "The picture on my mobile site is dark. Its a standalone image that was carried over from my desktop site. I need guidance on adjusting the image settings for my mobile site.": {
+    "factuality": 0.5,
+    "reason": "The answer explains how to open Settings and lists the core tap behaviors, but it omits the Keep Proportions and Auto-fill resizing options. It also leaves out the steps for adding a lighter mobile-only image, the reference’s practical solution for the dark picture."
+   },
+   "The user is inquiring about connecting Google Analytics 4 with their Wix site.": {
+    "factuality": 0.5,
+    "reason": "The answer covers the GA4 stream settings and measurement ID, but gives Wix’s first-time connection steps rather than the steps for updating an existing Universal Analytics integration: View → Show More → Edit. It also omits the reference’s GA4 Setup Assistant workflow for creating the new property."
+   },
+   "The user is inquiring about how the billing works with Google Ads.": {
+    "factuality": 0.5,
+    "reason": "The answer covers the shared monthly billing, the 15% Wix fee, one-time credit purchases, and where to manage billing. It omits that pausing the last active campaign disables auto-renewal and that top-ups don’t change the subscription, while its claim that daily spend is paid up front rather than per click blurs the distinction between buying credits and spending them on clicks."
+   },
+   "I would like to know how to sell products on my site": {
+    "factuality": 0.5,
+    "reason": "The answer identifies Wix Stores and the need for a plan that accepts payments, but it doesn’t explain how to install Wix Stores from either the dashboard or the Editor. It also omits the required Editor step after adding the app from the dashboard."
+   },
+   "User is inquiring about adding more menu titles to show in the header on their website.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the Studio Editor steps for adding a Submenu title, but it omits that the title creates a dropdown and that you can drag and drop menu items into it."
+   },
+   "User is requesting assistance with adjusting the menu layout on the mobile site.": {
+    "factuality": 1.0,
+    "reason": "The answer gives the correct steps to open the mobile menu’s Layout panel and lists all the text and submenu-arrow alignment options. The extra resizing and container instructions do not contradict the reference."
+   },
+   "I am experiencing issues with fonts not displaying correctly on the mobile version of my website. The fonts I am using are default fonts provided by Wix.": {
+    "factuality": 0.75,
+    "reason": "The answer covers rendering differences, checking iOS font support, switching to a similar default font, and contacting Wix if a supported default font still fails. It omits the reference’s advice to contact Wix for other text issues as well."
+   },
+   "Can I get information about the 2-step methods verification on Wix?": {
+    "factuality": 0.75,
+    "reason": "The answer covers the setup steps, prompt order, and lack of backup codes. However, it incorrectly lists phone calls as a supported verification method; the reference lists SMS only."
+   },
+   "I need help adding new bank details to Wix Payments.": {
+    "factuality": 0.5,
+    "reason": "The answer gives the correct dashboard path, account-holder name requirement, and verification timeline, but omits the required Save step before Resubmit. It also presents specific bank documents as necessary, while the reference only offers upload guidance as a tip."
+   },
+   "I am not satisfied with the product and would like to request a refund for my Google Ads campaign.": {
+    "factuality": 1.0,
+    "reason": "The answer correctly states that Google Ads with Wix payments are non-refundable and explains that the customer can pause and later resume the campaign using any remaining ad credits. It omits the direct policy link, but that does not prevent the customer from acting on the answer."
+   },
+   "I am trying to cancel my Premium subscription within the 14-day period, but I cant find the cancel feature.": {
+    "factuality": 0.5,
+    "reason": "The answer gives the correct cancellation steps and refund timing, but it omits what to do if the cancel option is missing: verify the account and permissions, then contact Wix Support if the issue persists."
+   },
+   "I need help enabling customers to purchase multiple quantities of the same product at a discounted rate. For example, \"Buy 3 hats, get 20% off\".": {
+    "factuality": 0.75,
+    "reason": "The answer gives the steps needed to set up an automatic 20% discount when customers buy at least three of the selected product. It omits the option to set start and end dates or leave the discount open-ended, and does not mention that customers see the discount name at checkout."
+   },
+   "I need help with our Google Ads campaign. I cant see our paid ad in the campaign list and Im wondering if it will appear after its been reviewed. Also, I want to know if the payment for our campaign will be automatically deducted from our credit card or if we need to top up the credit.": {
+    "factuality": 0.75,
+    "reason": "The answer explains that the campaign should appear as “In Review” before approval and that monthly billing adds ad credit automatically, with optional one-time top-ups. It implies automatic payment through auto-renewal but does not explicitly confirm that the subscription charge is deducted from the customer’s credit card."
+   },
+   "How can I rename web links?": {
+    "factuality": 0.25,
+    "reason": "The answer explains how to rename a menu label, not how to change a page’s URL. It shares the initial Wix Editor navigation but omits the essential steps: open SEO Basics, edit the URL slug, and press Enter."
+   },
+   "I tried updating the picture that shows up when sharing my website link, but it didnt work.": {
+    "factuality": 0.5,
+    "reason": "The answer gives the correct steps for updating and publishing an individual page’s share image. It mentions the General social image setting only for forum pages and omits the full site-wide process of uploading, saving, and publishing the new image."
+   },
+   "I want to know how to go back to the history of my Wix site.": {
+    "factuality": 0.75,
+    "reason": "The answer gives all three routes to Site History and identifies the Arrow icon for opening a revision. It omits that the history shows who made each change and when, but the customer can still access and view past versions."
+   },
+   "I need to know how to clear my browser cache.": {
+    "factuality": 1.0,
+    "reason": "The answer includes the setup, cache-clearing steps for all four browsers, and the instruction to restart the browser. The general shortcut is unnecessary for Safari, but the Safari-specific steps are correct and complete."
+   },
+   "Im having an issue with changing the name of a menu item on my site using the Wix Editor.": {
+    "factuality": 1.0,
+    "reason": "The answer includes every step in the reference for renaming an item in an advanced menu. The additional instructions for the Menus & Pages panel do not contradict that procedure."
+   },
+   "Im having trouble removing a lightbox I added for subscriptions in the Wix Editor.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all three required Wix Editor steps: select the lightbox in the Pages & Menu panel, open More Actions, and click Delete. The separately labeled Studio Editor instructions do not contradict the reference."
+   },
+   "I accidentally erased something in the Wix Editor and I need to add it back on.": {
+    "factuality": 0.75,
+    "reason": "The answer correctly explains how to use Undo and why it only works in the current session. It identifies Site History as the fallback but omits how to restore a version: click the arrow next to it, review the revision, and click Restore."
+   },
+   "Im trying to connect my business Instagram account to my Wix site.": {
+    "factuality": 0.75,
+    "reason": "The answer includes the prerequisites and all the steps needed to connect a business account to the Wix Instagram Feed. It omits that creator accounts can use the same steps and that these instructions apply when no account is already connected to the feed."
+   },
+   "I want to update the Wix Editor to the new Wix Studio Editor.": {
+    "factuality": 1.0,
+    "reason": "The answer correctly explains that a site created in Wix Editor cannot be migrated to Studio Editor and must be rebuilt there to use Studio’s features."
+   },
+   "I want to know if theres a way to hide a page on my website but still send a link for people to access it.": {
+    "factuality": 0.75,
+    "reason": "The answer correctly explains how to hide the page from the menu and share its direct link. It notes that hiding the page does not prevent indexing, but omits the Wix steps to open SEO Basics and turn off the indexing toggle."
+   },
+   "I want to make a duplicate version in the dashboard of my site for testing and trying new things.": {
+    "factuality": 1.0,
+    "reason": "The answer includes every step needed to duplicate the site from the dashboard, in the correct order. The additional notes do not contradict the reference or interfere with the instructions."
+   },
+   "I need to block access to my website from countries other than the UK. Can you provide information on how to achieve this?": {
+    "factuality": 0.75,
+    "reason": "The answer identifies the correct Wix App Market app and explains that it can block visitors from multiple countries. It omits the separate note that Wix restricts registration and use of its services in certain countries."
+   },
+   "I need help setting up an email for website messages to go to instead of mine.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all essential steps for inviting the alternate email, accepting the invitation, and enabling notifications for it. It also explains how to stop notifications from going to the original email."
+   },
+   "I need help with switching my websites template to a new design.": {
+    "factuality": 1.0,
+    "reason": "The answer explains that an existing site's template cannot be switched and gives the full alternative: create a new site, bring over elements, pages, and media, and transfer the plan and domain. It does not explicitly mention that there is no limit on the number of sites, but that does not affect the customer's ability to switch designs."
+   },
+   "I need help putting an anchor on a page using the Wix Editor.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the correct menu and explains how to add or drag the anchor, but it calls the subsection “In-Page Navigation” instead of “Anchors.” The customer can still find the Anchor item under Menu & Anchor."
+   },
+   "I accidentally deleted a photo from the Wix Editor and lost all my work. Im still in the editor and dont know how to undo the deletion.": {
+    "factuality": 1.0,
+    "reason": "The answer gives both ways to undo the deletion: click the Undo icon at the top of the Wix Editor or press Ctrl + Z. The additional recovery options do not contradict the reference or interfere with the immediate fix."
+   },
+   "I created a website using the Wix Editor, but it’s not responsive.": {
+    "factuality": 0.75,
+    "reason": "The answer covers the main Wix Editor guidance: use full-width elements, keep non-stretchable elements within the vertical grid lines, and be careful when layering them over responsive elements. It mentions Studio’s responsive tools but omits the reference’s explicit recommendation that agencies and enterprises use Wix Studio to build responsive sites."
+   },
+   "I'm trying to copy a gallery page with pictures from one Wix site to another using the Wix Editor. The paste option appears, but the images do not transfer, and I do not get an option to upload the images.": {
+    "factuality": 1.0,
+    "reason": "The answer gives the key fact that Wix Pro Gallery cannot be copied between sites and distinguishes it from a standard gallery that supports media uploads when pasted. The other non-copyable elements listed in the reference are not needed to answer this gallery question."
+   },
+   "Im having trouble connecting my Instagram business account to my Wix site. The instructions are saying to clear cookies if there are issues.": {
+    "factuality": 0.75,
+    "reason": "The answer correctly suggests clearing Wix cookies before connecting, but it does not explicitly say this may be needed if an Instagram account was previously connected. Its Instagram Feed instructions address a different feature from Wix Inbox and could send the customer to the wrong place."
+   },
+   "I'm experiencing slow performance and unresponsive pages in the Wix Editor. How do I open my browser in incognito mode to troubleshoot this issue?": {
+    "factuality": 1.0,
+    "reason": "The answer gives the correct private-browsing shortcuts for all four browsers, including the Mac variants where applicable, and explains how to use the private window to troubleshoot the Wix Editor. The extra advice does not contradict the reference or prevent the customer from following the steps."
+   },
+   "Im experiencing a 404 error when trying to access my store page. It occurs on multiple platforms and with other users.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains the 404 and advises verifying the URL, navigating from the homepage, and contacting support if the problem persists. It omits the reload step, the supported-browser check, and the dedicated troubleshooting guidance for dynamic pages."
+   },
+   "I want to know how to transfer the edited page from the copy version to my original site without overwriting the original page.": {
+    "factuality": 0.5,
+    "reason": "The answer gives the correct steps and theme options for adding the edited page as a new page, but its final sentence casts doubt on whether the original page stays unchanged. It also omits that only regular pages can be copied, not app pages, lightboxes, or other excluded page types."
+   },
+   "Im experiencing an issue with my image on the website. When I try to resize it, the image gets cut off and then multiplies.": {
+    "factuality": 0.75,
+    "reason": "The answer includes three of the four troubleshooting steps: checking file requirements, testing on another device, and searching for help in the editor. It omits the Wix Technical Assistant tutorial and the direct link to the supported file types and sizes."
+   },
+   "Im encountering an Error 403 \"We Looked Everywhere For This Page\" while trying to modify my website.": {
+    "factuality": 0.5,
+    "reason": "The answer includes the URL, cache, cookies, and support steps, but omits the main fix: open the relevant CMS collection and update its access settings under More Actions → Permissions & privacy. Suggesting the message is a 404 also distracts from the collection permissions issue."
+   },
+   "Im having trouble adding a page to the horizontal menu on my website.": {
+    "factuality": 0.25,
+    "reason": "The answer explains how to add an existing page to a menu, but it does not explain how to create a new page in the Wix Editor. It omits the reference’s workflow: open Pages & Menu, click Add Page, choose a template, name the page, and click Done."
+   },
+   "I want to change the preview picture that shows when using my URL.": {
+    "factuality": 0.5,
+    "reason": "The answer gives the correct steps for changing an individual page’s social share image, but presents them as Facebook-specific. It omits the dashboard steps for changing the site-wide preview image, which is the primary solution."
+   },
+   "I want to use pre-set Wix website designs.": {
+    "factuality": 0.5,
+    "reason": "The answer identifies Wix’s pre-designed templates and their categories, but it omits the direct Templates page link and the key step of hovering over a chosen template and clicking Edit to open it in the Editor. It also does not mention signing in or selecting a subcategory."
+   },
+   "Im having trouble adjusting the page height in the Wix Editor for a page without a footer. The section will not moving as expected.": {
+    "factuality": 1.0,
+    "reason": "The answer explains how to drag the Adjust Page Height handle and how to use the Layers panel to find an element that must be moved or deleted before the page can shrink."
+   },
+   "Im having trouble adding content to a repeater in the Wix Editor. I need assistance with this issue.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains how to drag an element onto the repeater and that it appears in every item. It omits the Add Elements step and, more importantly, does not explain that each item's content can be customized individually while layout changes apply to all items."
+   },
+   "My website displays correctly on PC and smartphone, but not on a tablet. The words on the page are off the screen.": {
+    "factuality": 1.0,
+    "reason": "The answer explains why content is cut off on tablets and gives both fixes from the reference: keep content within the Editor’s vertical gridlines or use responsive columns. The additional advice does not contradict the reference or prevent the customer from solving the problem."
+   },
+   "I am struggling with adjusting section heights in the Wix Editor. I need assistance with this issue.": {
+    "factuality": 1.0,
+    "reason": "The answer includes both required steps: select the section and drag the height handle at the bottom to make it taller or shorter. Nothing in the answer contradicts the reference."
+   },
+   "How can I use the Toolbar and Layers Panel in the Wix Editor to adjust the positioning of my images?": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains how to set X and Y coordinates and move an image one layer forward or backward. It omits how to find the image under Header, Page, or Footer, bring it straight to the front or back, and reorder layers by dragging them in the panel."
+   },
+   "I want to undo the latest change in my site design.": {
+    "factuality": 1.0,
+    "reason": "The answer gives both methods from the reference: clicking the Undo icon at the top of the Editor or pressing Ctrl + Z. The extra information does not contradict those instructions or prevent the customer from following them."
+   },
+   "I want to unpublish my site on Wix using the Wix Editor.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all five steps in the correct order, including both the dashboard action and the final pop-up confirmation. The additional notes do not contradict the reference or interfere with the instructions."
+   },
+   "Im having trouble changing the browser tab title on my live site. I followed the steps provided, but its still not working.": {
+    "factuality": 0.75,
+    "reason": "The answer includes the Wix Editor steps, publishing, and the suggestion to remove custom code. However, it misleadingly suggests requesting a Google recrawl to fix the browser tab title; recrawling affects search results, not the title shown in the browser tab."
+   },
+   "I need help adding a button with a link in the Wix Editor.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all the steps needed to add a button and link it, from opening Add Elements to choosing a link destination and clicking Done."
+   },
+   "Im using the Wix website editor and Im experiencing free space on the edges of my site on larger screens. I need to understand why this is happening and how to correct it.": {
+    "factuality": 1.0,
+    "reason": "The answer explains the likely cause and includes all the essential fixes: checking the Layers panel, enabling Stretch or using a strip, setting out-of-grid images as strip backgrounds, and switching manually stretched galleries to full-width galleries. It does not explicitly mention elements that extend off-screen, but its advice to check the editor edges captures the same troubleshooting area."
+   },
+   "I would like to change the text size.": {
+    "factuality": 1.0,
+    "reason": "The answer includes every required step, including optional text selection and the 6–999 pixel range. The additional information does not contradict the reference or interfere with the instructions."
+   },
+   "I am inquiring about the steps to publish my website in the real world.": {
+    "factuality": 1.0,
+    "reason": "The answer includes all three steps from the reference, correctly identifying View Site as optional. The extra information does not contradict the instructions."
+   },
+   "How can I edit a published website?": {
+    "factuality": 0.75,
+    "reason": "The answer correctly explains how to open the editor from the site dashboard and make changes, but it omits the reminder to sign in to the Wix account that owns or has access to the site."
+   },
+   "Im experiencing unwanted gaps at the bottom of my page when I publish it on the desktop version using the Wix Editor.": {
+    "factuality": 0.25,
+    "reason": "The answer offers general fixes for footer gaps, but it misses the reference’s two key steps for dynamic item pages: edit the layout on the shortest item page and attach elements to strips rather than placing them freely in sections."
+   },
+   "I need info on third-party POS solutions that would work for businesses in the UK.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly identifies Square and SumUp as UK options, but it does not explain that either provider can turn a phone into a portable POS that accepts both cash and credit card payments."
+   },
+   "I would like to know how to set up all available POS solutions in the UK": {
+    "factuality": 0.75,
+    "reason": "The answer gives the main setup steps for Square and SumUp, including cash acceptance and the payment-plan requirement. It omits that both providers can be connected before upgrading and leaves out the reader connection details: Square’s magstripe reader uses a headphone jack, while SumUp’s reader connects via Bluetooth."
+   },
+   "I am unable to open the Wix Editor on Google Chrome, even in incognito mode. This issue persists across different devices.": {
+    "factuality": 0.75,
+    "reason": "The answer covers trying another network, disabling antivirus, and contacting Wix Customer Care with the relevant diagnostic details. It suggests checking Chrome’s version but does not explicitly tell the customer to update Chrome if it is outdated."
+   },
+   "Hey! I finished the \"Verifying Your Site with Google Search Console\" steps, but the \"Connect site to Google Chrome Console\" in the SEO Setup Checklist is still showing as incomplete.  Any ideas on what to do?\n\n\n": {
+    "factuality": 0.0,
+    "reason": "The answer correctly identifies Google Search Console, but tells the customer to ignore the incomplete step. It omits all of the reference’s troubleshooting steps for completing the connection."
+   },
+   "Hey! I finished the \"Verifying Your Site with Google Search Console\" steps, but my site isn’t showing up in Google searches, even for specific queries, and I’ve checked that it’s indexed and can be crawled. Any ideas on what to do?\n": {
+    "factuality": 0.5,
+    "reason": "The answer explains that indexing does not guarantee visibility for specific searches and recommends optimizing site content for SEO. It omits the reference’s key recommendation to add structured data markup so Google can better understand pages and potentially display rich results."
+   },
+   "How can I get a printed receipt for Wix Mobile POS.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the compatible printer brands, the pairing steps in the Wix app, and the steps to print after a sale. It omits that receipt customizations apply to both printed and emailed receipts."
+   },
+   "I need to update the inventory for over 100 product selections with 3 different options each.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains how to add the same quantity to selected products or set them all to the same stock level. It omits the reference’s CSV export, edit, and re-import workflow, which is important when many products need different quantities."
+   },
+   "I want to completely remove the login bar and anything associated with it from my site.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the correct Wix Editor steps and explains why deleting the login bar alone is insufficient. It notes that members remain viewable in the dashboard, but omits that they can still be added and managed there."
+   },
+   "How can I set up a flat rate shipping fee in Wix Stores.": {
+    "factuality": 0.75,
+    "reason": "The answer covers the dashboard steps needed to create and save a flat-rate shipping rule. It omits the warnings that customers in regions without a rule cannot place orders and that existing merchant-account shipping and tax settings should be removed, as well as the per-option free-shipping setup and the ability to add local delivery or pickup after saving."
+   },
+   "Im experiencing issues with the mobile view of my site. Elements are misplaced and some are overlapping.": {
+    "factuality": 0.5,
+    "reason": "The answer covers rearranging elements and splitting overlapping text into separate boxes, but it omits attaching grouped elements to a transparent container to prevent shifting. It also leaves out mobile-only elements and the supported-browser, device, and portrait-mode checks."
+   },
+   "I need to connect the elements on my dynamic item page to the correct fields in my CMS collection. Im looking for guidance on how to do this in Editor.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains how to map common elements to CMS fields and then preview and publish the page. However, it omits the key step of selecting or creating the dataset that connects to the correct collection, as well as the filter-versus-collect choice for certain input elements and the option to add a new field."
+   },
+   "I need to know how to prevent an item in my CMS collection from being published to my website before its completed while using the Wix Editor.": {
+    "factuality": 1.0,
+    "reason": "The answer gives all the steps needed to hide new or existing items, make them visible when ready, and schedule status changes. It correctly explains that datasets cannot read hidden items."
+   },
+   "Im having trouble getting my dynamic list page to show items alphabetically on the published site, even though I have set up the sort conditions in the dataset settings.": {
+    "factuality": 0.5,
+    "reason": "The answer tells the customer to check the dataset sort and publish the site, but it does not specify selecting the intended field and A–Z order or republishing after sort changes. It also omits that Write mode does not support sorting and that dataset sorts override the mirrored collection order."
+   },
+   "Im having trouble with my URL not indexing on Google. The URL inspection says the URL is available to Google and can be indexed, but its still not indexing.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains that being indexable does not guarantee indexing and tells the customer to test the live URL in Search Console. It omits how to interpret the results: warnings do not necessarily require action, but indexing errors should be fixed."
+   },
+   "How users can check my calendar on the website?": {
+    "factuality": 0.5,
+    "reason": "The answer explains how visitors can view events using Google Event Calendar, but it omits the general Wix Editor steps for finding, adding, and configuring any calendar app. The hotel availability and booking details do not address that missing setup guidance."
+   },
+   "I want to know how to set up a table and connect it to my collection in Wix Studio.": {
+    "factuality": 0.75,
+    "reason": "The answer correctly explains how to add a table, connect it to a collection through a dataset, and map fields to columns. It names the column-management options but omits the specific controls for reordering, renaming, and deleting columns, as well as how to reopen the connection settings to edit links."
+   },
+   "I want to add and format text in a Rich Text field in the CMS.": {
+    "factuality": 0.75,
+    "reason": "The answer covers the steps needed to create a Rich Text field and format its content. It omits the optional Help text setting and the Velo-only note that the Field ID cannot be changed after saving."
+   },
+   "Im looking for the autoplay toggle for a video.": {
+    "factuality": 0.5,
+    "reason": "The answer gives the main toggle paths, but presents the Single Video Player instructions as specific to Studio Editor and Editor X. It also omits that Wix Video autoplay starts muted and that mobile browsers or iOS Low Power Mode can prevent autoplay even when it’s enabled."
+   },
+   "I want to create a new domain name and website with Wix.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains how to buy a Wix domain and that a paid site upgrade is required to connect it. It omits the explicit first step of creating a free Wix account and using the website builder, does not name the Premium or Studio plans, and leaves out automatic connection to Wix’s name servers."
+   },
+   "I want to customize the email template for my thank you emails in automations.": {
+    "factuality": 0.75,
+    "reason": "The answer gives the steps to open, customize, and save the automated email. It explains how to switch templates but omits that the replacement can come from another automation or an email marketing campaign."
+   },
+   "Im experiencing an issue with a strangely large space between the footer and the bottom of the page that cannot be fixed.": {
+    "factuality": 0.5,
+    "reason": "The answer covers adding content, extending the footer, and checking the Layers panel for hidden elements. It omits the separate fix of adjusting the page height, including how to access the page when strips cover it, and does not explain how to resize the footer using its stretch handle."
+   },
+   "Im having trouble removing the collapsible text in the Wix Editor. I need help with identifying the Layers icon.": {
+    "factuality": 0.25,
+    "reason": "The answer correctly says the Layers panel can help locate the collapsible text, but it directs the customer to Tools at the top instead of identifying the Layers icon at the bottom left. It also omits how to find and select the element under Header, Page, or Footer."
+   },
+   "Im having trouble updating a PDF on my website using the dashboard CMS. After replacing the PDF in the collection, it doesnt update on the website. I need guidance on enabling sandbox collections and syncing them with live collections to resolve this issue.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains that sandbox changes do not affect the live site until synced and that you can sync selected items or the entire collection. It omits both sets of requested dashboard steps and misleadingly implies that every sync overwrites the entire live collection."
+   },
+   "How does the pricing for Google Ads work?": {
+    "factuality": 0.5,
+    "reason": "The answer explains the payment options, daily budget setup, and 15%/85% split, but its claim that spending is not pay-per-click makes it unclear how ad credits are used. It also omits the $150 USD monthly minimum, the 5% budget recommendation, and the rules for rollover, currency, and using credits after a subscription expires."
+   },
+   "I want to retry a subscription payment using the same card.": {
+    "factuality": 0.5,
+    "reason": "The answer gives the correct steps and explains that Wix retries the payment after submission. However, the final caveat misleadingly implies that re-entering the same card is limited to certain Indian Rupee subscriptions, a restriction the reference does not state."
+   },
+   "My website isnt showing up on Google. I checked if its indexed and nothing showed up. I need help with allowing search engines to index my site and submitting my sitemap to Google.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly explains how to enable indexing and get Wix to submit the sitemap automatically. It omits the manual Google Search Console steps, including entering `sitemap.xml` and clicking Submit, as well as how to request indexing for an individual page."
+   },
+   "Im having trouble verifying my business Wix Account to receive payments. The error message says my company couldnt be verified based on the Company number I provided. Its asking me to re-enter the Company number and upload a matching company document.": {
+    "factuality": 0.5,
+    "reason": "The answer covers several document requirements but omits how to edit, save, and resubmit the company number in Wix Payments. It also leaves out the matching business address, the Canada exception, the applicable director-document requirements, and minimum file sizes."
+   },
+   "I need to grant a developer access to our Wix site to integrate the Beam payment method. Im unsure about the specific permissions I should grant to ensure the sites safety.": {
+    "factuality": 0.75,
+    "reason": "The answer identifies Payments Admin as the role for connecting third-party payment providers and correctly warns that it exposes sensitive financial information. It omits the Admin/Co-Owner alternative and its Brazil limitation, the detailed invitation process and 30-day expiration, and the reference’s API-key guidance."
+   },
+   "Im having trouble resizing the image and adding text to a new section I added to my site on Wix editor.": {
+    "factuality": 0.25,
+    "reason": "The answer explains how to add a text element, but omits how to fit it inside the column borders and drop it when “Attach to Column” appears. Its drag-handle instructions do not match the Editor X Inspector’s Fixed or Fluid sizing options, and it omits the restriction on resizing stretched images."
+   },
+   "Im having a glitch on my site where the text on one of my menu items wont update.": {
+    "factuality": 0.5,
+    "reason": "The answer includes the basic rename steps, but it omits the key path for an advanced menu: select the menu in the editor, click Manage Menu, then open More Actions next to the item. The Menus & Pages and ADI instructions do not replace that path."
+   },
+   "I want to start a new website design from scratch using the Wix Editor.": {
+    "factuality": 0.5,
+    "reason": "The answer mentions the blank-canvas option and customizing the site in Wix Editor, but it omits the key step: go to the Wix Templates Page and select a blank template. Adding a blank page to an existing site does not accomplish the customer’s goal."
+   },
+   "Im trying to remove a menu from the header of my Wix site.": {
+    "factuality": 0.5,
+    "reason": "The answer correctly says to select and delete the menu in the Wix Editor, but it omits both ways to do so: press Delete on the keyboard or right-click the menu and choose Delete."
+   }
+  }
+ }
+}
