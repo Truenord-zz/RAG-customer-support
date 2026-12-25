@@ -2,6 +2,7 @@ import pandas as pd
 import pytest
 
 from scripts.compare_answers import cause_of_weak_answer, compare
+from scripts.check_newer_judge import BudgetedJudge, BudgetReached
 from scripts.evaluate_answers import run, summarize
 from support_rag.answering import ModelAnswer, answer_question
 from support_rag.judging import Claim, Claims, Rating, judge_groundedness, rating_to_score
@@ -135,3 +136,13 @@ def test_comparison_counts_declined_as_zero_and_uses_shared_questions():
 def test_cause_of_weak_answer(declined, factuality, context_recall, expected):
     answer = {"declined": declined, "factuality": factuality, "context_recall": context_recall}
     assert cause_of_weak_answer(answer) == expected
+
+
+def test_newer_judge_stops_at_the_cost_limit():
+    # Each fake call costs 0.10 USD.
+    judge = BudgetedJudge(FakeLLM(Rating(justification="ok", rating=4)), max_cost=0.15)
+    item = {"question": "How?", "reference_answer": "Settings.", "answer": "Settings [1]."}
+    assert judge.grade(item)["factuality"] == 0.75
+    judge.grade(item)
+    with pytest.raises(BudgetReached):
+        judge.grade(item)

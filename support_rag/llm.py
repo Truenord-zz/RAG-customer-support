@@ -9,11 +9,12 @@ from pydantic import BaseModel, ValidationError
 
 CLAUDE_MODEL = "claude-haiku-5-5"
 GPT_MODEL = "gpt-4o-2024-08-06"
+NEWER_GPT_MODEL = "gpt-6.2-sol"
 CACHE_FOLDER = Path("cache/llm")
 MAX_OUTPUT_TOKENS = 8192
 
-# USD per million tokens (input, output), checked 23 December 2026.
-PRICES = {CLAUDE_MODEL: (0.10, 0.50), GPT_MODEL: (2.50, 10.00)}
+# USD per million tokens (input, output), checked 25 December 2026.
+PRICES = {CLAUDE_MODEL: (0.10, 0.50), GPT_MODEL: (2.50, 10.00), NEWER_GPT_MODEL: (2.00, 10.00)}
 
 
 class LLMError(Exception):
@@ -42,7 +43,7 @@ class CachedLLM:
         load_dotenv()
         self.model = model
         self.cache_folder = Path(cache_folder)
-        if model == GPT_MODEL:
+        if model in (GPT_MODEL, NEWER_GPT_MODEL):
             from openai import OpenAI
 
             self.client = OpenAI(max_retries=8)
@@ -94,10 +95,13 @@ class CachedLLM:
         return response.parsed_output, response.usage.input_tokens, response.usage.output_tokens
 
     def _call_gpt(self, instructions, prompt, output_type):
+        if self.model == GPT_MODEL:
+            settings = {"temperature": 0, "max_tokens": MAX_OUTPUT_TOKENS}
+        else:  # models that reason first use another name for the limit and choose their own temperature
+            settings = {"max_completion_tokens": MAX_OUTPUT_TOKENS}
         response = self.client.chat.completions.parse(
             model=self.model,
-            temperature=0,
-            max_tokens=MAX_OUTPUT_TOKENS,
+            **settings,
             messages=[{"role": "system", "content": instructions}, {"role": "user", "content": prompt}],
             response_format=output_type,
         )
